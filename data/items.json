@@ -1,23 +1,500 @@
 {
- "updated": "2026-11-28T18:44:05.717537+00:00",
+ "updated": "2026-11-29T00:19:42.861886+00:00",
  "items": [
   {
-   "title": "kvaps as a service. Теперь у каждого есть свой Андрей Квапил: слопер, визионер, инженер",
+   "title": "Россиянам дали совет на случай взлома «Госуслуг»",
+   "url": "https://lenta.ru/news/2026/11/29/rossiyanam-dali-sovet-na-sluchay-vzloma-ih-gosuslug/",
+   "summary": "",
+   "image": "https://icdn.lenta.ru/images/2026/11/29/03/20261129031228484/pic_c56e178f0eed566db3b14bed4ca42ac1.jpg",
+   "source": "Lenta.ru",
+   "topic": "Общество",
+   "date": "2026-11-29T00:12:50+00:00"
+  },
+  {
+   "title": "В Минтрансе раскрыли планы по борьбе с авиадебоширами",
+   "url": "https://lenta.ru/news/2026/11/29/v-mintranse-raskryli-plany-po-borbe-s-aviadeboshirami/",
+   "summary": "",
+   "image": "https://icdn.lenta.ru/images/2026/11/29/03/20261129030801258/pic_961ee860104d15486ae6f881deb3beea.jpg",
+   "source": "Lenta.ru",
+   "topic": "Общество",
+   "date": "2026-11-29T00:06:00+00:00"
+  },
+  {
+   "title": "ВМС Ирана сообщили о подрыве танкера на мине у Ормузского пролива",
+   "url": "https://www.rbc.ru/rbcfreenews/6b0b684f0155b8c7f1472f9f",
+   "summary": "Один из трех танкеров, вошедших в запретную зону к востоку от Ормузского пролива, подорвался на морской мине и загорелся.",
+   "image": "",
+   "source": "РБК",
+   "topic": "Экономика",
+   "date": "2026-11-29T00:05:33+00:00"
+  },
+  {
+   "title": "Назван способ избежать переедания в новогоднюю ночь",
+   "url": "https://lenta.ru/news/2026/11/29/nazvan-sposob-izbezhat-pereedaniya-v-novogodnyuyu-noch/",
+   "summary": "",
+   "image": "https://icdn.lenta.ru/images/2026/11/29/02/20261129024746349/pic_b77673263d245a9545f7f122f76b3396.jpg",
+   "source": "Lenta.ru",
+   "topic": "Общество",
+   "date": "2026-11-28T23:44:00+00:00"
+  },
+  {
+   "title": "Эпидемиологическую ситуацию с гриппом в России оценили",
+   "url": "https://lenta.ru/news/2026/11/29/epidemiologicheskuyu-situatsiyu-s-grippom-v-rossii-otsenili/",
+   "summary": "",
+   "image": "https://icdn.lenta.ru/images/2026/11/29/02/20261129024300299/pic_56d49ec8bc443f4bc3d9781adc429c26.jpg",
+   "source": "Lenta.ru",
+   "topic": "Общество",
+   "date": "2026-11-28T23:42:58+00:00"
+  },
+  {
+   "title": "Маск обвинил USAID в гибели людей и массовом подкупе журналистов",
+   "url": "https://www.rbc.ru/politics/29/11/2026/6b0b6264a95d74859539450d",
+   "summary": "Маск обвинил USAID в использовании средств налогоплательщиков США для вмешательства в политические процессы других стран и подкупа журналистов. Глава SpaceX также заявил, что деятельность агентства привела к гибели людей",
+   "image": "",
+   "source": "РБК",
+   "topic": "Экономика",
+   "date": "2026-11-28T23:39:46+00:00"
+  },
+  {
+   "title": "Марочко рассказал о страхе жителей Славянска и Краматорска перед ВСУ",
+   "url": "https://lenta.ru/news/2026/11/29/marochko-rasskazal-o-strahe-zhiteley-slavyanska-i-kramatorska-pered-vsu/",
+   "summary": "",
+   "image": "https://icdn.lenta.ru/images/2026/11/29/02/20261129023220814/pic_e241fe5be8c8975a6a4c5f675c5a9f0b.jpg",
+   "source": "Lenta.ru",
+   "topic": "Общество",
+   "date": "2026-11-28T23:37:00+00:00"
+  },
+  {
+   "title": "В России призвали выплачивать 13-ю пенсию",
+   "url": "https://lenta.ru/news/2026/11/29/v-rossii-prizvali-vyplachivat-13-yu-pensiyu/",
+   "summary": "",
+   "image": "https://icdn.lenta.ru/images/2026/11/29/02/20261129023845539/pic_bb9254cc613ec31179b0146625cd8097.jpg",
+   "source": "Lenta.ru",
+   "topic": "Общество",
+   "date": "2026-11-28T23:32:00+00:00"
+  },
+  {
+   "title": "Россиян предупредили о новой схеме обмана в магазинах косметики и парфюмерии",
+   "url": "https://lenta.ru/news/2026/11/29/rossiyan-predupredili-o-novoy-sheme-obmana-v-magazinah-kosmetiki-i-parfyumerii/",
+   "summary": "",
+   "image": "https://icdn.lenta.ru/images/2026/11/29/02/20261129023424734/pic_ebdfc8362c9f07ccae0acfa8d0216946.jpg",
+   "source": "Lenta.ru",
+   "topic": "Общество",
+   "date": "2026-11-28T23:31:00+00:00"
+  },
+  {
+   "title": "На подлете к Москве сбили 17 дронов",
+   "url": "https://www.rbc.ru/rbcfreenews/6b0b6053d561dba2df866fed",
+   "summary": "Средства ПВО уничтожили 17 украинских беспилотников, летевших в сторону Москвы.",
+   "image": "",
+   "source": "РБК",
+   "topic": "Экономика",
+   "date": "2026-11-28T23:29:32+00:00"
+  },
+  {
+   "title": "ВСУ попытались нанести удар по Москве",
+   "url": "https://lenta.ru/news/2026/11/29/vsu-popytalis-nanesti-udar-po-moskve/",
+   "summary": "",
+   "image": "https://icdn.lenta.ru/images/2026/11/29/02/20261129021653276/pic_ccf1e52378f1c522fbe5231a417f72a1.jpg",
+   "source": "Lenta.ru",
+   "topic": "Общество",
+   "date": "2026-11-28T23:17:28+00:00"
+  },
+  {
+   "title": "Эстонские пограничники решили оставить на ночь без еды и удобств 62 пассажира",
+   "url": "https://lenta.ru/news/2026/11/29/estonskie-pogranichniki-reshili-ostavit-na-noch-bez-edy-i-udobstv-62-passazhira/",
+   "summary": "",
+   "image": "https://icdn.lenta.ru/images/2026/11/29/02/20261129022441595/pic_c64c8e04c82099cf6a143ad7f4622fc7.jpg",
+   "source": "Lenta.ru",
+   "topic": "Общество",
+   "date": "2026-11-28T23:15:00+00:00"
+  },
+  {
+   "title": "Илон Маск обвинил USAID в массовом подкупе журналистов",
+   "url": "https://lenta.ru/news/2026/11/29/ilon-mask-obvinil-usaid-v-massovom-podkupe-zhurnalistov/",
+   "summary": "",
+   "image": "https://icdn.lenta.ru/images/2026/11/29/02/20261129021332407/pic_3f7baecdabf3b6f644741eaa3fba6801.jpg",
+   "source": "Lenta.ru",
+   "topic": "Общество",
+   "date": "2026-11-28T23:14:19+00:00"
+  },
+  {
+   "title": "Российскому городу предрекли бесснежный Новый год в ближайшие десятилетия",
+   "url": "https://lenta.ru/news/2026/11/29/rossiyskiy-gorod-predupredili-o-veroyatnosti-bessnezhnogo-novogo-goda-v-blizhayshie-desyatiletiya/",
+   "summary": "",
+   "image": "https://icdn.lenta.ru/images/2026/11/29/02/20261129021241416/pic_8f886004195bd03687196a6025deb78d.jpg",
+   "source": "Lenta.ru",
+   "topic": "Общество",
+   "date": "2026-11-28T23:10:00+00:00"
+  },
+  {
+   "title": "В КНР впервые нашли целый череп южного мамонта возрастом до 2 млн лет",
+   "url": "https://www.rbc.ru/rbcfreenews/6b0b529fa95d74859539450b",
+   "summary": "Китайские исследователи обнаружили в бассейне Гунхэ, на северо-восточной окраине Цинхай-Тибетского нагорья, первый в стране полный ископаемый череп южного мамонта.",
+   "image": "",
+   "source": "РБК",
+   "topic": "Экономика",
+   "date": "2026-11-28T23:09:48+00:00"
+  },
+  {
+   "title": "Стало известно о резком заявлении Мелони в беседе с Зеленским",
+   "url": "https://lenta.ru/news/2026/11/29/stalo-izvestno-o-rezkom-zayavlenii-meloni-v-besede-s-zelenskim/",
+   "summary": "",
+   "image": "https://icdn.lenta.ru/images/2026/11/29/02/20261129020502355/pic_3ba60ea36dac16ea60f7fac0f715f7b4.jpg",
+   "source": "Lenta.ru",
+   "topic": "Общество",
+   "date": "2026-11-28T23:05:42+00:00"
+  },
+  {
+   "title": "Названа приоритетная цель разведчиков ВС России",
+   "url": "https://lenta.ru/news/2026/11/29/nazvana-prioritetnaya-tsel-razvedchikov-vs-rossii/",
+   "summary": "",
+   "image": "https://icdn.lenta.ru/images/2026/11/29/02/20261129020354285/pic_30a2e00630a92faeeb29241a11d1c996.jpg",
+   "source": "Lenta.ru",
+   "topic": "Общество",
+   "date": "2026-11-28T23:04:49+00:00"
+  },
+  {
+   "title": "Ученые раскрыли тайну тонн мертвой рыбы, угрожавшей проекту на $765 млн",
+   "url": "https://www.rbc.ru/society/29/11/2026/6b0b57d079399ee29011873a",
+   "summary": "Около 2 тыс. рыб погибли из-за электрических полей под плавучим ж/д мостом в озере Вашингтон в американском штате Вашингтон. После расследования власти снизили напряжение в защитных кабелях конструкции",
+   "image": "",
+   "source": "РБК",
+   "topic": "Экономика",
+   "date": "2026-11-28T23:04:36+00:00"
+  },
+  {
+   "title": "«Премьер-министр в ярости». Мелони поставила на место Зеленского после атаки на порт Бенгази",
+   "url": "https://lenta.ru/news/2026/11/29/long-premier-ministr-v-yarosti-meloni-postavila-na-mesto-zelenskogo-posle-ataki-na-port-bengazi/",
+   "summary": "",
+   "image": "https://icdn.lenta.ru/images/2026/11/29/00/20261129003214755/pic_4a986884c14f62e832f8ae682b7346a0.jpg",
+   "source": "Lenta.ru",
+   "topic": "Общество",
+   "date": "2026-11-28T23:00:00+00:00"
+  },
+  {
+   "title": "В Министерстве просвещения рассказали о домашних заданиях на зимние каникулы",
+   "url": "https://lenta.ru/news/2026/11/29/v-minprosvescheniya-rasskazali-o-domashnih-zadaniyah-na-zimnie-kanikuly/",
+   "summary": "",
+   "image": "https://icdn.lenta.ru/images/2026/11/29/01/20261129015331383/pic_eebfa6bbc3ac6984835332759ef1c73c.jpg",
+   "source": "Lenta.ru",
+   "topic": "Общество",
+   "date": "2026-11-28T22:52:00+00:00"
+  },
+  {
+   "title": "Посол России рассказал о ходе строительства ж/д Решт — Астара в Иране",
+   "url": "https://www.rbc.ru/rbcfreenews/6b0b4e250b12533c49249a77",
+   "summary": "Россия получила полный доступ для проведения инженерных изысканий на всем протяжении 162-километровой железной дороги Решт — Астара в Иране.",
+   "image": "",
+   "source": "РБК",
+   "topic": "Экономика",
+   "date": "2026-11-28T22:48:06+00:00"
+  },
+  {
+   "title": "Песков высказался о возможном участии Путина в саммите G20",
+   "url": "https://lenta.ru/news/2026/11/29/peskov-vyskazalsya-o-vozmozhnom-uchastii-putina-v-sammite-g20/",
+   "summary": "",
+   "image": "https://icdn.lenta.ru/images/2026/11/29/01/20261129015547896/pic_82c44f9927668f6cd2b005ae8b7009db.jpg",
+   "source": "Lenta.ru",
+   "topic": "Общество",
+   "date": "2026-11-28T22:48:00+00:00"
+  },
+  {
+   "title": "В Калифорнии объяснили столб дыма над НПЗ после землетрясения",
+   "url": "https://lenta.ru/news/2026/11/29/nad-krupnym-zavodom-v-kalifornii-zametili-plamya-posle-zemletryaseniya/",
+   "summary": "",
+   "image": "https://icdn.lenta.ru/images/2026/11/29/01/20261129015046678/pic_57d915234fa1932854f27c5ebf9e4cf9.jpg",
+   "source": "Lenta.ru",
+   "topic": "Общество",
+   "date": "2026-11-28T22:45:00+00:00"
+  },
+  {
+   "title": "В Ормузском проливе нефтяной танкер подорвался на мине",
+   "url": "https://lenta.ru/news/2026/11/29/v-ormuzskom-prolive-neftyanoy-tanker-podorvalsya-na-mine/",
+   "summary": "",
+   "image": "https://icdn.lenta.ru/images/2026/11/29/01/20261129013801182/pic_3479edcf320437363a6482ce9a3aec89.jpg",
+   "source": "Lenta.ru",
+   "topic": "Общество",
+   "date": "2026-11-28T22:38:19+00:00"
+  },
+  {
+   "title": "Иран уличили в использовании Starlink для ударов по базам США",
+   "url": "https://lenta.ru/news/2026/11/29/iran-ulichili-v-ispolzovanii-starlink-dlya-udarov-po-bazam-ssha/",
+   "summary": "",
+   "image": "https://icdn.lenta.ru/images/2026/11/29/01/20261129013457115/pic_0d333402c6ba5d166204f4c2318a129a.jpg",
+   "source": "Lenta.ru",
+   "topic": "Общество",
+   "date": "2026-11-28T22:36:29+00:00"
+  },
+  {
+   "title": "В Подмосковье сообщили о резком увеличении площади пожара на складе",
+   "url": "https://lenta.ru/news/2026/11/29/v-podmoskovie-soobschili-o-rezkom-uvelichenii-ploschadi-pozhara-na-sklade/",
+   "summary": "",
+   "image": "https://icdn.lenta.ru/images/2026/11/29/01/20261129013732004/pic_b9128f93af3bb629340eb8ebfd745c70.jpg",
+   "source": "Lenta.ru",
+   "topic": "Общество",
+   "date": "2026-11-28T22:36:00+00:00"
+  },
+  {
+   "title": "Солист «Три дня дождя» в очередной раз попал в реабилитационный центр",
+   "url": "https://lenta.ru/news/2026/11/29/solist-tri-dnya-dozhdya-v-ocherednoy-raz-popal-v-reabilitatsionnyy-tsentr/",
+   "summary": "",
+   "image": "https://icdn.lenta.ru/images/2026/11/29/01/20261129013348728/pic_d706df787b3e717c81c1dfc225d8c72d.jpg",
+   "source": "Lenta.ru",
+   "topic": "Общество",
+   "date": "2026-11-28T22:34:38+00:00"
+  },
+  {
+   "title": "Мелони заявила, что национальные интересы Италии важнее помощи Украине",
+   "url": "https://www.rbc.ru/politics/29/11/2026/6b0b3dd979399ee290118729",
+   "summary": "На фоне разногласий с Киевом после атаки морских БПЛА на порт Бенгази Мелони подчеркнула, что помощь Украины не должна противоречить интересам Италии. Россия выступает против военной поддержки Киева",
+   "image": "",
+   "source": "РБК",
+   "topic": "Экономика",
+   "date": "2026-11-28T22:29:27+00:00"
+  },
+  {
+   "title": "Украинские солдаты начали угрожать своим командирам",
+   "url": "https://lenta.ru/news/2026/11/29/ukrainskie-soldaty-nachali-ugrozhat-svoim-komandiram/",
+   "summary": "",
+   "image": "https://icdn.lenta.ru/images/2026/11/29/01/20261129012651105/pic_b622366a6f23e0733069f2d2ff79c346.jpg",
+   "source": "Lenta.ru",
+   "topic": "Общество",
+   "date": "2026-11-28T22:27:19+00:00"
+  },
+  {
+   "title": "Отпуск перед Новым годом назвали экономически выгодным",
+   "url": "https://lenta.ru/news/2026/11/29/otpusk-pered-novym-godom-nazvali-ekonomicheski-vygodnym/",
+   "summary": "",
+   "image": "https://icdn.lenta.ru/images/2026/11/29/01/20261129011813889/pic_aa5b053b7792c06d72146099fa3019c4.jpg",
+   "source": "Lenta.ru",
+   "topic": "Общество",
+   "date": "2026-11-28T22:22:00+00:00"
+  },
+  {
+   "title": "ВСУ уличили в использовании гражданского транспорта для перевозки военных грузов",
+   "url": "https://lenta.ru/news/2026/11/29/vsu-ulichili-v-ispolzovanii-grazhdanskogo-transporta-dlya-perevozki-voennyh-gruzov/",
+   "summary": "",
+   "image": "https://icdn.lenta.ru/images/2026/11/29/01/20261129011546383/pic_4226dbe3bb4086ee84e1e56bb05083bf.jpg",
+   "source": "Lenta.ru",
+   "topic": "Общество",
+   "date": "2026-11-28T22:16:34+00:00"
+  },
+  {
+   "title": "В ФИФА захотели упразднить Премию мира из-за связи с Трампом",
+   "url": "https://lenta.ru/news/2026/11/29/v-fifa-zahoteli-uprazdnit-premiyu-mira-iz-za-svyazi-s-trampom/",
+   "summary": "",
+   "image": "https://icdn.lenta.ru/images/2026/11/29/01/20261129011441320/pic_374a9741285028b268e6e1ac77cfc812.jpg",
+   "source": "Lenta.ru",
+   "topic": "Общество",
+   "date": "2026-11-28T22:14:02+00:00"
+  },
+  {
+   "title": "Крупный пожар вспыхнул на складе в Химках",
+   "url": "https://www.rbc.ru/society/29/11/2026/6b0b4bea89e85385d5152a16",
+   "summary": "По состоянию на 1:07 мск площадь пожара на складе в Химках достигла 7,5 тыс. кв.м, в здании обрушилась кровля и взрываются газовые баллоны. К тушению привлекли не менее 80 человек и 28 единиц техники",
+   "image": "",
+   "source": "РБК",
+   "topic": "Экономика",
+   "date": "2026-11-28T21:54:59+00:00"
+  },
+  {
+   "title": "[Перевод] Несколько недель сознания: (3) Уильям Джеймс, Существует ли «сознание»? (1904 г.)",
+   "url": "https://habr.com/ru/articles/1112862/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1112862",
+   "summary": "@avshkol до 31 декабря 2026 года планирует опубликовать (под общим тегом \"Несколько недель сознания\") ряд переводов наиболее интересных, классических, фундаментальных, или, наоборот, идущих с ними вразрез, статей о природе сознания.Начали с",
+   "image": "",
+   "source": "Хабр",
+   "topic": "Технологии",
+   "date": "2026-11-28T21:34:30+00:00"
+  },
+  {
+   "title": "Уиткофф проведет закрытый брифинг по Украине в комитете сената США",
+   "url": "https://www.rbc.ru/politics/29/11/2026/6b0b15e4d561dba2df866fe8",
+   "summary": "Спецпосланник президента США выступит перед сенаторами 1 декабря. Брифинг пройдет за закрытыми дверями",
+   "image": "",
+   "source": "РБК",
+   "topic": "Экономика",
+   "date": "2026-11-28T21:32:55+00:00"
+  },
+  {
+   "title": "В районе Лос-Анджелеса зафиксировали сильнейшее за 12 лет землетрясение",
+   "url": "https://www.rbc.ru/rbcfreenews/6b0b3e55de41e7576bd4a9dc",
+   "summary": "Подземные толчки магнитудой 5,0 у побережья Южной Калифорнии стали сильнейшими в агломерации Лос-Анджелеса за 12 лет. После афтершока магнитудой 4,5 несколько пирсов закрыли для проверки безопасности",
+   "image": "",
+   "source": "РБК",
+   "topic": "Экономика",
+   "date": "2026-11-28T21:32:19+00:00"
+  },
+  {
+   "title": "CAS объяснил решение о допуске сборных России по хоккею к соревнованиям",
+   "url": "https://www.rbc.ru/sport/29/11/2026/6b0b392bd26348867377222e",
+   "summary": "CAS указал на отсутствие доказательств угроз безопасности российских хоккейных сборных и напомнил о решении IIHF допустить к соревнованиям сборную Израиля, несмотря на ранее введенные ограничения",
+   "image": "",
+   "source": "РБК",
+   "topic": "Экономика",
+   "date": "2026-11-28T21:10:52+00:00"
+  },
+  {
+   "title": "Пульсары и космические маяки — сходство или тождество",
+   "url": "https://habr.com/ru/articles/1113636/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1113636",
+   "summary": "Одни из самых причудливых объектов во Вселенной — это пульсары (нейтронные звёзды). Пульсар — это вращающийся компактный остаток сверхновой, испускающий радиоимпульсы с очень высокой частотой. Существование таких объектов было предсказано е",
+   "image": "",
+   "source": "Хабр",
+   "topic": "Технологии",
+   "date": "2026-11-28T20:59:06+00:00"
+  },
+  {
+   "title": "Минус 200 долларов, ноль нарушений: разбираю, куда ходит Claude Code, и пишу для него свой шлюз",
+   "url": "https://habr.com/ru/articles/1113634/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1113634",
+   "summary": "Однажды утром Claude Code не ответил на первый же запрос. Вместо ответа пришло вежливое This organization has been disabled, а в почте — письмо от Anthropic’s Safeguards Team: «An internal investigation of suspicious signals associated with",
+   "image": "",
+   "source": "Хабр",
+   "topic": "Технологии",
+   "date": "2026-11-28T20:50:55+00:00"
+  },
+  {
+   "title": "Число пострадавших на протестах в Албании выросло до 35",
+   "url": "https://www.rbc.ru/rbcfreenews/6b0b331614224d589204389e",
+   "summary": "Число пострадавших на протестах за отставку премьер-министра Албании Эди Рамы, прошедших 28 ноября в Тиране, выросло до 35 человек.",
+   "image": "",
+   "source": "РБК",
+   "topic": "Экономика",
+   "date": "2026-11-28T20:36:33+00:00"
+  },
+  {
+   "title": "Politico оценило перспективы ультраправых в новом правительстве Испании",
+   "url": "https://www.rbc.ru/politics/28/11/2026/6b0b2c3ed26348867377222b",
+   "summary": "Рост популярности ультраправой партии Vox может дать ее лидеру Сантьяго Абаскалю возможность не только войти в правительство, но и определять его курс и добиваться влияния на ключевые решения, пишет издание",
+   "image": "",
+   "source": "РБК",
+   "topic": "Экономика",
+   "date": "2026-11-28T20:20:29+00:00"
+  },
+  {
+   "title": "Почтовый клиент, файловый менеджер и панель разработчика, написанные на русском языке программирования Сфера",
+   "url": "https://habr.com/ru/articles/1113624/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1113624",
+   "summary": "Привет! Мы делаем «Сферу» — язык программирования, в котором пишется на русском языке всё: ключевые слова, типы, стандартная библиотека и сообщения об ошибках. Компилятор написан на Rust и собирает программы в настоящий машинный код через L",
+   "image": "",
+   "source": "Хабр",
+   "topic": "Технологии",
+   "date": "2026-11-28T20:00:20+00:00"
+  },
+  {
+   "title": "AI для PHP‑разработчиков. Часть 9: Model Context Protocol (MCP) или как подключить AI к существующему PHP‑приложению",
+   "url": "https://habr.com/ru/articles/1113612/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1113612",
+   "summary": "Практически все сегодня понимают как AI-модели обрабатывают информацию, генерируют ответы и взаимодействуют с приложениями через API. Однако возможности AI становятся гораздо интереснее, когда модели могут использовать внешние инструменты, ",
+   "image": "",
+   "source": "Хабр",
+   "topic": "Технологии",
+   "date": "2026-11-28T19:58:46+00:00"
+  },
+  {
+   "title": "В Карелии нашли тело девочки с признаками насильственной смерти",
+   "url": "https://www.rbc.ru/rbcfreenews/6b0b2beed263488673772229",
+   "summary": "В лесополосе поселка Юляристиоя в Карелии обнаружили тело 14-летней девочки с признаками насильственной смерти.",
+   "image": "https://s0.rbk.ru/v6_top_pics/media/img/2/53/317958958186532.jpeg",
+   "source": "РБК",
+   "topic": "Экономика",
+   "date": "2026-11-28T19:49:40+00:00"
+  },
+  {
+   "title": "Handelsblatt узнала, что Mercedes предложит за увольнение до €422 тыс.",
+   "url": "https://www.rbc.ru/society/28/11/2026/6b0b00d219819775a8ef287c",
+   "summary": "Mercedes-Benz с декабря запустит программу добровольного ухода для сотрудников непроизводственных подразделений. Она предусматривает выходные пособия, досрочный выход на пенсию и бонусы за увольнение до конца марта 2027 года",
+   "image": "https://s0.rbk.ru/v6_top_pics/media/img/1/86/917958963420861.jpeg",
+   "source": "РБК",
+   "topic": "Экономика",
+   "date": "2026-11-28T19:49:00+00:00"
+  },
+  {
+   "title": "Бывшая порноактриса Чиччолина объявила о планах стать мэром Рима",
+   "url": "https://www.rbc.ru/rbcfreenews/6b0b2612c65be7045043a87e",
+   "summary": "Экс-депутат парламента Италии и бывшая порноактриса Илона Шталлер, известная под псевдонимом Чиччолина, намерена баллотироваться на пост мэра Рима.",
+   "image": "https://s0.rbk.ru/v6_top_pics/media/img/3/83/787958945004833.jpeg",
+   "source": "РБК",
+   "topic": "Экономика",
+   "date": "2026-11-28T19:30:31+00:00"
+  },
+  {
+   "title": "Жители Тайваня проголосовали за отказ от политики «безъядерного острова»",
+   "url": "https://www.rbc.ru/politics/28/11/2026/6b0b0caf41c96ec3e551eac3",
+   "summary": "За предложение об отказе от политики безъядерной энергетики проголосовали 7,4 млн человек, против — 4,4 млн. Число голосов «за» превысило необходимый для принятия решения порог",
+   "image": "https://s0.rbk.ru/v6_top_pics/media/img/5/17/247958943010175.jpeg",
+   "source": "РБК",
+   "topic": "Экономика",
+   "date": "2026-11-28T19:28:56+00:00"
+  },
+  {
+   "title": "Стоит ли переписывать критичные узлы сразу на Assembler? Взгляд сквозь призму 400+ бенчмарков",
+   "url": "https://habr.com/ru/articles/1113620/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1113620",
+   "summary": "Главный тренд последних лет - переписывание узких мест с гипотетического «медленного legacy» на Rust или Zig. Однако в инженерной среде эта идея закономерно эволюционирует в более радикальный принцип: «Переписывать сразу на самом быстром ст",
+   "image": "",
+   "source": "Хабр",
+   "topic": "Технологии",
+   "date": "2026-11-28T19:23:33+00:00"
+  },
+  {
+   "title": "Кино и муравьи",
+   "url": "https://habr.com/ru/articles/1106638/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1106638",
+   "summary": "Всё начинается с вопроса: видит ли муравейник своё внутреннее кино? У меня есть внутреннее кино, сиречь — переживание субъективного опыта. У тебя есть внутреннее кино. У собаки, у мухи и у муравья есть (предположительно, но с очень высокой ",
+   "image": "",
+   "source": "Хабр",
+   "topic": "Технологии",
+   "date": "2026-11-28T19:18:42+00:00"
+  },
+  {
+   "title": "Речевая аналитика: почему анализ 100% звонков не означает контроль 100% обращений",
+   "url": "https://habr.com/ru/articles/1113618/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1113618",
+   "summary": "В презентациях систем речевой аналитики часто встречается обещание анализировать все звонки. Но между записью разговора и появлением результата в отчете существует целая цепочка обработки. Разбираемся, где теряются данные, почему отчеты мог",
+   "image": "",
+   "source": "Хабр",
+   "topic": "Технологии",
+   "date": "2026-11-28T19:18:20+00:00"
+  },
+  {
+   "title": "Нетаньяху заявил о готовности чередовать премьерство с Айзенкотом",
+   "url": "https://www.rbc.ru/politics/28/11/2026/6b0b17e32f87db4659843f19",
+   "summary": "Нетаньяху рассчитывает, что его уступка позволит ускорить переговоры о коалиции. Он призвал другие партии пойти на компромиссы ради формирования правительства, которое сможет противостоять угрозам безопасности Израиля",
+   "image": "https://s0.rbk.ru/v6_top_pics/media/img/7/11/627958928881117.jpeg",
+   "source": "РБК",
+   "topic": "Экономика",
+   "date": "2026-11-28T19:04:59+00:00"
+  },
+  {
+   "title": "Четырех человек в костюмах Губки Боба задержали на концерте в Финляндии",
+   "url": "https://www.rbc.ru/rbcfreenews/6b0b1dabd61fbb8b5e4a87f1",
+   "summary": "Полиция задержала четырех человек в костюмах Губки Боба во время музыкального мероприятия в финском Кемпеле.",
+   "image": "https://s0.rbk.ru/v6_top_pics/media/img/8/97/247958927355978.jpeg",
+   "source": "РБК",
+   "topic": "Экономика",
+   "date": "2026-11-28T18:57:28+00:00"
+  },
+  {
+   "title": "Назарбаев рассказал, как в больнице договорился с Ельциным о стройке КТК",
+   "url": "https://www.rbc.ru/society/28/11/2026/6b0af712d2634886737721fe",
+   "summary": "Назарбаев рассказал, как добился согласия Ельцина на строительство КТК во время встречи в больнице: экс-президент России позвонил Черномырдину, уточнил выгоду проекта для страны и согласился его поддержать",
+   "image": "https://s0.rbk.ru/v6_top_pics/media/img/6/51/267958920514516.jpeg",
+   "source": "РБК",
+   "topic": "Экономика",
+   "date": "2026-11-28T18:50:47+00:00"
+  },
+  {
+   "title": "Впервые за 12 лет футболист сделал пента-трик в матче чемпионата Франции",
+   "url": "https://www.rbc.ru/sport/28/11/2026/6b0b208fd263488673772225",
+   "summary": "Форвард «Ланса» Абдалла Сима забил пять голов «Анже». Сенегалец стал первым с 2014 года игроком, оформившим пента-трик в чемпионате Франции",
+   "image": "https://s0.rbk.ru/v6_top_pics/media/img/7/89/207958914059897.jpeg",
+   "source": "РБК",
+   "topic": "Экономика",
+   "date": "2026-11-28T18:50:40+00:00"
+  },
+  {
+   "title": "kvaps as a service. Теперь у каждого есть свой наслопленный Андрей Квапил",
    "url": "https://habr.com/ru/companies/aenix/articles/1113614/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1113614",
    "summary": "К Новому году принято дарить подарки, а у нас в ноябре есть ещё один повод: три года назад вышел первый публичный релиз Cozystack. Я долго думал, что можно подарить сообществу к такой дате, и в итоге решил подарить kvaps'a, то есть Андрея К",
    "image": "",
    "source": "Хабр",
    "topic": "Технологии",
    "date": "2026-11-28T18:40:35+00:00"
-  },
-  {
-   "title": "В Германии рухнул уровень заполнения газовых хранилищ",
-   "url": "https://lenta.ru/news/2026/11/28/v-germanii-ruhnul-uroven-zapolneniya-gazovyh-hranilisch/",
-   "summary": "",
-   "image": "https://icdn.lenta.ru/assets/webpack/images/lenta_og.8735b949.png",
-   "source": "Lenta.ru",
-   "topic": "Общество",
-   "date": "2026-11-28T18:37:18+00:00"
   },
   {
    "title": "Навка назвала Трусову двигателем российского фигурного катания",
@@ -27,60 +504,6 @@
    "source": "РБК",
    "topic": "Экономика",
    "date": "2026-11-28T18:36:56+00:00"
-  },
-  {
-   "title": "В центре Варшавы прошла акция «Женский марш на президентский дворец»",
-   "url": "https://lenta.ru/news/2026/11/28/v-tsentre-varshavy-proshla-aktsiya-zhenskiy-marsh-na-prezidentskiy-dvorets/",
-   "summary": "",
-   "image": "https://icdn.lenta.ru/images/2026/11/28/21/20261128214102415/pic_7c24d6551b53a420d64cf8d05ca3447e.jpg",
-   "source": "Lenta.ru",
-   "topic": "Общество",
-   "date": "2026-11-28T18:36:00+00:00"
-  },
-  {
-   "title": "Мичков не стал объяснять причины пропуска матча «Филадельфии»: «Моя задача — работать и играть»",
-   "url": "https://www.sport-express.ru/hockey/nhl/news/michkov-ne-stal-obyasnyat-prichiny-propuska-matcha-filadelfii-moya-zadacha-rabotat-i-igrat-2480187/",
-   "summary": "Нападающий «Филадельфии» Матвей Мичков не стал объяснять причины пропуска матча с «Ванкувером» (5:2), связанного с дисциплинарным нарушением. Россиянин заявил, что сосредоточен на работе и хочет побеждать.",
-   "image": "",
-   "source": "Спорт-Экспресс",
-   "topic": "Спорт",
-   "date": "2026-11-28T18:35:00+00:00"
-  },
-  {
-   "title": "Семин: «ЦСКА не смог навязать борьбу, «Зенит» чересчур легко взял три очка»",
-   "url": "https://www.sport-express.ru/football/rfpl/news/semin-cska-ne-smog-navyazat-borbu-zenit-chereschur-legko-vzyal-tri-ochka-2480186/",
-   "summary": "Бывший главный тренер сборной России Юрий Семин в комментарии «СЭ» поделился мнением о победе «Зенита» над ЦСКА в матче 16-го тура РПЛ (4:1).",
-   "image": "",
-   "source": "Спорт-Экспресс",
-   "topic": "Спорт",
-   "date": "2026-11-28T18:33:00+00:00"
-  },
-  {
-   "title": "На Украине объяснили страхом сокрытие солдатами информации о пытках в ВСУ",
-   "url": "https://lenta.ru/news/2026/11/29/na-ukraine-ob-yasnili-strahom-sokrytie-soldatami-informatsii-o-pytkah-v-vsu/",
-   "summary": "",
-   "image": "https://icdn.lenta.ru/images/2026/11/28/21/20261128213142521/pic_23f8125e97eab1c73c21e75f5cba479b.jpg",
-   "source": "Lenta.ru",
-   "topic": "Общество",
-   "date": "2026-11-28T18:32:36+00:00"
-  },
-  {
-   "title": "Гусева и Овчинников выступят в финале юниорского Гран-при ISU",
-   "url": "https://www.sport-express.ru/figure-skating/grand-pri/news/guseva-i-ovchinnikov-vystupyat-v-finale-yuniorskogo-gran-pri-isu-2480185/",
-   "summary": "Российские фигуристы Таисия Гусева и Даниил Овчинников получили приглашение на финал юниорской серии Гран-при ISU, сообщает РИА «Новости».",
-   "image": "",
-   "source": "Спорт-Экспресс",
-   "topic": "Спорт",
-   "date": "2026-11-28T18:31:00+00:00"
-  },
-  {
-   "title": "В Тбилиси несколько сотен представителей оппозиции собрались на акцию протеста",
-   "url": "https://lenta.ru/news/2026/11/28/v-tbilisi-neskolko-soten-predstaviteley-oppozitsii-sobralis-na-aktsiyu-protesta/",
-   "summary": "",
-   "image": "https://icdn.lenta.ru/images/2026/11/28/21/20261128212940843/pic_40cd0594bae8649c26ab3b25916ab8b2.jpg",
-   "source": "Lenta.ru",
-   "topic": "Общество",
-   "date": "2026-11-28T18:29:35+00:00"
   },
   {
    "title": "Welt узнала, как «красные линии» осложнили сделку ФРГ и Киева по дронам",
@@ -101,24 +524,6 @@
    "date": "2026-11-28T18:25:58+00:00"
   },
   {
-   "title": "Раскрыты подробности мародерства ВСУ в оккупированном Славянске",
-   "url": "https://lenta.ru/news/2026/11/29/raskryty-podrobnosti-maroderstva-vsu-v-okkupirovannom-slavyanske/",
-   "summary": "",
-   "image": "https://icdn.lenta.ru/images/2026/11/28/21/20261128212444959/pic_b3a63aa56b13b8093df9ded14da97d72.jpg",
-   "source": "Lenta.ru",
-   "topic": "Общество",
-   "date": "2026-11-28T18:25:00+00:00"
-  },
-  {
-   "title": "На Украине захотели отправить в отставку командира «Птиц Мадьяра»",
-   "url": "https://lenta.ru/news/2026/11/28/na-ukraine-zahoteli-otpravit-v-otstavku-komandira-ptits-madyara/",
-   "summary": "",
-   "image": "https://icdn.lenta.ru/images/2026/11/28/21/20261128212348263/pic_06702ac8916a152a837898da404b1c90.jpg",
-   "source": "Lenta.ru",
-   "topic": "Общество",
-   "date": "2026-11-28T18:24:00+00:00"
-  },
-  {
    "title": "Читаем данные с мультиметров на языке Python",
    "url": "https://habr.com/ru/articles/1113610/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1113610",
    "summary": "Иногда бывает нужно построить график напряжения, тока, сопротивления или температуры, прочитав показания мультиметра, подключенного к компьютеру. Но штатные приложения для подобного логирования часто неудобны, а некоторые и вовсе доступны т",
@@ -131,100 +536,10 @@
    "title": "Economist рассказал об угрозе «Оземпика» для «сладкого» бизнеса Mars",
    "url": "https://www.rbc.ru/business/28/11/2026/6b0ae6a37f8bd29225bd76eb",
    "summary": "Препараты для похудения стали главной угрозой для бизнеса Mars. На фоне изменения потребительских привычек компания задумалась о будущем шоколадного бизнеса и рассчитывает заработать на росте популярности снеков, пишет Economist",
-   "image": "https://s0.rbk.ru/v6_top_pics/media/img/0/40/787958903372400.jpeg",
+   "image": "https://s0.rbk.ru/v6_top_pics/media/img/8/79/047958966918798.jpeg",
    "source": "РБК",
    "topic": "Экономика",
    "date": "2026-11-28T18:22:16+00:00"
-  },
-  {
-   "title": "Гукеш и Синдаров сыграли вничью в четвертой партии матча за шахматную корону",
-   "url": "https://www.sport-express.ru/chess/news/gukesh-i-sindarov-sygrali-vnichyu-v-chetvertoy-partii-matcha-za-shahmatnuyu-koronu-2480183/",
-   "summary": "Индийский шахматист Доммараджу Гукеш и представитель Узбекистана Жавохир Синдаров сыграли вничью в четвертой партии матча за звание чемпиона мира, который проходит в Швейцарии.",
-   "image": "",
-   "source": "Спорт-Экспресс",
-   "topic": "Спорт",
-   "date": "2026-11-28T18:21:00+00:00"
-  },
-  {
-   "title": "«Цели стоят выше»: Хачанов объяснил, почему не считает сезон-2026 одним из лучших в карьере",
-   "url": "https://www.sport-express.ru/tennis/atp/news/celi-stoyat-vyshe-hachanov-obyasnil-pochemu-ne-schitaet-sezon-2026-odnim-iz-luchshih-v-karere-2480184/",
-   "summary": "Российский теннисист Карен Хачанов (24-я ракетка мира) не считает 2026 год лучшим в своей карьере, несмотря на участие в полуфинале US Open. Об этом он рассказал ТАСС.",
-   "image": "",
-   "source": "Спорт-Экспресс",
-   "topic": "Спорт",
-   "date": "2026-11-28T18:20:00+00:00"
-  },
-  {
-   "title": "Актриса из GTA VI рассказала, что не знала, над какой игрой работает",
-   "url": "https://www.rbc.ru/rbcfreenews/6b0b13921f36f358c114bc85",
-   "summary": "Кастинг и захват движений для GTA VI проводились в условиях ограниченной информированности актеров, вплоть до того, что некоторые из них не были в курсе, какую роль и для какой игры исполняют.",
-   "image": "https://s0.rbk.ru/v6_top_pics/media/img/2/53/047958898432532.jpeg",
-   "source": "РБК",
-   "topic": "Экономика",
-   "date": "2026-11-28T18:13:19+00:00"
-  },
-  {
-   "title": "Десятки украинских беспилотников сбили над российскими регионами",
-   "url": "https://lenta.ru/news/2026/11/28/desyatki-ukrainskih-bespilotnikov-sbili-nad-rossiyskimi-regionami/",
-   "summary": "",
-   "image": "https://icdn.lenta.ru/images/2026/11/28/21/20261128211401079/pic_edb83a2d16c9ece6115e518c5fbb9b90.jpg",
-   "source": "Lenta.ru",
-   "topic": "Общество",
-   "date": "2026-11-28T18:13:00+00:00"
-  },
-  {
-   "title": "Спецпосланник Трампа впервые выступит с закрытым брифингом по Украине в Сенате",
-   "url": "https://lenta.ru/news/2026/11/28/spetsposlannik-trampa-vpervye-vystupit-s-zakrytym-brifingom-po-ukraine-v-senate/",
-   "summary": "",
-   "image": "https://icdn.lenta.ru/images/2026/11/28/21/20261128211033971/pic_0f26d24b20f7840dde8d20294a368e0a.jpg",
-   "source": "Lenta.ru",
-   "topic": "Общество",
-   "date": "2026-11-28T18:10:00+00:00"
-  },
-  {
-   "title": "Стало известно о призыве властей ФРГ к Украине",
-   "url": "https://lenta.ru/news/2026/11/29/stalo-izvestno-o-prizyve-vlastey-frg-k-ukraine/",
-   "summary": "",
-   "image": "https://icdn.lenta.ru/images/2026/11/28/21/20261128211001652/pic_4c5fe22b862523448f4e27182bb4febf.jpg",
-   "source": "Lenta.ru",
-   "topic": "Общество",
-   "date": "2026-11-28T18:10:00+00:00"
-  },
-  {
-   "title": "«Ланс» в гостях победил «Анже», нападающий Сима оформил пента-трик",
-   "url": "https://www.sport-express.ru/football/france/news/anzhe-lans-rezultat-matcha-12-tura-ligi-1-28-noyabrya-2026-2480181/",
-   "summary": "«Ланс» на выезде обыграл «Анже» в матче 12-го тура Лиги 1 — 5:2.",
-   "image": "",
-   "source": "Спорт-Экспресс",
-   "topic": "Спорт",
-   "date": "2026-11-28T18:10:00+00:00"
-  },
-  {
-   "title": "Зеленский поручил запретить СМИ писать о последствиях атак на энергетику",
-   "url": "https://www.rbc.ru/politics/28/11/2026/6b0b0cda30a3f85ca5620ee1",
-   "summary": "Зеленский поручил запретить СМИ публиковать информацию о последствиях разрушений объектов критической инфраструктуры и сроках их восстановления. Ограничения также коснутся сведений о строительстве защитных сооружений",
-   "image": "https://s0.rbk.ru/v6_top_pics/media/img/1/89/297958890486891.jpeg",
-   "source": "РБК",
-   "topic": "Экономика",
-   "date": "2026-11-28T18:02:10+00:00"
-  },
-  {
-   "title": "«Реал» — «Алавес»: во сколько начало матча Ла Лиги",
-   "url": "https://www.sport-express.ru/football/news/real-madrid-alaves-vo-skolko-nachalo-matcha-la-ligi-gde-smotret-translyaciyu-28-noyabrya-2026-2479979/",
-   "summary": "Мадридский «Реал» примет «Алавес» 28 ноября в 14-м туре чемпионата Испании.",
-   "image": "",
-   "source": "Спорт-Экспресс",
-   "topic": "Спорт",
-   "date": "2026-11-28T18:00:01+00:00"
-  },
-  {
-   "title": "РПЛ, расписание и результаты 16-го тура: «Зенит» разгромил ЦСКА, «Крылья Советов» против «Динамо». Все матчи",
-   "url": "https://www.sport-express.ru/football/rfpl/news/rpl-16-tur-raspisanie-i-rezultaty-cska-zenit-rostov-krasnodar-krylya-sovetov-dinamo-fakel-spartak-28-30-noyabrya-2026-2479953/",
-   "summary": "Матчи 16-го тура чемпионата России-2026/27.",
-   "image": "",
-   "source": "Спорт-Экспресс",
-   "topic": "Спорт",
-   "date": "2026-11-28T18:00:00+00:00"
   },
   {
    "title": "[Перевод] Откуда берутся хорошие идеи",
@@ -236,130 +551,22 @@
    "date": "2026-11-28T17:59:47+00:00"
   },
   {
-   "title": "Почеттино о поражении «МЮ» 0:4 от «Брентфорда»: «Такая ситуация подрывает уверенность в себе, игроки немного подавлены»",
-   "url": "https://www.sport-express.ru/football/england/news/pochettino-o-porazhenii-myu-0-4-ot-brentforda-takaya-situaciya-podryvaet-uverennost-v-sebe-igroki-nemnogo-podavleny-2480180/",
-   "summary": "Главный тренер «Манчестер Юнайтед» Маурисио Почеттино прокомментировал поражение своей команды от «Брентфорда» (0:4) в матче 12-го тура чемпионата Англии.",
-   "image": "",
-   "source": "Спорт-Экспресс",
-   "topic": "Спорт",
-   "date": "2026-11-28T17:58:00+00:00"
-  },
-  {
-   "title": "«Балтика» обыграла «Ахмат» в матче РПЛ с двумя удалениями",
-   "url": "https://www.rbc.ru/sport/28/11/2026/6b0b12b570a14e1c7e6ba75f",
-   "summary": "Единственный гол на 66-й минуте забил Фахд Муфи",
-   "image": "https://s0.rbk.ru/v6_top_pics/media/img/1/43/807958878583431.jpeg",
-   "source": "РБК",
-   "topic": "Экономика",
-   "date": "2026-11-28T17:56:50+00:00"
-  },
-  {
-   "title": "«Балтика» на своем поле победила «Ахмат», команды доигрывали матч вдесятером",
-   "url": "https://www.sport-express.ru/football/rfpl/news/baltika-ahmat-rezultat-matcha-16-tura-rpl-28-noyabrya-2026-2480179/",
-   "summary": "«Балтика» обыграла «Ахмат» в матче 16-го тура РПЛ — 1:0. Встреча прошла на «Ростех Арене» в Калининграде.",
-   "image": "",
-   "source": "Спорт-Экспресс",
-   "topic": "Спорт",
-   "date": "2026-11-28T17:55:00+00:00"
-  },
-  {
-   "title": "Германия обратилась к Украине с призывом после атаки в Ливии",
-   "url": "https://lenta.ru/news/2026/11/28/germaniya-obratilas-k-ukraine-s-prizyvom-posle-ataki-v-livii/",
-   "summary": "",
-   "image": "https://icdn.lenta.ru/images/2026/11/28/20/20261128204909336/pic_1943278f9ba89a4dd6054a86c5546736.jpg",
-   "source": "Lenta.ru",
-   "topic": "Общество",
-   "date": "2026-11-28T17:54:00+00:00"
-  },
-  {
-   "title": "Четвертая партия матча за мировую шахматную корону завершилась вничью",
-   "url": "https://www.rbc.ru/sport/28/11/2026/6b0b13e1e6064e98d7c834a9",
-   "summary": "Матч между 20-летним чемпионом мира Гукешем Доммараджу и 20-летним Жавохиром Синдаровым проходит в Женеве. Счет пока 2:2",
-   "image": "https://s0.rbk.ru/v6_top_pics/media/img/8/17/787958881761178.jpeg",
-   "source": "РБК",
-   "topic": "Экономика",
-   "date": "2026-11-28T17:53:43+00:00"
-  },
-  {
-   "title": "Журова заявила о бешенстве иностранных лыжников из-за россиян",
-   "url": "https://lenta.ru/news/2026/11/28/zhurova-zayavila-o-beshenstve-inostrannyh-lyzhnikov-iz-za-rossiyan/",
-   "summary": "",
-   "image": "https://icdn.lenta.ru/images/2026/11/28/20/20261128202604580/pic_7f48602999f002a54d21a078d8f92019.jpg",
-   "source": "Lenta.ru",
-   "topic": "Общество",
-   "date": "2026-11-28T17:51:00+00:00"
-  },
-  {
-   "title": "«Балтика» — «Ахмат»: защитник грозненцев Сидибе получил красную карточку",
-   "url": "https://www.sport-express.ru/football/rfpl/news/baltika-ahmat-zaschitnik-groznencev-sidibe-poluchil-krasnuyu-kartochku-2480177/",
-   "summary": "Защитник «Ахмата» Калиду Сидибе получил красную карточку в матче 16-го тура РПЛ против «Балтики».",
-   "image": "",
-   "source": "Спорт-Экспресс",
-   "topic": "Спорт",
-   "date": "2026-11-28T17:43:00+00:00"
-  },
-  {
-   "title": "Семак назвал чушью сообщения о возможном уходе из «Зенита»",
-   "url": "https://www.rbc.ru/sport/28/11/2026/6b0b10f61cd4309a8158fce3",
-   "summary": "Журналист Иван Карпов ранее писал, что главный тренер «Зенита» может покинуть свой пост в случае поражения от ЦСКА",
-   "image": "https://s0.rbk.ru/v6_top_pics/media/img/7/68/047958873869687.jpeg",
-   "source": "РБК",
-   "topic": "Экономика",
-   "date": "2026-11-28T17:41:19+00:00"
-  },
-  {
-   "title": "«Руководитель мечты»: Кацалапов рассказал о работе с Навкой в ледовых шоу",
-   "url": "https://www.sport-express.ru/figure-skating/news/rukovoditel-mechty-kacalapov-rasskazal-o-rabote-s-navkoy-v-ledovyh-shou-2480178/",
-   "summary": "Фигурист Никита Кацалапов назвал Татьяну Навку «руководителем мечты» и рассказал о ее участии в подготовке ледовых шоу. По словам спортсмена, олимпийская чемпионка контролирует творческие и организационные процессы, прислушивается к артиста",
-   "image": "",
-   "source": "Спорт-Экспресс",
-   "topic": "Спорт",
-   "date": "2026-11-28T17:41:00+00:00"
-  },
-  {
-   "title": "«Балтика» — «Ахмат»: защитник калининградцев Беликов получил две желтые карточки за минуту",
-   "url": "https://www.sport-express.ru/football/rfpl/news/baltika-ahmat-zaschitnik-kaliningradcev-belikov-poluchil-dve-zheltye-kartochki-za-minutu-2480176/",
-   "summary": "«Балтика» осталась в меньшинстве в матче 16-го тура РПЛ против «Ахмата».",
-   "image": "",
-   "source": "Спорт-Экспресс",
-   "topic": "Спорт",
-   "date": "2026-11-28T17:36:00+00:00"
-  },
-  {
-   "title": "Аэропорт Кельн/Бонн приостановил работу на 2,5 часа из-за дрона",
-   "url": "https://www.rbc.ru/rbcfreenews/6b0b06b3790e686f1a085ebb",
-   "summary": "Аэропорт Кельн/Бонн в Германии остановил все взлеты и посадки примерно на 2,5 часа после того, как над его территорией заметили дрон, сообщает Welt со ссылкой на представителя аэропорта, Объект обнаружили в пятницу вечером, около 22:00 по м",
-   "image": "https://s0.rbk.ru/v6_top_pics/media/img/7/55/707958876123557.jpeg",
-   "source": "РБК",
-   "topic": "Экономика",
-   "date": "2026-11-28T17:35:34+00:00"
+   "title": "В Беларуси временно заблокировали игровую платформу Faceit из-за мошенников — доступ обещают вернуть после проверки",
+   "url": "https://3dnews.ru/1151932",
+   "summary": "На территории Беларуси временно ограничили доступ к популярной киберспортивной платформе Faceit. Поводом стали участившиеся случаи интернет-мошенничества под прикрытием бренда сервиса, но после завершения разбирательства официальный сайт пл",
+   "image": "https://3dnews.ru/assets/external/illustrations/2026/11/28/1151932/faceit_title.jpg",
+   "source": "3DNews",
+   "topic": "Технологии",
+   "date": "2026-11-28T17:47:00+00:00"
   },
   {
    "title": "Знай свой район и его масштабы",
    "url": "https://habr.com/ru/articles/1113602/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1113602",
-   "summary": "Статья с таким названием и смыслом когда-то была на Хабре, но странным образом исчезла. Информация о знании своего района остаётся востребованной каждым жителем Земли, поэтому неисправность нужно устранить, для чего понадобилась эта \"реплик",
+   "summary": "Статья с таким названием и смыслом когда‑то была на Хабре, но странным образом исчезла. Информация о знании своего района остаётся востребованной каждым жителем Земли, поэтому неисправность нужно устранить, для чего понадобилась эта «реплик",
    "image": "",
    "source": "Хабр",
    "topic": "Технологии",
    "date": "2026-11-28T17:35:07+00:00"
-  },
-  {
-   "title": "«Балтика» — «Ахмат»: Муфи вывел калининградцев вперед",
-   "url": "https://www.sport-express.ru/football/rfpl/news/baltika-ahmat-mufi-vyvel-kaliningradcev-vpered-2480173/",
-   "summary": "«Балтика» вышла вперед в матче 16-го тура РПЛ против «Ахмата» — 1:0.",
-   "image": "",
-   "source": "Спорт-Экспресс",
-   "topic": "Спорт",
-   "date": "2026-11-28T17:30:01+00:00"
-  },
-  {
-   "title": "Ученые связали плохое качество сна с повышенным риском травм у бегунов",
-   "url": "https://www.sport-express.ru/trops/training/news/uchenye-svyazali-plohoe-kachestvo-sna-s-povyshennym-riskom-travm-u-begunov-2479596/",
-   "summary": "Продолжительность сна не показала значимой связи с травмами, в отличие от субъективного качества отдыха.",
-   "image": "",
-   "source": "Спорт-Экспресс",
-   "topic": "Спорт",
-   "date": "2026-11-28T17:30:00+00:00"
   },
   {
    "title": "Представлен unkernel — Linux в браузере",
@@ -371,78 +578,6 @@
    "date": "2026-11-28T17:26:12+00:00"
   },
   {
-   "title": "Spiegel узнал о призывах ФРГ к Украине проявить сдержанность на Балтике",
-   "url": "https://www.rbc.ru/politics/28/11/2026/6b0b09ba1f36f358c114bc55",
-   "summary": "Представитель СДПГ по внешней политике заявил, что безопасность прибрежных районов и свобода судоходства в Балтийском море «должны быть сохранены»",
-   "image": "https://s0.rbk.ru/v6_top_pics/media/img/7/13/707958880029137.jpeg",
-   "source": "РБК",
-   "topic": "Экономика",
-   "date": "2026-11-28T17:24:46+00:00"
-  },
-  {
-   "title": "Брат умершей от истощения девочки из Вологды попал в реанимацию",
-   "url": "https://www.rbc.ru/rbcfreenews/6b0b013b7d1f9a9b5aa508fe",
-   "summary": "Семилетний мальчик из Вологды, чья сестра умерла от истощения, попал в реанимацию, к настоящему моменту врачи стабилизировали его состояние.",
-   "image": "https://s0.rbk.ru/v6_top_pics/media/img/8/68/787958851173688.jpeg",
-   "source": "РБК",
-   "topic": "Экономика",
-   "date": "2026-11-28T17:17:28+00:00"
-  },
-  {
-   "title": "Зеленский запретил СМИ освещать повреждения критической инфраструктуры",
-   "url": "https://lenta.ru/news/2026/11/28/zelenskiy-zapretil-smi-osveschat-povrezhdeniya-kriticheskoy-infrastruktury/",
-   "summary": "",
-   "image": "https://icdn.lenta.ru/images/2026/11/28/20/20261128200957084/pic_3655629e98d0122772998191aa26cdc8.jpg",
-   "source": "Lenta.ru",
-   "topic": "Общество",
-   "date": "2026-11-28T17:16:00+00:00"
-  },
-  {
-   "title": "Нападающий ЦСКА Мусаев о возможном подписании форварда «Атлетико Паранаэнсе» Вивероса: «На меня это особо не влияет»",
-   "url": "https://www.sport-express.ru/football/rfpl/news/napadayuschiy-cska-musaev-o-vozmozhnom-podpisanii-forvarda-atletiko-paranaense-viverosa-na-menya-eto-osobo-ne-vliyaet-2480172/",
-   "summary": "Нападающий ЦСКА Тамерлан Мусаев прокомментировал итоги матча 16-го тура РПЛ против «Зенита» (1:4), а также отреагировал на слухи о возможном подписании армейским клубом колумбийского нападающего «Атлетико Паранаэнсе» Кевина Вивероса.",
-   "image": "",
-   "source": "Спорт-Экспресс",
-   "topic": "Спорт",
-   "date": "2026-11-28T17:16:00+00:00"
-  },
-  {
-   "title": "Под детской площадкой обнаружили бункер с марихуаной",
-   "url": "https://lenta.ru/news/2026/11/28/pod-detskoy-ploschadkoy-v-ispanskom-gorode-obnaruzhili-bunker-s-marihuanoy/",
-   "summary": "",
-   "image": "https://icdn.lenta.ru/images/2026/11/28/20/20261128201430378/pic_9b1f683250c5fc9147e8cfc2771a78a4.jpg",
-   "source": "Lenta.ru",
-   "topic": "Общество",
-   "date": "2026-11-28T17:13:00+00:00"
-  },
-  {
-   "title": "«Атлетик» на выезде победил «Малагу» в Ла лиге",
-   "url": "https://www.sport-express.ru/football/spain/news/malaga-atletik-rezultat-matcha-14-tura-la-ligi-28-noyabrya-2026-2480170/",
-   "summary": "«Атлетик» на выезде обыграл «Малагу» в матче 14-го тура Ла лиги — 4:3.",
-   "image": "",
-   "source": "Спорт-Экспресс",
-   "topic": "Спорт",
-   "date": "2026-11-28T17:12:00+00:00"
-  },
-  {
-   "title": "Аргентина не смогла через суд остановить нефтяной проект у Фолклендов",
-   "url": "https://www.rbc.ru/politics/28/11/2026/6b0af73445ef1f0426dfdc6b",
-   "summary": "Суд отклонил просьбу Аргентины по приостановке британского нефтяного проекта вблизи Фолклендских островов. Президент страны Милей заявил, что уважает решение суда, но оно «не является последним словом» в этом вопросе",
-   "image": "https://s0.rbk.ru/v6_top_pics/media/img/1/38/297958862464381.jpeg",
-   "source": "РБК",
-   "topic": "Экономика",
-   "date": "2026-11-28T17:11:07+00:00"
-  },
-  {
-   "title": "Игдисамов о поражении ЦСКА от «Зенита»: «Многие устали к концу года. Беру ответственность на себя»",
-   "url": "https://www.sport-express.ru/football/rfpl/news/igdisamov-o-porazhenii-cska-ot-zenita-mnogie-ustali-k-koncu-goda-beru-otvetstvennost-na-sebya-2480169/",
-   "summary": "Главный тренер ЦСКА Дмитрий Игдисамов ответил на вопросы после поражения от «Зенита» (1:4) в 16-м туре РПЛ.",
-   "image": "",
-   "source": "Спорт-Экспресс",
-   "topic": "Спорт",
-   "date": "2026-11-28T17:10:00+00:00"
-  },
-  {
    "title": "Консоли против Интернета: хроника 26 лет, когда приставки выходили в сеть — и почему ни одна не дотянула до Chrome 2027?",
    "url": "https://habr.com/ru/articles/1113594/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1113594",
    "summary": "Разбор всех игровых консолей 1989–2015 годов с нативным выходом в Интернет, честный аудит их браузеров и попытка понять: можно ли «доработать» древний браузер до уровня современного движка. Спойлер: нельзя. Но не везде. И не совсем. Читать ",
@@ -450,132 +585,6 @@
    "source": "Хабр",
    "topic": "Технологии",
    "date": "2026-11-28T17:07:32+00:00"
-  },
-  {
-   "title": "Игдисамов о ролике ЦСКА со стендапом: «Не обращаю внимание на такое. «Зенит» и без этого был настроен на победу»",
-   "url": "https://www.sport-express.ru/football/rfpl/news/igdisamov-o-rolike-cska-so-stendapom-ne-obraschayu-vnimanie-na-takoe-zenit-i-bez-etogo-byl-nastroen-na-pobedu-2480168/",
-   "summary": "Главный тренер ЦСКА Дмитрий Игдисамов после поражения от «Зенита» (1:4) в 16-м туре РПЛ прокомментировал ролик, который пресс-служба армейцев выпустила перед игрой.",
-   "image": "",
-   "source": "Спорт-Экспресс",
-   "topic": "Спорт",
-   "date": "2026-11-28T17:06:00+00:00"
-  },
-  {
-   "title": "МЮ впервые за 63 года проиграл два подряд матч в АПЛ с разницей в 4 мяча",
-   "url": "https://www.rbc.ru/sport/28/11/2026/6b0b0633ab2b24739c7207e1",
-   "summary": "«Манчестер Юнайтед» впервые с 1937 года проиграл дома «Брентфорду». Маурисио Почеттино начал в МЮ с двух подряд разгромов в АПЛ",
-   "image": "https://s0.rbk.ru/v6_top_pics/media/img/1/94/297958846615941.jpeg",
-   "source": "РБК",
-   "topic": "Экономика",
-   "date": "2026-11-28T17:05:19+00:00"
-  },
-  {
-   "title": "Три человека погибли при ударе БПЛА по Луганску",
-   "url": "https://www.rbc.ru/rbcfreenews/6b0b0951eeafe661cd57d9f0",
-   "summary": "Три человека погибли в результате атаки беспилотников на восточную часть Луганска, сообщил глава региона Леонид Пасечник.",
-   "image": "https://s0.rbk.ru/v6_top_pics/media/img/9/54/267958857228549.jpeg",
-   "source": "РБК",
-   "topic": "Экономика",
-   "date": "2026-11-28T17:04:49+00:00"
-  },
-  {
-   "title": "Дивеев о расширении РПЛ: «20 команд — нормально. Надо начинать раньше и играть больше летом»",
-   "url": "https://www.sport-express.ru/football/rfpl/news/diveev-o-rasshirenii-rpl-20-komand-normalno-nado-nachinat-ranshe-i-igrat-bolshe-letom-2480167/",
-   "summary": "Защитник «Зенита» Игорь Дивеев рассказал о своем отношении к возможному расширению РПЛ до 18-20 команд.",
-   "image": "",
-   "source": "Спорт-Экспресс",
-   "topic": "Спорт",
-   "date": "2026-11-28T17:00:02+00:00"
-  },
-  {
-   "title": "«Балтика» — «Ахмат»: нулевая ничья после первого тайма",
-   "url": "https://www.sport-express.ru/football/rfpl/news/baltika-ahmat-rezultat-pervogo-matcha-matcha-16-tura-rpl-2480166/",
-   "summary": "Первый тайм матча 16-го тура РПЛ между «Балтикой» и «Ахматом» завршился вничью — 0:0.",
-   "image": "",
-   "source": "Спорт-Экспресс",
-   "topic": "Спорт",
-   "date": "2026-11-28T16:58:00+00:00"
-  },
-  {
-   "title": "Россиянам рассказали о работе и регистрации телефона в IMEI-базе",
-   "url": "https://lenta.ru/news/2026/11/28/rossiyanam-rasskazali-o-rabote-i-registratsii-telefona-v-imei-baze/",
-   "summary": "",
-   "image": "https://icdn.lenta.ru/images/2026/11/28/19/20261128195511262/pic_8befac6adbd4110eacacd168f2823053.jpg",
-   "source": "Lenta.ru",
-   "topic": "Общество",
-   "date": "2026-11-28T16:56:00+00:00"
-  },
-  {
-   "title": "«Манчестер Юнайтед» со счетом 0:4 проиграл «Брентфорду» в АПЛ",
-   "url": "https://www.sport-express.ru/football/england/news/manchester-yunayted-brentford-lids-koventri-schet-i-rezultaty-matchey-12-tura-apl-28-noyabrya-2026-2480165/",
-   "summary": "«Манчестер Юнайтед» на своем поле разгромно уступил «Брентфорду» в матче 12-го тура АПЛ — 0:4.",
-   "image": "",
-   "source": "Спорт-Экспресс",
-   "topic": "Спорт",
-   "date": "2026-11-28T16:55:00+00:00"
-  },
-  {
-   "title": "«Падерборн» на своем поле разгромил «Шальке» со счетом 8:1",
-   "url": "https://www.sport-express.ru/football/germany/news/paderborn-shalke-macnc-union-rezultaty-matchey-11-tura-bundesligi-28-noyabrya-2026-2480163/",
-   "summary": "«Падерборн» на своем поле обыграл «Шальке» в матче 11-го тура Бундеслиги — 8:1.",
-   "image": "",
-   "source": "Спорт-Экспресс",
-   "topic": "Спорт",
-   "date": "2026-11-28T16:53:00+00:00"
-  },
-  {
-   "title": "На Украине заявили об использовании российскими БПЛА сетей местного мобильного оператора",
-   "url": "https://lenta.ru/news/2026/11/28/na-ukraine-zayavili-ob-ispolzovanii-rossiyskimi-bpla-setey-mestnogo-mobilnogo-operatora/",
-   "summary": "",
-   "image": "https://icdn.lenta.ru/images/2026/11/28/19/20261128194150914/pic_6120e95fa56bb1bf85f5a019cb624b53.jpg",
-   "source": "Lenta.ru",
-   "topic": "Общество",
-   "date": "2026-11-28T16:51:00+00:00"
-  },
-  {
-   "title": "Игдисамов: «Не забывайте про возраст игроков ЦСКА. Данилову 19 лет, он не может в одночасье стать Мальдини»",
-   "url": "https://www.sport-express.ru/football/rfpl/news/igdisamov-ne-zabyvayte-pro-vozrast-igrokov-cska-danilovu-19-let-on-ne-mozhet-v-odnochase-stat-maldini-2480164/",
-   "summary": "Главный тренер ЦСКА Дмитрий Игдисамов ответил на вопросы после поражения от «Зенита» (1:4) в 16-м туре РПЛ.",
-   "image": "",
-   "source": "Спорт-Экспресс",
-   "topic": "Спорт",
-   "date": "2026-11-28T16:51:00+00:00"
-  },
-  {
-   "title": "Стоило ли ждать GTA 6 столько лет? Смотрим игру в прямом эфире",
-   "url": "https://www.sport-express.ru/cybersport/videogames/news/gta-6-na-twitch-pryamaya-translyaciya-prohozhdenie-igry-i-pervye-vpechatleniya-smotret-onlayn-2476640/",
-   "summary": "19 ноября состоялся мировой релиз Grand Theft Auto VI. Увидеть игровой процесс одной из самых ожидаемых игр последних лет можно в прямом эфире на Twitch.",
-   "image": "",
-   "source": "Спорт-Экспресс",
-   "topic": "Спорт",
-   "date": "2026-11-28T16:50:00+00:00"
-  },
-  {
-   "title": "Economist оценил сроки массового появления роботов в домах",
-   "url": "https://www.rbc.ru/technology_and_media/28/11/2026/6b0affc9cd1aaca23eb91aaa",
-   "summary": "Аналитики считают, что естественной площадкой для испытания человекоподобных роботов станет жилой дом. Подобное использование позволяет превратить нынешние слабости подобных роботов в преимущества",
-   "image": "https://s0.rbk.ru/v6_top_pics/media/img/5/78/987958848731785.jpeg",
-   "source": "РБК",
-   "topic": "Экономика",
-   "date": "2026-11-28T16:48:08+00:00"
-  },
-  {
-   "title": "Появились подробности массовой драки во время футбольного матча в России",
-   "url": "https://lenta.ru/news/2026/11/28/poyavilis-podrobnosti-massovoy-draki-vo-vremya-futbolnogo-matcha-v-rossii/",
-   "summary": "",
-   "image": "https://icdn.lenta.ru/images/2026/11/28/19/20261128194928728/pic_653c2c26e1321377cd1a66bf22e3c5c8.jpg",
-   "source": "Lenta.ru",
-   "topic": "Общество",
-   "date": "2026-11-28T16:48:00+00:00"
-  },
-  {
-   "title": "Раскрыты подробности обвинений против бывшего замгубернатора ЯНАО",
-   "url": "https://lenta.ru/news/2026/11/28/raskryty-podrobnosti-obvineniy-protiv-byvshego-zamgubernatora-yanao/",
-   "summary": "",
-   "image": "https://icdn.lenta.ru/images/2026/11/28/19/20261128193856659/pic_f0f4cb816ed8da7af89e3c1c228b4323.jpeg",
-   "source": "Lenta.ru",
-   "topic": "Общество",
-   "date": "2026-11-28T16:46:00+00:00"
   },
   {
    "title": "Насколько твои мама и папа близки? Считаем кооэфицент инбридинга по данным Генотек",
@@ -587,42 +596,6 @@
    "date": "2026-11-28T16:44:07+00:00"
   },
   {
-   "title": "Каштанов оценил массовую драку фанатов на матче «Торпедо»",
-   "url": "https://lenta.ru/news/2026/11/28/kashtanov-otsenil-massovuyu-draku-fanatov-na-matche-torpedo/",
-   "summary": "",
-   "image": "https://icdn.lenta.ru/images/2026/11/28/19/20261128195255339/pic_51348538df9cc3f837989f1f5dcfaa63.jpg",
-   "source": "Lenta.ru",
-   "topic": "Общество",
-   "date": "2026-11-28T16:42:00+00:00"
-  },
-  {
-   "title": "Украина заказала радары у шведского оборонного концерна",
-   "url": "https://lenta.ru/news/2026/11/28/ukraina-zakazala-radary-u-shvedskogo-oboronnogo-kontserna/",
-   "summary": "",
-   "image": "https://icdn.lenta.ru/images/2026/11/28/19/20261128192400757/pic_b66bba4dc6d3f728fdcd7a875c04442f.jpg",
-   "source": "Lenta.ru",
-   "topic": "Общество",
-   "date": "2026-11-28T16:35:00+00:00"
-  },
-  {
-   "title": "В Албании произошли столкновения полиции с протестующими. Видео",
-   "url": "https://www.rbc.ru/rbcfreenews/6b0af39314224d5892043868",
-   "summary": "Полиция применила слезоточивый газ и водометы против участников антиправительственной акции в Тиране, сообщает Al Arabiya со ссылкой на AFP.",
-   "image": "https://s0.rbk.ru/v6_top_pics/media/img/4/84/907958844277844.jpeg",
-   "source": "РБК",
-   "topic": "Экономика",
-   "date": "2026-11-28T16:32:11+00:00"
-  },
-  {
-   "title": "Раскрыто состояние детей из семьи умершей от голода девочки в Вологде",
-   "url": "https://lenta.ru/news/2026/11/28/raskryto-sostoyanie-detey-iz-semi-umershey-ot-goloda-devochki-v-vologde/",
-   "summary": "",
-   "image": "https://icdn.lenta.ru/images/2026/11/28/19/20261128193721928/pic_838d72ed39ce8ef493cdf02b73d2004c.jpeg",
-   "source": "Lenta.ru",
-   "topic": "Общество",
-   "date": "2026-11-28T16:31:00+00:00"
-  },
-  {
    "title": "Рукопожатие проходит, а данные нет: до программы доходят 16 384 байта, дальше тишина",
    "url": "https://habr.com/ru/articles/1113584/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1113584",
    "summary": "С некоторых сетей в России соединение с зарубежным сервером выглядит живым. TCP открывается, TLS-рукопожатие проходит, сервер начинает отдавать данные, и примерно через двадцать килобайт поток замирает. Ни RST, ни FIN не приходит, клиент пр",
@@ -630,87 +603,6 @@
    "source": "Хабр",
    "topic": "Технологии",
    "date": "2026-11-28T16:30:29+00:00"
-  },
-  {
-   "title": "Уроженка России сообщила о политическом преследовании в США",
-   "url": "https://lenta.ru/news/2026/11/28/urozhenka-rossii-soobschila-o-politicheskom-presledovanii-v-ssha/",
-   "summary": "",
-   "image": "https://icdn.lenta.ru/images/2026/11/28/19/20261128191941549/pic_c4ce473dcb80df70f194c2e09febee80.jpg",
-   "source": "Lenta.ru",
-   "topic": "Общество",
-   "date": "2026-11-28T16:29:00+00:00"
-  },
-  {
-   "title": "Президент Колумбии вышел на рейды против банд с пистолетом на поясе",
-   "url": "https://www.rbc.ru/rbcfreenews/6b0af817790e686f1a085eaf",
-   "summary": "Президент Колумбии Абелардо де ла Эсприэлья с пистолетом на поясе стал лично участвовать в операциях против вооруженных группировок, которые финансируют свою деятельность за счет торговли кокаином, сообщает The Wall Street Journal (WSJ).",
-   "image": "https://s0.rbk.ru/v6_top_pics/media/img/5/12/387958840757125.jpeg",
-   "source": "РБК",
-   "topic": "Экономика",
-   "date": "2026-11-28T16:28:44+00:00"
-  },
-  {
-   "title": "На протестах за отставку премьера Албании произошли столкновения",
-   "url": "https://www.rbc.ru/society/28/11/2026/6b0af12a1f36f358c114bc3c",
-   "summary": "Тысячи человек вышли на улицы с требованием отставки действующего премьер-министра в Тиране. Полиция для оттеснения протестующих применила слезоточивый газ и водометы",
-   "image": "https://s0.rbk.ru/v6_top_pics/media/img/0/64/987958842663640.jpeg",
-   "source": "РБК",
-   "topic": "Экономика",
-   "date": "2026-11-28T16:25:09+00:00"
-  },
-  {
-   "title": "Владельцам смартфонов назвали угрожающую личной информации привычку",
-   "url": "https://lenta.ru/news/2026/11/28/vladeltsam-smartfonov-nazvali-ugrozhayuschuyu-lichnoy-informatsii-privychku/",
-   "summary": "",
-   "image": "https://icdn.lenta.ru/images/2026/11/28/19/20261128192608434/pic_fece7b2ec7823cf4f4b9aeb21422dc8f.jpg",
-   "source": "Lenta.ru",
-   "topic": "Общество",
-   "date": "2026-11-28T16:25:00+00:00"
-  },
-  {
-   "title": "Семья умершей от голода девочки в Вологде отказывалась от помощи с продуктами",
-   "url": "https://lenta.ru/news/2026/11/28/semya-umershey-ot-goloda-devochki-v-vologde-otkazyvalas-ot-pomoschi-s-produktami/",
-   "summary": "",
-   "image": "https://icdn.lenta.ru/images/2026/11/28/19/20261128192226191/pic_3091e04693311d48ec08385de630e5e3.jpg",
-   "source": "Lenta.ru",
-   "topic": "Общество",
-   "date": "2026-11-28T16:23:00+00:00"
-  },
-  {
-   "title": "Экс-замгубернатора ЯНАО арестовали в Подмосковье",
-   "url": "https://www.rbc.ru/society/28/11/2026/6b0afbf4a95d7485953944fc",
-   "summary": "Суд заключил его под стражу на два месяца по делу о превышении должностных полномочий, сообщило Ura.ru. Емельянов занимал должность заместителя губернатора ЯНАО с сентября 2023 года по август 2026-го",
-   "image": "https://s0.rbk.ru/v6_top_pics/media/img/7/38/267958836770387.jpeg",
-   "source": "РБК",
-   "topic": "Экономика",
-   "date": "2026-11-28T16:22:08+00:00"
-  },
-  {
-   "title": "Клуб Ковальчука потерпел восьмое подряд поражение в КХЛ",
-   "url": "https://www.rbc.ru/sport/28/11/2026/6b0afe2441266c5bdbce4015",
-   "summary": "«Шанхай Дрэгонс» уступил «Сочи» со счетом 2:3",
-   "image": "https://s0.rbk.ru/v6_top_pics/media/img/4/56/427958828702564.jpeg",
-   "source": "РБК",
-   "topic": "Экономика",
-   "date": "2026-11-28T16:20:26+00:00"
-  },
-  {
-   "title": "В российском регионе четверо подростков с пистолетом напали на несовершеннолетнего",
-   "url": "https://lenta.ru/news/2026/11/28/v-rossiyskom-regione-chetvero-podrostkov-s-pistoletom-napali-na-nesovershennoletnego/",
-   "summary": "",
-   "image": "https://icdn.lenta.ru/images/2026/11/28/19/20261128191504254/pic_ac295aad249803e32456a62b85e3b572.jpg",
-   "source": "Lenta.ru",
-   "topic": "Общество",
-   "date": "2026-11-28T16:15:00+00:00"
-  },
-  {
-   "title": "Швеция выиграла супермикст на первом этапе Кубка мира",
-   "url": "https://lenta.ru/news/2026/11/28/shvetsiya-vyigrala-supermikst-na-pervom-etape-kubka-mira/",
-   "summary": "",
-   "image": "https://icdn.lenta.ru/images/2026/11/28/19/20261128191107771/pic_9b1e57eb5d174c1c762e093ca2e548f4.jpeg",
-   "source": "Lenta.ru",
-   "topic": "Общество",
-   "date": "2026-11-28T16:09:00+00:00"
   },
   {
    "title": "Собираем нативные iOS (.ipa) и macOS (.app) на Windows без Mac через WSL2, Swift 6 и xtool",
@@ -722,24 +614,6 @@
    "date": "2026-11-28T16:04:56+00:00"
   },
   {
-   "title": "На прямую линию с Путиным поступило около 205 тыс. обращений",
-   "url": "https://www.rbc.ru/rbcfreenews/6b0af68ed2634886737721fc",
-   "summary": "Число обращений на прямую линию с президентом России Владимиром Путиным достигло порядка 205 тыс.",
-   "image": "https://s0.rbk.ru/v6_top_pics/media/img/8/84/267958823098848.jpeg",
-   "source": "РБК",
-   "topic": "Экономика",
-   "date": "2026-11-28T15:59:39+00:00"
-  },
-  {
-   "title": "После массовой драки болельщиков на матче «Торпедо» задержали 74 человека",
-   "url": "https://www.rbc.ru/sport/28/11/2026/6b0af758d561dba2df866fe2",
-   "summary": "Драка произошла 27 ноября в конце первого тайма матча Первой лиги «Торпедо» — «СКА-Хабаровск»",
-   "image": "https://s0.rbk.ru/v6_top_pics/media/img/2/36/307958808885362.jpeg",
-   "source": "РБК",
-   "topic": "Экономика",
-   "date": "2026-11-28T15:55:05+00:00"
-  },
-  {
    "title": "Убрать пол и возраст из скоринга мало: 9 ловушек аудита предвзятости через SHAP и LIME",
    "url": "https://habr.com/ru/articles/1113578/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1113578",
    "summary": "Банк убирает из GBDT-скоринга колонки gender и age, комплаенс ставит галочку, модель уходит в прод. Но разрыв в одобрениях между мужчинами и женщинами никуда не девается: регион, профессия и канал подачи заявки несут ту же информацию, и бус",
@@ -747,24 +621,6 @@
    "source": "Хабр",
    "topic": "Технологии",
    "date": "2026-11-28T15:53:14+00:00"
-  },
-  {
-   "title": "Guardian назвала миллиардеров, чьи связи с Трампом проверят демократы",
-   "url": "https://www.rbc.ru/politics/28/11/2026/6b0ae233eeafe661cd57d9e9",
-   "summary": "После получения контроля над конгрессом в результате победы на промежуточных выборах Демократическая партия намерена провести расследования в отношении нескольких миллиардеров, связанных с движением MAGA",
-   "image": "https://s0.rbk.ru/v6_top_pics/media/img/6/16/267958807283166.jpeg",
-   "source": "РБК",
-   "topic": "Экономика",
-   "date": "2026-11-28T15:35:17+00:00"
-  },
-  {
-   "title": "Минтранс сообщил о переговорах по запуску авиасообщения с Малайзией",
-   "url": "https://www.rbc.ru/rbcfreenews/6b0aec2914224d5892043845",
-   "summary": "Россия ведет переговоры по запуску авиасообщения с Малайзией, сообщил в интервью ТАСС глава Минтранса Дмитрий Ядров.",
-   "image": "https://s0.rbk.ru/v6_top_pics/media/img/3/70/297958804901703.jpeg",
-   "source": "РБК",
-   "topic": "Экономика",
-   "date": "2026-11-28T15:32:29+00:00"
   },
   {
    "title": "От коллекции MP3 до self‑hosted музыкального сервиса",
@@ -794,7 +650,7 @@
    "date": "2026-11-28T14:37:16+00:00"
   },
   {
-   "title": "После хайпа ИИ-агенты оставят рутину коду",
+   "title": "После хайпа ИИ‑агенты оставят рутину коду",
    "url": "https://habr.com/ru/articles/1113564/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1113564",
    "summary": "Хайп вокруг «ИИ-трансформации» схлопнется, когда бизнес перестанет платить за слова. Качество моделей тут ни при чём. Останется конкретный процесс с болью и метрикой, а слово «ИИ» в его описании станет необязательным.В заметке описано что у",
    "image": "",
@@ -812,7 +668,7 @@
    "date": "2026-11-28T14:23:30+00:00"
   },
   {
-   "title": "Квест на 192 гигабайта RAM: как заставить Windows 11 и VirtualBox отдать всю RAM под локальный ИИ и “зоопарк” агентов",
+   "title": "Квест на 192 гигабайта RAM: как заставить Windows 11 и VirtualBox отдать всю RAM под локальный ИИ и «зоопарк» агентов",
    "url": "https://habr.com/ru/articles/1113562/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1113562",
    "summary": "Представьте ситуацию: у вас под рукой рабочая станция мечты. Внутри - свежий i9 Core Ultra (285K), профессиональная видеокарта NVIDIA RTX 4000 Ada / Blackwell (24 ГБ VRAM), два скоростных Samsung 990 Pro по 2 ТБ и “барские” (но ещё не “царс",
    "image": "",
@@ -821,85 +677,13 @@
    "date": "2026-11-28T14:16:58+00:00"
   },
   {
-   "title": "Neo FreeRunner — оживляем и изучаем схемотехнику единственного настоящего Open-Source и Open-Hardware смартфона на Linux",
+   "title": "Neo FreeRunner — оживляем и изучаем схемотехнику единственного настоящего Open‑Source и Open‑Hardware смартфона на Linux",
    "url": "https://habr.com/ru/companies/timeweb/articles/1113486/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1113486",
    "summary": "Осторожно: Это настоящая технарская статья без нейрослопа и успешного успеха. Если вам интересны хардкорные статьи с ремонтом, разборами схемотехники и железа - материал обязателен к прочтению! В 2007 году, тайваньская компания FIC решила с",
    "image": "",
    "source": "Хабр",
    "topic": "Технологии",
    "date": "2026-11-28T14:13:11+00:00"
-  },
-  {
-   "title": "Пересел с Claude Code на Antigravity, мои впечатления через неделю использования",
-   "url": "https://habr.com/ru/articles/1113558/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1113558",
-   "summary": "Неделю назад я целиком переехал с Claude Code и Opus 5.5 на Google Antigravity и Gemini 4 Neon за $200. Первые два дня я был в шаге от того, чтобы плюнуть и вернуться к Anthropic: агент намертво зависал и рвал запись файлов. А потом я разоб",
-   "image": "",
-   "source": "Хабр",
-   "topic": "Технологии",
-   "date": "2026-11-28T13:56:06+00:00"
-  },
-  {
-   "title": "«Что поменялось в 1С с заливки таблиц?» Простой мониторинг метаданных на Airflow и PostgreSQL",
-   "url": "https://habr.com/ru/articles/1113556/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1113556",
-   "summary": "«Что поменялось в 1С с заливки таблиц?» Простой мониторинг метаданных на Airflow и PostgreSQLПроблема в том, что базы 1С не стоят на месте. Разработчики 1С регулярно что-то в них меняют. но что если все из за их изменений у нас ломаются заг",
-   "image": "",
-   "source": "Хабр",
-   "topic": "Технологии",
-   "date": "2026-11-28T13:50:45+00:00"
-  },
-  {
-   "title": "Нейросети всё чаще ссылаются на YouTube — где лежит ответ: в заголовке, описании, субтитрах или под видео?",
-   "url": "https://habr.com/ru/articles/1113554/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1113554",
-   "summary": "На одном созвоне клиент спросил: нейросети всё чаще ссылаются на YouTube — пора ли снимать ролики и что оптимизировать: заголовок, описание, субтитры или ссылку под видео? Мы с командой ответили по классике: делайте понятные заголовки, глав",
-   "image": "",
-   "source": "Хабр",
-   "topic": "Технологии",
-   "date": "2026-11-28T13:19:55+00:00"
-  },
-  {
-   "title": "Я один, агентов много: от идеи GrowPath до продакшена",
-   "url": "https://habr.com/ru/articles/1113552/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1113552",
-   "summary": "Интересный проект, как рог изобилия. Чем больше делаешь, тем больше идей. Одну фичу запустил — увидел ещё три, которые сделали продукт полезнее. Вместе с идеями росло и количество чатов. Ловишь себя в какой-то момент, что похож на того волк",
-   "image": "",
-   "source": "Хабр",
-   "topic": "Технологии",
-   "date": "2026-11-28T13:12:51+00:00"
-  },
-  {
-   "title": "[Перевод] 64 PR до обеда: как ИИ‑агенты ускорили разработку, а я стал узким местом",
-   "url": "https://habr.com/ru/companies/otus/articles/1108096/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1108096",
-   "summary": "64 пулл-реквеста за два часа — впечатляющий результат работы ИИ‑агентов. Но чем быстрее агенты пишут и объединяют код, тем острее становится вопрос контроля качества: как убедиться, что изменения действительно готовы к релизу? Рассмотрим оп",
-   "image": "",
-   "source": "Хабр",
-   "topic": "Технологии",
-   "date": "2026-11-28T13:05:28+00:00"
-  },
-  {
-   "title": "«Народный стратокастер» Yamaha Pacifica 112J",
-   "url": "https://habr.com/ru/companies/ruvds/articles/1083148/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1083148",
-   "summary": "Привет, Хабр! Эту новую электрогитару очаровательной расцветки Sonic Blue принесли мне для первичной отстройки после покупки в интернет-магазине.Приобретение более дорогих инструментов престижных брендов обычно предполагает обязательную пре",
-   "image": "",
-   "source": "Хабр",
-   "topic": "Технологии",
-   "date": "2026-11-28T13:01:27+00:00"
-  },
-  {
-   "title": "SAFe Coaches Handbook — Глава 5. Мероприятия Команды во время Итерации",
-   "url": "https://habr.com/ru/articles/1111770/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1111770",
-   "summary": "Всем приветы!Немного почитать вам на выходных;) Продолжаю делиться переводом книги SAFe Coaches Handbook — Darren Wilmshurst. Читать далее",
-   "image": "",
-   "source": "Хабр",
-   "topic": "Технологии",
-   "date": "2026-11-28T13:00:27+00:00"
-  },
-  {
-   "title": "«error_page 502 → /502.html» убивает корзину и SEO: правильный перехват 5xx/429 на reverse proxy",
-   "url": "https://habr.com/ru/articles/1113546/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1113546",
-   "summary": "20:30, пик трафика. Планировщик запускает тяжёлую выгрузку остатков из 1С, а внешний мониторинг пингует закэшированную главную и рисует аптайм 99,98%. В эту же минуту реальные покупатели на кнопке «Оплатить» ловят 504 Gateway Time-out — а с",
-   "image": "",
-   "source": "Хабр",
-   "topic": "Технологии",
-   "date": "2026-11-28T12:53:12+00:00"
   },
   {
    "title": "Слухи о взломе RSA с помощью ИИ набирают обороты — что будет с интернетом, если они подтвердятся",
@@ -1116,15 +900,6 @@
    "source": "3DNews",
    "topic": "Технологии",
    "date": "2026-11-25T20:18:00+00:00"
-  },
-  {
-   "title": "Орбиту заставят дата-центрами: SpaceX получила добро на запуск миллиона спутников",
-   "url": "https://3dnews.ru/1151816",
-   "summary": "Федеральная комиссия по связи (FCC) США одобрила заявку SpaceX на развёртывание на орбите 1 млн спутников, оснащённых вычислительным оборудованием, которые будут использоваться в качестве космических центров обработки данных. Против одобрен",
-   "image": "https://3dnews.ru/assets/external/illustrations/2026/11/25/1151816/spacex-Ptd-iTdrCJM-unsplash.jpg",
-   "source": "3DNews",
-   "topic": "Технологии",
-   "date": "2026-11-25T19:57:00+00:00"
   }
  ]
 }

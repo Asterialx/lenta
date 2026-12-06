@@ -1,716 +1,914 @@
 {
- "updated": "2026-12-06T03:52:27.278853+00:00",
+ "updated": "2026-12-06T13:05:45.150258+00:00",
  "items": [
   {
-   "title": "«Нэшвилл» — «Коламбус»: видеообзор матча НХЛ",
-   "url": "https://www.sport-express.ru/hockey/nhl/news/neshvill-kolambus-videoobzor-matcha-nhl-5-dekabrya-2026-2483025/",
-   "summary": "«Коламбус» на выезде обыграл «Нэшвилл» в матче регулярного чемпионата НХЛ — 2:1.",
-   "image": "",
-   "source": "Спорт-Экспресс",
-   "topic": "Спорт",
-   "date": "2026-12-06T03:49:00+00:00"
-  },
-  {
-   "title": "В Финляндии допустили размещение дальнобойных ракет НАТО",
-   "url": "https://lenta.ru/news/2026/12/06/v-finlyandii-dopustili-razmeschenie-dalnoboynyh-raket-nato/",
-   "summary": "",
-   "image": "https://icdn.lenta.ru/images/2026/12/06/06/20261206064808593/pic_adac7ec82ab4b437dbe264ea213ffd1f.jpg",
-   "source": "Lenta.ru",
-   "topic": "Общество",
-   "date": "2026-12-06T03:47:00+00:00"
-  },
-  {
-   "title": "НХЛ, расписание и результаты 5-6 декабря: «Вашингтон» разгромил «Калгари», «Оттава» победила «Тампу», «Миннесота» — «Филадельфия». Все матчи",
-   "url": "https://www.sport-express.ru/hockey/nhl/news/nhl-raspisanie-rezultaty-i-video-golov-5-i-6-dekabrya-2026-kalgari-vashington-ottava-tampa-minnesota-filadelfiya-2482719/",
-   "summary": "Матчи регулярного чемпионата НХЛ.",
-   "image": "",
-   "source": "Спорт-Экспресс",
-   "topic": "Спорт",
-   "date": "2026-12-06T03:47:00+00:00"
-  },
-  {
-   "title": "Актер Андрей Губин погиб на СВО",
-   "url": "https://lenta.ru/news/2026/12/06/akter-andrey-gubin-pogib-na-svo/",
-   "summary": "",
-   "image": "https://icdn.lenta.ru/images/2026/12/06/06/20261206064103224/pic_1df67087560fbe49417425668a0e7e93.jpg",
-   "source": "Lenta.ru",
-   "topic": "Общество",
-   "date": "2026-12-06T03:41:18+00:00"
-  },
-  {
-   "title": "В России обратились с призывом к странам НАТО",
-   "url": "https://lenta.ru/news/2026/12/06/v-rossii-prizvali-strany-nato-vyvesti-voyska-iz-vostochnoy-evropy/",
-   "summary": "",
-   "image": "https://icdn.lenta.ru/images/2026/12/06/06/20261206063954297/pic_4591ee9a267e1962deeba7f4f934191f.jpg",
-   "source": "Lenta.ru",
-   "topic": "Общество",
-   "date": "2026-12-06T03:36:00+00:00"
-  },
-  {
-   "title": "«Миннесота» переиграла «Филадельфию», Шабанов забил гол, у Мичкова передача",
-   "url": "https://www.sport-express.ru/hockey/nhl/news/minnesota-filadelfiya-schet-2-1-rezultat-matcha-nhl-6-dekabrya-2026-2483022/",
-   "summary": "«Миннесота» победила «Филадельфию» в домашнем матче регулярного чемпионата НХЛ — 2:1.",
-   "image": "",
-   "source": "Спорт-Экспресс",
-   "topic": "Спорт",
-   "date": "2026-12-06T03:36:00+00:00"
-  },
-  {
-   "title": "Экс-премьер Польши возмутился сносу памятника Ахматовой в Киеве",
-   "url": "https://lenta.ru/news/2026/12/06/eks-premier-polshi-vozmutilsya-snosu-pamyatnika-ahmatovoy-v-kieve/",
-   "summary": "",
-   "image": "https://icdn.lenta.ru/images/2026/12/06/06/20261206063357566/pic_8c5d529a3d208cb85ff74cfc1c000aee.jpg",
-   "source": "Lenta.ru",
-   "topic": "Общество",
-   "date": "2026-12-06T03:35:00+00:00"
-  },
-  {
-   "title": "Хатсон стал первым защитником-новичком в истории «Вашингтона» с четырьмя голевыми передачами за матч",
-   "url": "https://www.sport-express.ru/hockey/nhl/news/hatson-stal-pervym-zaschitnikom-novichkom-v-istorii-vashingtona-s-chetyrmya-golevymi-peredachami-za-match-2483021/",
-   "summary": "Защитник «Вашингтона» Коул Хатсон отметился четырьмя результативными передачами в гостевом матче регулярного чемпионата НХЛ против «Калгари» (10:3).",
-   "image": "",
-   "source": "Спорт-Экспресс",
-   "topic": "Спорт",
-   "date": "2026-12-06T03:34:00+00:00"
-  },
-  {
-   "title": "Строум: «Если находишь Овечкина в его «офисе», он редко промахивается»",
-   "url": "https://www.sport-express.ru/hockey/nhl/news/napadayuschiy-vashingtona-dilan-stroum-esli-nahodish-aleksandra-ovechkina-v-ego-ofise-on-redko-promahivaetsya-2483020/",
-   "summary": "Нападающий «Вашингтона» Дилан Строум прокомментировал игру своего партнера по команде российского форварда Александра Овечкина в гостевом матче регулярного чемпионата НХЛ с «Калгари» (10:3).",
-   "image": "",
-   "source": "Спорт-Экспресс",
-   "topic": "Спорт",
-   "date": "2026-12-06T03:33:00+00:00"
-  },
-  {
-   "title": "В Польше пожаловались на решение ЕС по России",
-   "url": "https://lenta.ru/news/2026/12/06/v-polshe-pozhalovalis-na-reshenie-es-po-rossii/",
-   "summary": "",
-   "image": "https://icdn.lenta.ru/images/2026/12/06/06/20261206063113592/pic_c6fb1e0c550f6136b2778f606eff9523.jpg",
-   "source": "Lenta.ru",
-   "topic": "Общество",
-   "date": "2026-12-06T03:31:00+00:00"
-  },
-  {
-   "title": "Россиян предупредили о вредном влиянии мигающих гирлянд на зрение",
-   "url": "https://lenta.ru/news/2026/12/06/rossiyan-predupredili-o-vrednom-vliyanii-migayuschih-girlyand-na-zrenie/",
-   "summary": "",
-   "image": "https://icdn.lenta.ru/images/2026/12/04/14/20261204142230769/pic_5c5a4b274c1d7d0b67ba1684d9d7f9c2.jpg",
-   "source": "Lenta.ru",
-   "topic": "Общество",
-   "date": "2026-12-06T03:30:37+00:00"
-  },
-  {
-   "title": "Выпуск дистрибутива Parrot OS 7.5 для этичного хакинга с ядром Linux 7.2",
-   "url": "https://habr.com/ru/articles/1116348/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1116348",
-   "summary": "В начале декабря 2026 года компания Parrot Security представила дистрибутив Parrot OS 7.5 на базе Debian 13.6 Trixie и ядра Linux 7.2. Решение ориентировано на безопасность и предназначено для тестирования сетевых систем и этичного хакинга.",
+   "title": "Короткомензурная электрогитара Jackson JS Series RR Minion JS1X",
+   "url": "https://habr.com/ru/companies/ruvds/articles/1086856/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1086856",
+   "summary": "Привет, Хабр! Несмотря на полуигрушечный размер, перед нами серьёзный музыкальный инструмент для металла с прекрасной играбельностью, позволяющей исполнять не только риффы, но и быстрые соло.Однако спустя всего лишь несколько месяцев активн",
    "image": "",
    "source": "Хабр",
    "topic": "Технологии",
-   "date": "2026-12-06T03:29:06+00:00"
+   "date": "2026-12-06T13:01:30+00:00"
   },
   {
-   "title": "КСИР сообщил о подрыве пяти танкеров на минах в Ормузском проливе",
-   "url": "https://www.rbc.ru/rbcfreenews/6b14d295804aa908336a8f27",
-   "summary": "Пять нефтяных танкеров подорвались на минах и загорелись при попытке пройти через Ормузский пролив по маршруту, не согласованному с иранскими властями.",
-   "image": "",
-   "source": "РБК",
-   "topic": "Экономика",
-   "date": "2026-12-06T03:24:33+00:00"
-  },
-  {
-   "title": "НАТО провело крупнейшие в своей истории киберучения",
-   "url": "https://www.rbc.ru/politics/06/12/2026/6b14d3be63dd85c73c53b744",
-   "summary": "В ходе учений страны НАТО выявляли вредоносную активность, оценивали ее оперативные последствия, включая возможные нарушения работы систем связи, командования, управления, а также координировали ответные меры",
-   "image": "",
-   "source": "РБК",
-   "topic": "Экономика",
-   "date": "2026-12-06T03:21:39+00:00"
-  },
-  {
-   "title": "Профессор прокомментировал утекший в сеть разговор Макрона и Бернема",
-   "url": "https://lenta.ru/news/2026/12/06/v-kitae-prokommentirovali-utekshiy-v-set-razgovor-makrona-i-bernema/",
+   "title": "На Украине допустили разделение страны надвое",
+   "url": "https://lenta.ru/news/2026/12/06/na-ukraine-dopustili-razdelenie-strany-nadvoe/",
    "summary": "",
-   "image": "https://icdn.lenta.ru/images/2026/12/06/06/20261206062104568/pic_0b74e0e8cf060dfc6142bf5dcd2ff4f8.jpg",
+   "image": "https://icdn.lenta.ru/images/2026/12/06/16/20261206160213141/pic_927794d0f8363fa6625fbd2ce0ba10fe.jpg",
    "source": "Lenta.ru",
    "topic": "Общество",
-   "date": "2026-12-06T03:19:00+00:00"
+   "date": "2026-12-06T13:01:13+00:00"
   },
   {
-   "title": "«Монреаль» — «Флорида»: видеообзор матча НХЛ",
-   "url": "https://www.sport-express.ru/hockey/nhl/news/monreal-florida-videoobzor-matcha-nhl-5-dekabrya-2026-2483024/",
-   "summary": "«Монреаль» на своем льду одержал победу над «Флоридой» в матче регулярного чемпионата НХЛ — 4:2.",
+   "title": "«Спартак» — «Динамо»: прямая трансляция матча РПЛ",
+   "url": "https://www.sport-express.ru/football/rfpl/news/spartak-dinamo-pryamaya-translyaciya-matcha-rpl-smotret-onlayn-6-dekabrya-2026-2483070/",
+   "summary": "Игра пройдет на «Лукойл Арене» в Москве. Стартовый свисток прозвучит в 17.00 по московскому времени.",
    "image": "",
    "source": "Спорт-Экспресс",
    "topic": "Спорт",
-   "date": "2026-12-06T03:19:00+00:00"
+   "date": "2026-12-06T13:00:01+00:00"
   },
   {
-   "title": "Названы главные ошибки работников на каникулах",
-   "url": "https://lenta.ru/news/2026/12/06/nazvany-glavnye-oshibki-rabotnikov-na-kanikulah/",
+   "title": "Атлетам рассказали, как выбрать беговой жилет для трейла",
+   "url": "https://www.sport-express.ru/trops/equip/news/atletam-rasskazali-kak-vybrat-begovoy-zhilet-dlya-treyla-2482383/",
+   "summary": "Для короткой пробежки жилет может быть не нужен, а на длинном маршруте он помогает разместить воду, питание, одежду и обязательные вещи.",
+   "image": "",
+   "source": "Спорт-Экспресс",
+   "topic": "Спорт",
+   "date": "2026-12-06T13:00:00+00:00"
+  },
+  {
+   "title": "Франция выиграла женскую эстафету на этапе Кубка мира по биатлону в Хохфильцене",
+   "url": "https://www.sport-express.ru/biathlon/news/kubok-mira-po-biatlonu-2026-rezultat-zhenskoy-estafety-4x6-km-v-hohfilcene-6-dekabrya-2483162/",
+   "summary": "Женская сборная Франции стала победителем эстафеты 4x6 км на втором этапе Кубка мира по биатлону в Хохфильцене (Австрия).",
+   "image": "",
+   "source": "Спорт-Экспресс",
+   "topic": "Спорт",
+   "date": "2026-12-06T12:58:00+00:00"
+  },
+  {
+   "title": "«Факел» — «Ростов»: нападающий ростовчан Олусегун оформил дубль с добивания после пенальти",
+   "url": "https://www.sport-express.ru/football/rfpl/news/fakel-rostov-napadayuschiy-rostovchan-olusegun-oformil-dubl-2483164/",
+   "summary": "Нападающий «Ростова» Олакунле Олусегун вывел ростовчан вперед в матче 17-го тура РПЛ против «Факела» на 62-й минуте.",
+   "image": "",
+   "source": "Спорт-Экспресс",
+   "topic": "Спорт",
+   "date": "2026-12-06T12:55:00+00:00"
+  },
+  {
+   "title": "Медведева переизбрали главой «Единой России»",
+   "url": "https://lenta.ru/news/2026/12/06/medvedeva-pereizbrali-glavoy-edinoy-rossii/",
    "summary": "",
-   "image": "https://icdn.lenta.ru/images/2026/12/06/06/20261206061535237/pic_66ae67b8d8d474e17a78e185c84ddaa7.jpg",
+   "image": "https://icdn.lenta.ru/images/2026/12/06/15/20261206154018509/pic_3722ae2f5897c5404842a62231be5517.jpg",
    "source": "Lenta.ru",
    "topic": "Общество",
-   "date": "2026-12-06T03:15:32+00:00"
+   "date": "2026-12-06T12:53:01+00:00"
   },
   {
-   "title": "Россияне стали менять кофейные привычки",
-   "url": "https://lenta.ru/news/2026/12/06/rossiyane-stali-menyat-kofeynye-privychki/",
-   "summary": "",
-   "image": "https://icdn.lenta.ru/images/2026/12/06/06/20261206061249069/pic_57fdfd183d1e070c611a2e1df01e65dd.jpg",
-   "source": "Lenta.ru",
-   "topic": "Общество",
-   "date": "2026-12-06T03:14:08+00:00"
+   "title": "«Спартак» — «Динамо»: стартовые составы команд на матч РПЛ",
+   "url": "https://www.sport-express.ru/football/rfpl/news/spartak-dinamo-startovye-sostavy-komand-na-match-rpl-2483163/",
+   "summary": "«Спартак» и московское «Динамо» объявили стартовые составы на матч 17-го тура чемпионата России.",
+   "image": "",
+   "source": "Спорт-Экспресс",
+   "topic": "Спорт",
+   "date": "2026-12-06T12:52:00+00:00"
   },
   {
-   "title": "Прогнозирование волатильности",
-   "url": "https://habr.com/ru/articles/1116436/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1116436",
-   "summary": "Почасовые прогнозы реализованной волатильности на 24 часа вперёд с использованием базовых моделей HAR, рыночных признаков и методов машинного обучения.Эксперимент 01 · Регрессия · BTC и ETH · Данные за 2021–2026 годы · Горизонт прогноза — 2",
+   "title": "Кто из экспертов действительно умеет предсказывать будущее? Проверяем десятилетия прогнозов с помощью ИИ",
+   "url": "https://habr.com/ru/articles/1116554/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1116554",
+   "summary": "Мы обычно прислушиваемся к мнениям экономических или политических экспертов. Они высказывают прогнозы о том, что будет дальше. Но часто прогнозы не сбываются. Как понять, кто из экспертов популист, а кому действительно стоит доверять? Пробл",
    "image": "",
    "source": "Хабр",
    "topic": "Технологии",
-   "date": "2026-12-06T03:14:03+00:00"
+   "date": "2026-12-06T12:49:08+00:00"
   },
   {
-   "title": "Названа главная ошибка при высокой температуре тела",
-   "url": "https://lenta.ru/news/2026/12/06/nazvana-glavnaya-oshibka-pri-vysokoy-temperature-tela/",
+   "title": "На Украине погиб победивший в конкурсе «Караоке на Майдане» генерал",
+   "url": "https://lenta.ru/news/2026/12/06/na-ukraine-pogib-pobedivshiy-v-konkurse-karaoke-na-maydane-general/",
    "summary": "",
-   "image": "https://icdn.lenta.ru/images/2026/12/06/06/20261206061223510/pic_ab32db695f0d59768cc94e43703647fa.jpg",
+   "image": "https://icdn.lenta.ru/images/2026/12/06/15/20261206154904390/pic_7529226eebe9d7ef87e51620586bab5d.jpg",
    "source": "Lenta.ru",
    "topic": "Общество",
-   "date": "2026-12-06T03:13:24+00:00"
+   "date": "2026-12-06T12:48:11+00:00"
   },
   {
-   "title": "«Бостон» победил «Детройт» и вышел в полуфинал Кубка НБА",
-   "url": "https://www.sport-express.ru/basketball/nba/news/detroyt-boston-schet-i-rezultat-1-4-finala-kubka-nba-6-dekabrya-2026-2483018/",
-   "summary": "«Бостон» на выезде обыграл «Детройт» в матче четвертьфинала Кубка НБА — 117:103.",
-   "image": "",
-   "source": "Спорт-Экспресс",
-   "topic": "Спорт",
-   "date": "2026-12-06T03:12:00+00:00"
+   "title": "В НХЛ оценили шансы Овечкина побить рекорд Гретцки",
+   "url": "https://lenta.ru/news/2026/12/06/v-nhl-otsenili-shansy-ovechkina-pobit-rekord-grettski/",
+   "summary": "",
+   "image": "https://icdn.lenta.ru/images/2026/12/06/15/20261206152222121/pic_faeb9ac1af318613fbae498eb658eafc.jpg",
+   "source": "Lenta.ru",
+   "topic": "Общество",
+   "date": "2026-12-06T12:47:04+00:00"
   },
   {
-   "title": "«Бостон» — «Детройт»: видеообзор матча НХЛ",
-   "url": "https://www.sport-express.ru/hockey/nhl/news/boston-detroyt-videoobzor-matcha-nhl-5-dekabrya-2026-2483023/",
-   "summary": "«Бостон» на своем льду одержал победу над «Детройтом» в матче регулярного чемпионата НХЛ — 6:3.",
+   "title": "SkillLayer: о самостоятельности программирующих агентов. Часть 1: Права агента и обратная связь",
+   "url": "https://habr.com/ru/articles/1116550/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1116550",
+   "summary": "Это часть 1 из 5.Что такое SkillLayer. Это набор инструментов, который проверяет работу программирующих агентов (Claude Code, Codex) обычным кодом, без участия языковой модели. Когда агент говорит «готово», SkillLayer сам запускает тесты пр",
    "image": "",
-   "source": "Спорт-Экспресс",
-   "topic": "Спорт",
-   "date": "2026-12-06T03:09:00+00:00"
+   "source": "Хабр",
+   "topic": "Технологии",
+   "date": "2026-12-06T12:46:05+00:00"
   },
   {
-   "title": "Telegraph рассказала о нашествии «нейромусора» на улицы Британии",
-   "url": "https://www.rbc.ru/rbcfreenews/6b14cc9cd26da85d5b3b7330",
-   "summary": "В Великобритании растет недовольство массовым использованием изображений, созданных искусственным интеллектом (ИИ), в оформлении рождественских ярмарок, кафе и магазинов.",
-   "image": "",
+   "title": "Адмирал ВС США заявил, что Пекин применил космический перехватчик ракет",
+   "url": "https://www.rbc.ru/rbcfreenews/6b1550f8400dc11a72660994",
+   "summary": "Китай впервые применил оружие космического базирования для перехвата ракеты, запущенной с Земли, передает The New York Times.",
+   "image": "https://s0.rbk.ru/v6_top_pics/media/img/8/40/337965600991408.jpeg",
    "source": "РБК",
    "topic": "Экономика",
-   "date": "2026-12-06T03:07:32+00:00"
+   "date": "2026-12-06T12:45:28+00:00"
   },
   {
-   "title": "Украинским городам предрекли «рекорд» вслед за Киевом",
-   "url": "https://lenta.ru/news/2026/12/06/ukrainskim-gorodam-predrekli-rekord-vsled-za-kievom/",
+   "title": "Виктория Боня призвала наказать блогеров за высказывания о сексуализированном насилии",
+   "url": "https://lenta.ru/news/2026/12/06/viktoriya-bonya-prizvala-nakazat-blogerov-za-vyskazyvaniya-o-seksualizirovannom-nasilii/",
    "summary": "",
-   "image": "https://icdn.lenta.ru/images/2026/12/06/06/20261206060746868/pic_fba6ab596b5208134efa9108895bf96c.jpg",
+   "image": "https://icdn.lenta.ru/images/2026/12/06/15/20261206153128193/pic_aa3ce7364e4f25f7abbb6998fcfb5a92.jpg",
    "source": "Lenta.ru",
    "topic": "Общество",
-   "date": "2026-12-06T03:05:12+00:00"
+   "date": "2026-12-06T12:45:14+00:00"
   },
   {
-   "title": "Раскрыта ситуация вокруг цен на газ для Европы",
-   "url": "https://lenta.ru/news/2026/12/06/raskryta-situatsiya-vokrug-tsen-na-gaz-dlya-evropy/",
+   "title": "Бажина выиграла спринт на первом этапе Кубка России",
+   "url": "https://lenta.ru/news/2026/12/06/bazhina-vyigrala-sprint-na-pervom-etape-kubka-rossii/",
    "summary": "",
-   "image": "https://icdn.lenta.ru/images/2026/12/03/17/20261203171939519/pic_72fe7bf2e6671b457278f00fa8b19edc.jpg",
+   "image": "https://icdn.lenta.ru/images/2026/12/06/15/20261206154717690/pic_0f5d99c4dc1067c73e670dee0065c5fa.jpg",
    "source": "Lenta.ru",
    "topic": "Общество",
-   "date": "2026-12-06T03:01:34+00:00"
+   "date": "2026-12-06T12:44:48+00:00"
   },
   {
-   "title": "Медиатор назвал пять шагов к примирению после ссоры",
-   "url": "https://lenta.ru/news/2026/12/03/mediator-nazval-pyat-shagov-k-primireniyu-posle-ssory/",
+   "title": "В России высказались о копировании технологий США",
+   "url": "https://lenta.ru/news/2026/12/06/v-rossii-vyskazalis-o-kopirovanii-tehnologiy-ssha/",
    "summary": "",
-   "image": "https://icdn.lenta.ru/images/2026/12/03/16/20261203165327660/pic_4fd10834d7fc6e18a92a1c66871fadc0.jpg",
+   "image": "https://icdn.lenta.ru/images/2026/12/06/15/20261206154504219/pic_7e5532d56ff45fc8460b2fb4fc6671b1.jpg",
    "source": "Lenta.ru",
    "topic": "Общество",
-   "date": "2026-12-06T03:01:22+00:00"
+   "date": "2026-12-06T12:43:00+00:00"
   },
   {
-   "title": "Врачи оценили публикации о риске из-за кори у живших на Западе и в СССР",
-   "url": "https://www.rbc.ru/society/06/12/2026/6b14b352804aa908336a8f24",
-   "summary": "Первые прививки от кори в СССР начали ставить в 1968 году и тогда не было понимания, насколько долго длится иммунитет при иммунизации. Ревакцинация появилась позже, когда в школах начали фиксировать крупные вспышки болезни",
+   "title": "Зеленский сделал прогноз по российским ударам",
+   "url": "https://lenta.ru/news/2026/12/06/zelenskiy-sdelal-prognoz-po-rossiyskim-udaram/",
+   "summary": "",
+   "image": "https://icdn.lenta.ru/images/2026/12/06/15/20261206153858475/pic_5730beaecd4ddd7f333255b48bb4dfac.jpg",
+   "source": "Lenta.ru",
+   "topic": "Общество",
+   "date": "2026-12-06T12:40:00+00:00"
+  },
+  {
+   "title": "На Западе испугались за Уиткоффа и Кушнера",
+   "url": "https://lenta.ru/news/2026/12/06/na-zapade-ispugalis-za-uitkoffa-i-kushnera/",
+   "summary": "",
+   "image": "https://icdn.lenta.ru/images/2026/12/06/15/20261206151646710/pic_014a28c96b135db9987b7633917ff0da.jpg",
+   "source": "Lenta.ru",
+   "topic": "Общество",
+   "date": "2026-12-06T12:39:00+00:00"
+  },
+  {
+   "title": "[Перевод] Почему приложение на FastAPI работает медленнее, чем вы думаете",
+   "url": "https://habr.com/ru/companies/cloud_ru/articles/1115770/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1115770",
+   "summary": "Типичные ошибки, которые снижают производительность FastAPI, и способы их исправить. Разберемся, почему приложение на FastAPI может работать медленно и как ускорить API на Python. Читать далее",
    "image": "",
+   "source": "Хабр",
+   "topic": "Технологии",
+   "date": "2026-12-06T12:38:29+00:00"
+  },
+  {
+   "title": "Медальный зачет чемпионата мира по плаванию-2026: Россия заняла четвертое место",
+   "url": "https://www.sport-express.ru/swimming/news/chempionat-mira-po-plavaniyu-2026-itogovyy-medalnyy-zachet-mesto-rossii-i-rezultaty-6-dekabrya-2483159/",
+   "summary": "Сборная России заняла четвертое место в итоговом медальном зачете чемпионата мира по плаванию на короткой воде, который проходил в Пекине (Китай) с 1 по 6 декабря.",
+   "image": "",
+   "source": "Спорт-Экспресс",
+   "topic": "Спорт",
+   "date": "2026-12-06T12:38:00+00:00"
+  },
+  {
+   "title": "Дюжев рассказал, почему не стал участником спецоперации на Украине",
+   "url": "https://www.rbc.ru/rbcfreenews/6b1548bc873c684a148e2405",
+   "summary": "Актер Дмитрий Дюжев хотел отправиться в зону специальной военной операции, но его не отпустила супруга.",
+   "image": "https://s0.rbk.ru/v6_top_pics/media/img/6/06/477965583761066.jpeg",
    "source": "РБК",
    "topic": "Экономика",
-   "date": "2026-12-06T03:00:29+00:00"
+   "date": "2026-12-06T12:37:18+00:00"
   },
   {
-   "title": "«Каролина» победила «Торонто» в овертайме",
-   "url": "https://www.sport-express.ru/hockey/nhl/news/karolina-toronto-schet-4-3-ot-rezultat-matcha-nhl-6-dekabrya-2026-2483017/",
-   "summary": "«Каролина» победила «Торонто» в домашнем матче регулярного чемпионата НХЛ — 4:3 ОТ.",
-   "image": "",
-   "source": "Спорт-Экспресс",
-   "topic": "Спорт",
-   "date": "2026-12-06T02:55:00+00:00"
-  },
-  {
-   "title": "Овечкин — о защитнике Хатсоне: «Он станет звездой в НХЛ»",
-   "url": "https://www.sport-express.ru/hockey/nhl/news/napadayuschiy-vashingtona-aleksandr-ovechkin-o-zaschitnike-koule-hatsone-on-stanet-zvezdoy-v-nhl-2483016/",
-   "summary": "Российский нападающий «Вашингтона» Александр Овечкин прокомментировал игру своего партнера по команде американского защитника Коула Хатсона после победы над «Калгари» (10:3) в гостевом матче регулярного чемпионата НХЛ.",
-   "image": "",
-   "source": "Спорт-Экспресс",
-   "topic": "Спорт",
-   "date": "2026-12-06T02:51:00+00:00"
-  },
-  {
-   "title": "«Оттава» забросила «Тампе» 4 безответные шайбы",
-   "url": "https://www.sport-express.ru/hockey/nhl/news/ottava-tampa-schet-4-0-rezultat-matcha-nhl-6-dekabrya-2026-2483015/",
-   "summary": "«Оттава» победила «Тампу» в домашнем матче регулярного чемпионата НХЛ — 4:0.",
-   "image": "",
-   "source": "Спорт-Экспресс",
-   "topic": "Спорт",
-   "date": "2026-12-06T02:50:00+00:00"
-  },
-  {
-   "title": "«Вегас» обыграл «Виннипег»",
-   "url": "https://www.sport-express.ru/hockey/nhl/news/vegas-vinnipeg-schet-3-2-rezultat-matcha-nhl-6-dekabrya-2026-2483014/",
-   "summary": "«Вегас» победил «Виннипег» в домашнем матче регулярного чемпионата НХЛ — 3:2.",
-   "image": "",
-   "source": "Спорт-Экспресс",
-   "topic": "Спорт",
-   "date": "2026-12-06T02:48:00+00:00"
-  },
-  {
-   "title": "В Британии заявили о тревоге главы МИ-6 из-за инцидента со стенограммой",
-   "url": "https://lenta.ru/news/2026/12/06/v-britanii-zayavili-o-trevoge-glavy-mi-6-iz-za-intsidenta-so-stenogrammoy/",
+   "title": "Медведев перечислил стоящие перед Россией вызовы",
+   "url": "https://lenta.ru/news/2026/12/06/medvedev-perechislil-stoyaschie-pered-rossiey-vyzovy/",
    "summary": "",
-   "image": "https://icdn.lenta.ru/images/2026/12/06/05/20261206054739359/pic_bc5e7b989e7a006dd7adb9bedf99a030.jpg",
+   "image": "https://icdn.lenta.ru/images/2026/12/06/15/20261206152518696/pic_31f22ab98013606eda59cf75793c3964.jpg",
    "source": "Lenta.ru",
    "topic": "Общество",
-   "date": "2026-12-06T02:46:00+00:00"
+   "date": "2026-12-06T12:35:00+00:00"
   },
   {
-   "title": "«Колорадо» переиграл «Рейнджерс» в овертайме, у Гаврикова голевой пас",
-   "url": "https://www.sport-express.ru/hockey/nhl/news/reyndzhers-kolorado-schet-3-4-ot-rezultat-matcha-nhl-6-dekabrya-2026-2483013/",
-   "summary": "«Колорадо» победил «Рейнджерс» в гостевом матче регулярного чемпионата НХЛ — 4:3 ОТ.",
-   "image": "",
-   "source": "Спорт-Экспресс",
-   "topic": "Спорт",
-   "date": "2026-12-06T02:46:00+00:00"
-  },
-  {
-   "title": "«Маск — хороший человек. Гейтс — плохой». Спецпредставитель Путина поддержал критику основателя Microsoft. Что тот сделал?",
-   "url": "https://lenta.ru/news/2026/12/06/long-mask-horoshiy-chelovek-geyts-plohoy-spetspredstavitel-putina-podderzhal-kritiku-osnovatelya-microsoft-chto-on-sdelal/",
+   "title": "Названы продукты для профилактики холестериновых бляшек",
+   "url": "https://lenta.ru/news/2026/12/06/nazvany-produkty-dlya-profilaktiki-holesterinovyh-blyashek/",
    "summary": "",
-   "image": "https://icdn.lenta.ru/images/2026/12/06/05/20261206052813063/pic_33ee23d6077bf240c368f3fb824d00b9.jpg",
+   "image": "https://icdn.lenta.ru/images/2026/12/03/12/20261203121900498/pic_ec48544c8a2c74f8d77c75b3bb531a4e.jpg",
    "source": "Lenta.ru",
    "topic": "Общество",
-   "date": "2026-12-06T02:43:00+00:00"
+   "date": "2026-12-06T12:32:00+00:00"
   },
   {
-   "title": "Францию обвинили в повторении сценария Минских соглашений",
-   "url": "https://lenta.ru/news/2026/12/06/frantsiyu-obvinili-v-povtorenii-stsenariya-minskih-soglasheniy/",
-   "summary": "",
-   "image": "https://icdn.lenta.ru/images/2026/12/06/05/20261206054243729/pic_d82459b47c5020f31bc5725d93f1a959.jpg",
-   "source": "Lenta.ru",
-   "topic": "Общество",
-   "date": "2026-12-06T02:42:48+00:00"
-  },
-  {
-   "title": "NYT сообщила возможную причину крушения F-16 ВВС США у берегов Омана",
-   "url": "https://www.rbc.ru/rbcfreenews/6b14c6c459a8bb285e5da9a4",
-   "summary": "Центральное командование Вооруженных сил США расследует возможное уничтожение американского истребителя F-16 дружественным огнем в Ормузском проливе.",
-   "image": "",
+   "title": "Медведева переизбрали председателем «Единой России»",
+   "url": "https://www.rbc.ru/rbcfreenews/6b1553c2080b3e925a95e789",
+   "summary": "Председатель «Единой России» Дмитрий Медведев на пленарном заседании XXIV съезда был вновь избран на должность, передает корреспондент РБК.",
+   "image": "https://s0.rbk.ru/v6_top_pics/media/img/9/70/337965602286709.jpeg",
    "source": "РБК",
    "topic": "Экономика",
-   "date": "2026-12-06T02:39:19+00:00"
+   "date": "2026-12-06T12:31:12+00:00"
   },
   {
-   "title": "Шабанов забил во втором матче НХЛ подряд",
-   "url": "https://www.sport-express.ru/hockey/nhl/news/minnesota-filadelfiya-maksim-shabanov-zabil-11-y-gol-v-sezone-nhl-2483012/",
-   "summary": "Российский нападающий «Миннесоты» Максим Шабанов забросил шайбу в ворота «Филадельфии» в домашнем матче регулярного чемпионата НХЛ.",
+   "title": "Как заставить ИИ-агента помнить архитектуру на 32 000 узлов: локальный Air-Gapped GraphRAG без облачных токенов",
+   "url": "https://habr.com/ru/articles/1116548/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1116548",
+   "summary": "Почему векторный RAG и гигантские инструкции ломаются после 10 000+ сущностей в кодовой базе? Разбираем локальный четырёхслойный конвейер Air-Gapped GraphRAG от EvoNova Labs на 32 654 узлах AST: двунаправленная инъекция правил проекта, очис",
    "image": "",
-   "source": "Спорт-Экспресс",
-   "topic": "Спорт",
-   "date": "2026-12-06T02:39:00+00:00"
+   "source": "Хабр",
+   "topic": "Технологии",
+   "date": "2026-12-06T12:30:28+00:00"
   },
   {
-   "title": "Защитник «Вашингтона» Хатсон: «Возможность разделить с Овечкиным его последний сезон — это нечто особенное»",
-   "url": "https://www.sport-express.ru/hockey/nhl/news/zaschitnik-vashingtona-koul-hatson-vozmozhnost-razdelit-s-aleksandrom-ovechkinym-ego-posledniy-sezon-eto-nechto-osobennoe-2483011/",
-   "summary": "Защитник «Вашингтона» Коул Хатсон прокомментировал игру своего партнера по команде российского нападающего Александра Овечкина после победы над «Калгари» (10:3) в гостевом матче регулярного чемпионата НХЛ.",
-   "image": "",
-   "source": "Спорт-Экспресс",
-   "topic": "Спорт",
-   "date": "2026-12-06T02:33:00+00:00"
-  },
-  {
-   "title": "Названы риски для здоровья при обезвоживании во время ОРВИ",
-   "url": "https://lenta.ru/news/2026/12/06/nazvany-riski-dlya-zdorovya-pri-obezvozhivanii-vo-vremya-orvi/",
+   "title": "Объявлено о готовности планов по восстановлению Крымского моста",
+   "url": "https://lenta.ru/news/2026/12/06/ob-yavleno-o-gotovnosti-planov-po-vosstanovleniyu-krymskogo-mosta/",
    "summary": "",
-   "image": "https://icdn.lenta.ru/images/2026/12/04/17/20261204170358404/pic_b7d40611e0b80ba7bfff775b71269c7c.jpg",
+   "image": "https://icdn.lenta.ru/images/2026/12/06/15/20261206152107447/pic_9c8abe263a813362a433d773f90cd6b1.jpg",
    "source": "Lenta.ru",
    "topic": "Общество",
-   "date": "2026-12-06T02:30:29+00:00"
+   "date": "2026-12-06T12:29:00+00:00"
   },
   {
-   "title": "Карбери о своем удалении в матче с «Калгари»: «Не успел донести новые инструкции до ребят»",
-   "url": "https://www.sport-express.ru/hockey/nhl/news/trener-vashingtona-spenser-karberi-o-svoem-udalenii-v-matche-s-kalgari-ne-uspel-donesti-novye-instrukcii-do-rebyat-2483010/",
-   "summary": "Главный тренер «Вашингтона» Спенсер Карбери прокомментировал свое удаление до конца игры в гостевом матче регулярного чемпионата НХЛ с «Калгари» (10:3).",
+   "title": "Лихачев исключил связь ЧП в Сарове с ядерными технологиями",
+   "url": "https://www.rbc.ru/society/06/12/2026/6b1550690d2d921555b656c6",
+   "summary": "По словам главы «Росатома», инцидент в Сарове не относится к сфере деятельности МАГАТЭ. Вечером 3 декабря на предприятии в Сарове в результате самоподрыва порохового заряда погибли пять человек",
+   "image": "https://s0.rbk.ru/v6_top_pics/media/img/1/05/337965592583051.jpeg",
+   "source": "РБК",
+   "topic": "Экономика",
+   "date": "2026-12-06T12:28:58+00:00"
+  },
+  {
+   "title": "В России оценили вероятность блокады Калининграда со стороны НАТО",
+   "url": "https://lenta.ru/news/2026/12/06/v-rossii-otsenili-veroyatnost-blokady-kaliningrada-so-storony-nato/",
+   "summary": "",
+   "image": "https://icdn.lenta.ru/images/2026/12/06/15/20261206152358810/pic_4466235e03e20e05c25929a1e1f4f789.jpg",
+   "source": "Lenta.ru",
+   "topic": "Общество",
+   "date": "2026-12-06T12:28:19+00:00"
+  },
+  {
+   "title": "Кузьмина и Студеникин — о бронзе турнира в Загребе: «Совершенно не ожидали, что завоюем медаль»",
+   "url": "https://www.sport-express.ru/figure-skating/news/kuzmina-i-studenikin-o-bronze-turnira-v-zagrebe-sovershenno-ne-ozhidali-chto-zavoyuem-medal-2483156/",
+   "summary": "Российские фигуристы Милана Кузьмина и Дмитрий Студеникин завоевали бронзу в танцах на льду на турнире Golden Spin of Zagreb в Хорватии, набрав 175,38 балла по сумме ритм-танца и произвольного танца. Спортсмены признались, что не рассчитыва",
    "image": "",
    "source": "Спорт-Экспресс",
    "topic": "Спорт",
-   "date": "2026-12-06T02:28:00+00:00"
+   "date": "2026-12-06T12:27:00+00:00"
   },
   {
-   "title": "В Пентагоне оценили дефицит боеприпасов в $45 млрд",
-   "url": "https://www.rbc.ru/politics/06/12/2026/6b14c65c102b24e114f09f3a",
-   "summary": "Финансовый контролер Пентагона заявил, что $45 млрд необходимы для закупки перечня критически важных боеприпасов",
-   "image": "",
-   "source": "РБК",
-   "topic": "Экономика",
-   "date": "2026-12-06T02:25:09+00:00"
-  },
-  {
-   "title": "Овечкин: «Огромное спасибо болельщикам за поддержку на протяжении всей моей карьеры»",
-   "url": "https://www.sport-express.ru/hockey/nhl/news/aleksandr-ovechkin-ogromnoe-spasibo-bolelschikam-za-podderzhku-na-protyazhenii-vsey-moey-karery-2483009/",
-   "summary": "Российский нападающий «Вашингтона» Александр Овечкин прокомментировал поддержку со стороны болельщиков в гостевом матче регулярного чемпионата НХЛ с «Калгари» (10:3).",
+   "title": "«Факел» — «Ростов»: команды обменялись голами в первом тайме",
+   "url": "https://www.sport-express.ru/football/rfpl/news/fakel-rostov-komandy-obmenyalis-golami-v-pervom-tayme-2483154/",
+   "summary": "Первый тайм матча 17-го тура РПЛ между «Факелом» и «Ростовом» завершился вничью — 1:1.",
    "image": "",
    "source": "Спорт-Экспресс",
    "topic": "Спорт",
-   "date": "2026-12-06T02:22:00+00:00"
+   "date": "2026-12-06T12:21:00+00:00"
   },
   {
-   "title": "Глава ЦРУ заявил, что предупредил власти Кубы о венесуэльском сценарии",
-   "url": "https://www.rbc.ru/politics/06/12/2026/6b14c24c102b24e114f09f38",
-   "summary": "Рэтклифф посетил Кубу в мае и провел переговоры с властями. Стороны обсудили экономические вопросы, безопасность и другие вопросы. По словам главы ЦРУ, он также заявил, что Кубу может ждать судьба экс-лидера Венесуэлы",
-   "image": "",
+   "title": "Известный аналитик спешно избавился от биткоинов",
+   "url": "https://lenta.ru/news/2026/12/06/izvestnyy-analitik-speshno-izbavilsya-ot-bitkoinov/",
+   "summary": "",
+   "image": "https://icdn.lenta.ru/images/2026/12/06/15/20261206150729118/pic_a31c826fe517335b34670cb64fd17e3f.jpg",
+   "source": "Lenta.ru",
+   "topic": "Общество",
+   "date": "2026-12-06T12:20:00+00:00"
+  },
+  {
+   "title": "Российские пловцы превзошли мировой рекорд на ЧМ, но уступили золото США",
+   "url": "https://www.rbc.ru/sport/06/12/2026/6b1547418f83e49bf525e0cb",
+   "summary": "Женская команда стала пятой в комбинированной эстафете 4х100 м, но побила рекорд страны. Мужская сборная России стала второй, хотя показала время лучше своего же рекорда мира",
+   "image": "https://s0.rbk.ru/v6_top_pics/media/img/0/57/927965576740570.png",
    "source": "РБК",
    "topic": "Экономика",
-   "date": "2026-12-06T02:04:06+00:00"
+   "date": "2026-12-06T12:19:04+00:00"
+  },
+  {
+   "title": "КХЛ, расписание и результаты 6 декабря: «Лада» — ЦСКА, «Ак Барс» — «Динамо» (Москва). Все матчи",
+   "url": "https://www.sport-express.ru/hockey/khl/news/khl-raspisanie-rezultaty-i-video-golov-6-dekabrya-2026-avangard-amur-barys-spartak-lada-cska-ak-bars-dinamo-moskva-2482765/",
+   "summary": "Матчи ФОНБЕТ чемпионата КХЛ.",
+   "image": "",
+   "source": "Спорт-Экспресс",
+   "topic": "Спорт",
+   "date": "2026-12-06T12:15:01+00:00"
+  },
+  {
+   "title": "«Атлетик» — «Реал»: во сколько начало матча чемпионата Испании, где смотреть трансляцию",
+   "url": "https://www.sport-express.ru/football/spain/news/atletik-real-madrid-vo-skolko-nachalo-matcha-la-ligi-gde-smotret-translyaciyu-6-dekabrya-2026-2483074/",
+   "summary": "Встреча пройдет на стадионе «Сан-Мамес» в Бильбао (Испания) и начнется в 18.15 по московскому времени.",
+   "image": "",
+   "source": "Спорт-Экспресс",
+   "topic": "Спорт",
+   "date": "2026-12-06T12:15:00+00:00"
+  },
+  {
+   "title": "«Факел» — «Ростов»: скорая выехала на поле после падения Бардачева, защитник воронежцев отказался от помощи медбригады",
+   "url": "https://www.sport-express.ru/football/rfpl/news/fakel-rostov-skoraya-vyehala-na-pole-posle-padeniya-bardacheva-zaschitnik-voronezhcev-otkazalsya-ot-pomoschi-medbrigady-2483153/",
+   "summary": "Защитник «Факела» Матвей Бардачев был заменен на 25-й минуте матча 17-го тура РПЛ против «Ростова» по медицинским причинам.",
+   "image": "",
+   "source": "Спорт-Экспресс",
+   "topic": "Спорт",
+   "date": "2026-12-06T12:14:01+00:00"
+  },
+  {
+   "title": "Россия установила исторический рекорд по количеству медалей на ЧМ по плаванию на короткой воде",
+   "url": "https://www.sport-express.ru/swimming/news/rossiya-ustanovila-istoricheskiy-rekord-po-kolichestvu-medaley-na-chm-po-plavaniyu-na-korotkoy-vode-2483152/",
+   "summary": "Сборная России завоевала рекордные 16 медалей на чемпионате мира по плаванию на короткой воде в Пекине (Китай).",
+   "image": "",
+   "source": "Спорт-Экспресс",
+   "topic": "Спорт",
+   "date": "2026-12-06T12:14:00+00:00"
+  },
+  {
+   "title": "Новак назвал сложной ситуацию на топливном рынке России",
+   "url": "https://www.rbc.ru/rbcfreenews/6b154fcc6bd6aa3a732b3823",
+   "summary": "Ситуация с топливом в России остается сложной, однако правительство и нефтяные компании принимают меры для обеспечения потребностей внутреннего рынка, заявил вице-премьер Александр Новак журналистам на XXIV съезде «Единой России», передает ",
+   "image": "https://s0.rbk.ru/v6_top_pics/media/img/3/99/507965588933993.jpeg",
+   "source": "РБК",
+   "topic": "Экономика",
+   "date": "2026-12-06T12:13:59+00:00"
+  },
+  {
+   "title": "[Перевод] Физики поймали антиматерию в ловушку: этот прорыв поможет объяснить, почему существует Вселенная",
+   "url": "https://habr.com/ru/articles/1116540/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1116540",
+   "summary": "Физики из Северо‑Западного университета США достигли беспрецедентного уровня квантового контроля над отдельным позитроном, античастицей электрона. Этот прорыв в перспективе может помочь учёным ответить на один из самых фундаментальных вопро",
+   "image": "",
+   "source": "Хабр",
+   "topic": "Технологии",
+   "date": "2026-12-06T12:12:19+00:00"
+  },
+  {
+   "title": "«Факел» — «Ростов»: Олусегун сравнял счет в матче",
+   "url": "https://www.sport-express.ru/football/rfpl/news/fakel-rostov-olusegun-sravnyal-schet-v-matche-2483151/",
+   "summary": "Нападающий «Ростова» Олакунле Олусегун сравнял счет в матче 17-го тура РПЛ против «Факела» на 39-й минуте.",
+   "image": "",
+   "source": "Спорт-Экспресс",
+   "topic": "Спорт",
+   "date": "2026-12-06T12:10:01+00:00"
   },
   {
    "title": "Чемпионат мира по плаванию в Пекине: расписание и результаты 6 декабря",
    "url": "https://www.sport-express.ru/swimming/news/chempionat-mira-po-plavaniyu-2026-rezultaty-6-dekabrya-finaly-i-medali-2482947/",
-   "summary": "6 декабря в Пекине — шестой, заключительный соревновательный день чемпионата мира по плаванию на короткой воде 2026 года.",
+   "summary": "6 декабря в Пекине прошел шестой, заключительный соревновательный день чемпионата мира по плаванию на короткой воде 2026 года.",
    "image": "",
    "source": "Спорт-Экспресс",
    "topic": "Спорт",
-   "date": "2026-12-06T02:00:00+00:00"
+   "date": "2026-12-06T12:10:00+00:00"
   },
   {
-   "title": "Китайский военкор рассказал о человечности российских бойцов на СВО",
-   "url": "https://lenta.ru/news/2026/12/06/kitayskiy-voenkor-rasskazal-o-chelovechnosti-rossiyskih-boytsov-na-svo/",
-   "summary": "",
-   "image": "https://icdn.lenta.ru/images/2026/12/06/04/20261206045959374/pic_274974c1778ab9530b67cfb67910e3d9.jpg",
-   "source": "Lenta.ru",
-   "topic": "Общество",
-   "date": "2026-12-06T01:59:52+00:00"
-  },
-  {
-   "title": "Трамп назвал казнь бывшего военного психиатра Хасана актом справедливости",
-   "url": "https://www.rbc.ru/rbcfreenews/6b14bf6cada81f285da98d69",
-   "summary": "Казнь бывшего военного психиатра Нидала Хасана, осужденного за массовое убийство на военной базе Форт-Худ в 2009 году, стала актом справедливости.",
-   "image": "",
+   "title": "Сестры — лыжницы из России заняли первые два места в гонке в Швейцарии",
+   "url": "https://www.rbc.ru/sport/06/12/2026/6b1549310079384f4b866619",
+   "summary": "Наталья Терентьева выиграла классическую «разделку» на соревнованиях в Гомсе, ее младшая сестра Дарья Непряева стала второй. Россиянок ранее не пустили на этап Кубка мира в Норвегии",
+   "image": "https://s0.rbk.ru/v6_top_pics/media/img/0/37/477965579282370.png",
    "source": "РБК",
    "topic": "Экономика",
-   "date": "2026-12-06T01:57:44+00:00"
+   "date": "2026-12-06T12:07:39+00:00"
   },
   {
-   "title": "«Вашингтон» после гола Овечкина в ворота «Калгари»: «Отправляю, пока ноутбук не загорелся»",
-   "url": "https://www.sport-express.ru/hockey/nhl/news/vashington-posle-gola-aleksandra-ovechkina-v-vorota-kalgari-v-matche-nhl-otpravlyayu-poka-noutbuk-ne-zagorelsya-2483006/",
-   "summary": "Пресс-служба «Вашингтона» опубликовала несколько постов в соцсети X после гола российского нападающего Александра Овечкина в ворота «Калгари» в гостевом матче регулярного чемпионата НХЛ (10:3).",
-   "image": "",
-   "source": "Спорт-Экспресс",
-   "topic": "Спорт",
-   "date": "2026-12-06T01:57:00+00:00"
-  },
-  {
-   "title": "В США раскрыли неприятное для России последствие поражения Украины",
-   "url": "https://lenta.ru/news/2026/12/06/v-ssha-raskryli-nepriyatnoe-dlya-rossii-posledstvie-porazheniya-ukrainy/",
-   "summary": "",
-   "image": "https://icdn.lenta.ru/images/2026/12/06/04/20261206044427800/pic_05f2a599a644438c03b60828c87e6d30.jpg",
-   "source": "Lenta.ru",
-   "topic": "Общество",
-   "date": "2026-12-06T01:47:00+00:00"
-  },
-  {
-   "title": "Fortune раскрыл смысл стратегии миллиардеров «купи, займи, умри»",
-   "url": "https://www.rbc.ru/finances/06/12/2026/6b14bd98715d491a95aacf0f",
-   "summary": "Богатые люди приобретают активы, стоимость которых растет, берут под их залог кредиты вместо того, чтобы продавать их и платить налог на прирост капитала, сохраняя эти активы до самой смерти",
-   "image": "",
+   "title": "В Мордовии ограничили продажу бензина и дизельного топлива на АЗС",
+   "url": "https://www.rbc.ru/rbcfreenews/6b15452763dd85c73c53b831",
+   "summary": "Временные ограничения на продажу топлива на автозаправочных станциях (АЗС) ввели в Мордовии с 6 декабря, сообщило министерство энергетики и жилищно-коммунального хозяйства (ЖКХ) республики.",
+   "image": "https://s0.rbk.ru/v6_top_pics/media/img/2/35/827965565544352.jpeg",
    "source": "РБК",
    "topic": "Экономика",
-   "date": "2026-12-06T01:45:32+00:00"
+   "date": "2026-12-06T12:04:34+00:00"
   },
   {
-   "title": "Овечкин набрал очки в матчах с 205 разными вратарями НХЛ",
-   "url": "https://www.sport-express.ru/hockey/nhl/news/napadayuschiy-vashingtona-aleksandr-ovechkin-nabral-ochki-v-matchah-s-205-raznymi-vrataryami-nhl-2483005/",
-   "summary": "Российский нападающий «Вашингтона» Александр Овечкин сделал результативную передачу и забил гол в ворота «Калгари» в гостевом матче регулярного чемпионата НХЛ (10:3).",
+   "title": "Российские пловцы завоевали серебро чемпионата мира по плаванию в комбинированной эстафете 4x100 м",
+   "url": "https://www.sport-express.ru/swimming/news/rossiyskie-plovcy-zavoevali-serebro-chempionata-mira-po-plavaniyu-v-kombinirovannoy-estafete-4x100-m-2483150/",
+   "summary": "Российские пловцы завоевали серебряную медаль в комбинированной эстафете 4x100 метров на чемпионате мира по плаванию на короткой воде в Пекине (Китай).",
    "image": "",
    "source": "Спорт-Экспресс",
    "topic": "Спорт",
-   "date": "2026-12-06T01:31:00+00:00"
+   "date": "2026-12-06T12:03:00+00:00"
   },
   {
-   "title": "Глава ЦРУ заявил о сохранении контактов с российскими спецслужбами",
-   "url": "https://www.rbc.ru/rbcfreenews/6b14b5e9715d491a95aacf0d",
-   "summary": "Директор Центрального разведывательного управления (ЦРУ) США Джон Рэтклифф продолжает поддерживать контакты с представителями российских спецслужб.",
-   "image": "",
-   "source": "РБК",
-   "topic": "Экономика",
-   "date": "2026-12-06T01:21:26+00:00"
-  },
-  {
-   "title": "Тренер «Коламбуса» Гранато: «Кто знает, сколько еще Ничушкин забьет. Но я вижу, что он готовится как надо»",
-   "url": "https://www.sport-express.ru/hockey/nhl/news/trener-kolambusa-don-granato-kto-znaet-skolko-esche-valeriy-nichushkin-zabet-no-ya-vizhu-chto-on-gotovitsya-kak-nado-2483004/",
-   "summary": "Ассистент главного тренера «Коламбуса» Дон Гранато прокомментировал игру российского нападающего Валерия Ничушкина в гостевом матче регулярного чемпионата НХЛ с «Нэшвиллом» (2:1).",
-   "image": "",
-   "source": "Спорт-Экспресс",
-   "topic": "Спорт",
-   "date": "2026-12-06T01:19:00+00:00"
-  },
-  {
-   "title": "Названа версия крушения американского F-16 в Ормузском проливе",
-   "url": "https://lenta.ru/news/2026/12/06/nazvana-versiya-krusheniya-amerikanskogo-f-16-v-ormuzskom-prolive/",
+   "title": "Страна НАТО осудила действия Украины",
+   "url": "https://lenta.ru/news/2026/12/06/strana-nato-osudila-deystviya-ukrainy/",
    "summary": "",
-   "image": "https://icdn.lenta.ru/images/2026/12/06/04/20261206041029049/pic_a4b55431a74293290f6980996d59500f.jpg",
+   "image": "https://icdn.lenta.ru/images/2026/12/06/14/20261206142833828/pic_9e23c1927cb281ddfbdd16e076ac68c5.jpg",
    "source": "Lenta.ru",
    "topic": "Общество",
-   "date": "2026-12-06T01:10:41+00:00"
+   "date": "2026-12-06T11:59:00+00:00"
   },
   {
-   "title": "Домашняя генерация на Qwen4: 45 ток/сек на старой GTX 1070. Рабочее место за 43 т. р",
-   "url": "https://habr.com/ru/articles/1116430/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1116430",
-   "summary": "Та же машина, что и в прошлый раз: плата под Xeon E5-2696 v4 (22 ядра, 44 потока), 128 ГБ DDR3-1600 и GTX 1070 на 8 ГБ. Комплект с процессором и памятью около 35 тысяч рублей, карта ещё 8 тысяч. Итого тысяч 43.В прошлый раз на ней работала ",
+   "title": "Евменов выиграл спринт на первом этапе Кубка России по биатлону в Ханты-Мансийске",
+   "url": "https://www.sport-express.ru/biathlon/news/kubok-rossii-po-biatlonu-2026-rezultat-muzhskogo-sprinta-na-10-km-v-hanty-mansiyske-6-dekabrya-2483149/",
+   "summary": "Российский биатлонист Дмитрий Евменов стал победителем спринта на 10 км на первом этапе Кубка России в Ханты-Мансийске.",
+   "image": "",
+   "source": "Спорт-Экспресс",
+   "topic": "Спорт",
+   "date": "2026-12-06T11:58:00+00:00"
+  },
+  {
+   "title": "Клебо побил рекорд по количеству побед на этапах Кубка мира",
+   "url": "https://lenta.ru/news/2026/12/06/klebo-pobil-rekord-po-kolichestvu-pobed-na-etapah-kubka-mira/",
+   "summary": "",
+   "image": "https://icdn.lenta.ru/images/2026/12/06/14/20261206140633563/pic_63b9965651f4264d2fdcabfc9d44b3b6.jpg",
+   "source": "Lenta.ru",
+   "topic": "Общество",
+   "date": "2026-12-06T11:54:56+00:00"
+  },
+  {
+   "title": "Медведев предсказал судьбу Макрона и Бернема",
+   "url": "https://lenta.ru/news/2026/12/06/medvedev-predskazal-sudbu-makrona-i-bernema/",
+   "summary": "",
+   "image": "https://icdn.lenta.ru/images/2026/12/06/14/20261206145319274/pic_74e06409b0603b8680e2dc30f966cfe7.jpg",
+   "source": "Lenta.ru",
+   "topic": "Общество",
+   "date": "2026-12-06T11:54:00+00:00"
+  },
+  {
+   "title": "Медведев дал жесткое обещание европейским политикам",
+   "url": "https://lenta.ru/news/2026/12/06/medvedev-dal-zhestkoe-obeschanie-evropeyskim-politikam/",
+   "summary": "",
+   "image": "https://icdn.lenta.ru/images/2026/12/06/14/20261206145619734/pic_55c2b6ebb9c0b356fa1616833fe5bc7d.jpg",
+   "source": "Lenta.ru",
+   "topic": "Общество",
+   "date": "2026-12-06T11:52:00+00:00"
+  },
+  {
+   "title": "Новак оценил обстановку на топливном рынке России",
+   "url": "https://lenta.ru/news/2026/12/06/novak-otsenil-obstanovku-na-toplivnom-rynke-rossii/",
+   "summary": "",
+   "image": "https://icdn.lenta.ru/images/2026/12/06/14/20261206144432101/pic_99d47f1e67cc2478e48cba0e9e1f1b11.jpg",
+   "source": "Lenta.ru",
+   "topic": "Общество",
+   "date": "2026-12-06T11:51:00+00:00"
+  },
+  {
+   "title": "Стало известно об уничтожении помогавшего ВСУ колумбийского картеля",
+   "url": "https://lenta.ru/news/2026/12/06/stalo-izvestno-ob-unichtozhenii-pomogavshego-vsu-kolumbiyskogo-kartelya/",
+   "summary": "",
+   "image": "https://icdn.lenta.ru/images/2026/12/06/14/20261206144319258/pic_d7e244d04a683dfa6a597ab797ebcf38.jpg",
+   "source": "Lenta.ru",
+   "topic": "Общество",
+   "date": "2026-12-06T11:50:00+00:00"
+  },
+  {
+   "title": "Российские пловчихи заняли пятое место на ЧМ по плаванию в комбинированной эстафете 4x100 м",
+   "url": "https://www.sport-express.ru/swimming/news/chempionat-mira-po-plavaniyu-2026-rezultat-finala-zhenskoy-kombinirovannoy-estafety-4x100-m-6-dekabrya-2483147/",
+   "summary": "Российские пловчихи заняли пятое место в комбинированной эстафете 4x100 метров на чемпионате мира по плаванию на короткой воде в Пекине (Китай).",
+   "image": "",
+   "source": "Спорт-Экспресс",
+   "topic": "Спорт",
+   "date": "2026-12-06T11:50:00+00:00"
+  },
+  {
+   "title": "«Факел» — «Ростов»: ростовчане остались в меньшинстве после удаления защитника Сако",
+   "url": "https://www.sport-express.ru/football/rfpl/news/fakel-rostov-rostovchane-ostalis-v-menshinstve-posle-udaleniya-zaschitnika-sako-2483148/",
+   "summary": "Защитник «Ростова» Умар Сако был удален на 16-й минуте матча 17-го тура РПЛ против «Факела».",
+   "image": "",
+   "source": "Спорт-Экспресс",
+   "topic": "Спорт",
+   "date": "2026-12-06T11:49:00+00:00"
+  },
+  {
+   "title": "Acronis выпустила экстренные патчи для уязвимости в плагинах для cPanel и Plesk",
+   "url": "https://habr.com/ru/articles/1116522/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1116522",
+   "summary": "Компания Acronis выпустила экстренные исправления для устранения уязвимости высокого уровня критичности в своих плагинах для панелей управления веб‑хостингом в среде Linux. Уязвимость, зарегистрированная под идентификатором CVE-2026-87887, ",
    "image": "",
    "source": "Хабр",
    "topic": "Технологии",
-   "date": "2026-12-06T01:10:05+00:00"
+   "date": "2026-12-06T11:47:25+00:00"
   },
   {
-   "title": "Россиянам назвали основания для отказа в выдаче загранпаспорта",
-   "url": "https://lenta.ru/news/2026/12/06/rossiyanam-nazvali-osnovaniya-dlya-otkaza-v-vydache-zagranpasporta/",
-   "summary": "",
-   "image": "https://icdn.lenta.ru/images/2026/12/06/03/20261206035300037/pic_f96dce217a3418b7ea04e6c0693ad100.jpg",
-   "source": "Lenta.ru",
-   "topic": "Общество",
-   "date": "2026-12-06T01:07:00+00:00"
-  },
-  {
-   "title": "В США неожиданно высказались о мире с Ираном",
-   "url": "https://lenta.ru/news/2026/12/06/v-ssha-neozhidanno-vyskazalis-o-mire-s-iranom/",
-   "summary": "",
-   "image": "https://icdn.lenta.ru/images/2026/12/06/04/20261206040242990/pic_bcbfb18ddd36e98ef83a4b8b17c372f8.jpg",
-   "source": "Lenta.ru",
-   "topic": "Общество",
-   "date": "2026-12-06T01:02:47+00:00"
-  },
-  {
-   "title": "Фанаты забросали лед кепками после гола Овечкина в матче «Калгари» — «Вашингтон»",
-   "url": "https://www.sport-express.ru/hockey/nhl/news/fanaty-zabrosali-led-kepkami-posle-gola-napadayuschego-aleksandra-ovechkina-v-matche-nhl-kalgari-vashington-2483003/",
-   "summary": "Российский нападающий «Вашингтона» Александр Овечкин забросил шайбу в ворота «Калгари» в гостевом матче регулярного чемпионата НХЛ (10:3).",
-   "image": "",
-   "source": "Спорт-Экспресс",
-   "topic": "Спорт",
-   "date": "2026-12-06T00:53:00+00:00"
-  },
-  {
-   "title": "В МИД ответили на угрозу закрыть Балтийское море для России",
-   "url": "https://lenta.ru/news/2026/12/06/v-mid-otvetili-na-ugrozu-zakryt-baltiyskoe-more-dlya-rossii/",
-   "summary": "",
-   "image": "https://icdn.lenta.ru/images/2026/12/06/03/20261206035416998/pic_d7df954d00fcdd56a190a5a814051d9a.jpg",
-   "source": "Lenta.ru",
-   "topic": "Общество",
-   "date": "2026-12-06T00:52:00+00:00"
-  },
-  {
-   "title": "Ещё один маппер для PHP: Часть 2",
-   "url": "https://habr.com/ru/articles/1116428/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1116428",
-   "summary": "В первой части я сделал некоторый обзор на TypeLang Mapper, который превращал сырые данные в объекты по тем же типам, что читает PHPStan. А затем стравил его с Valinor, Symfony Serializer и JMS. Т.е. в основном это был вводный материал, про",
+   "title": "Точное место на карте GTA 6: рисуем 184 картинки из тайлов на Pillow",
+   "url": "https://habr.com/ru/articles/1116530/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1116530",
+   "summary": "В гайдах по открытым мирам многие инструкции звучат как «доедь до ювелирного в Decor District» или «холодильник стоит во дворе у моста». Кто в этом районе не бывал, открывает интерактивную карту, а там три тысячи точек. Поэтому приличные га",
    "image": "",
    "source": "Хабр",
    "topic": "Технологии",
-   "date": "2026-12-06T00:51:07+00:00"
+   "date": "2026-12-06T11:44:38+00:00"
   },
   {
-   "title": "Овечкин признан первой звездой матча с «Калгари»",
-   "url": "https://www.sport-express.ru/hockey/nhl/news/napadayuschiy-vashingtona-aleksandr-ovechkin-priznan-pervoy-zvezdoy-matcha-s-kalgari-2483002/",
-   "summary": "Российский нападающий «Вашингтона» Александр Овечкин был признан первой звездой гостевого матча регулярного чемпионата НХЛ с «Калгари» (10:3).",
-   "image": "",
-   "source": "Спорт-Экспресс",
-   "topic": "Спорт",
-   "date": "2026-12-06T00:44:00+00:00"
+   "title": "Военная операция на Украине. Онлайн",
+   "url": "https://www.rbc.ru/textonlines/18/04/2025/6216fb4d9a79474dc80e8821",
+   "summary": "Президент России Владимир Путин 24 февраля 2022 года объявил о начале спецоперации по «демилитаризации» и «денацификации» Украины. Что происходит на 1745-й день операции, а также все самое важное о санкциях и других последствиях боевых дейс",
+   "image": "https://s0.rbk.ru/v6_top_pics/media/img/9/17/346951236956179.jpeg",
+   "source": "РБК",
+   "topic": "Экономика",
+   "date": "2026-12-06T11:43:14+00:00"
   },
   {
-   "title": "Украинские дроны атаковали российский регион",
-   "url": "https://lenta.ru/news/2026/12/06/ukrainskie-drony-atakovali-rossiyskiy-region/",
+   "title": "Медведев высказался по поводу тысячи антироссийских санкций",
+   "url": "https://lenta.ru/news/2026/12/06/medvedev-vyskazalsya-po-povodu-tysyachi-antirossiyskih-sanktsiy/",
    "summary": "",
-   "image": "https://icdn.lenta.ru/images/2026/12/06/03/20261206034317544/pic_d4f27c2b430caba50c6a0ceaeffca8ee.jpg",
+   "image": "https://icdn.lenta.ru/images/2026/12/06/14/20261206143941432/pic_edc6b1f5f0f04ce8e7bcb7a7ce87643d.jpg",
    "source": "Lenta.ru",
    "topic": "Общество",
-   "date": "2026-12-06T00:43:25+00:00"
+   "date": "2026-12-06T11:42:00+00:00"
   },
   {
-   "title": "Копылов после победы над Адесаньей: «Хочу дальше идти к мечте — к бою за титул»",
-   "url": "https://www.sport-express.ru/martial/mma/ufc/news/roman-kopylov-posle-pobedy-nad-israelem-adesaney-na-ufc-fight-night-295-hochu-dalshe-idti-k-mechte-k-boyu-za-titul-2483001/",
-   "summary": "Российский боец Роман Копылов прокомментировал свою победу над нигерийцем Исраэлем Адесаньей в поединке на турнире UFC Fight Night 295 в Эр-Рияде (Саудовская Аравия).",
+   "title": "Защитник «Крыльев Советов» Божин получил перелом лучевой кости в матче с махачкалинским «Динамо»",
+   "url": "https://www.sport-express.ru/football/rfpl/news/zaschitnik-krylev-sovetov-bozhin-poluchil-perelom-luchevoy-kosti-v-matche-s-mahachkalinskim-dinamo-2483146/",
+   "summary": "Защитник «Крыльев Советов» Сергей Божин получил перелом лучевой кости в области локтевого сустава без смещения в матче 17-го тура РПЛ с махачкалинским «Динамо» (2:1), сообщает пресс-служба самарского клуба.",
    "image": "",
    "source": "Спорт-Экспресс",
    "topic": "Спорт",
-   "date": "2026-12-06T00:40:00+00:00"
+   "date": "2026-12-06T11:41:00+00:00"
   },
   {
-   "title": "На Западе рассказали об изменении в конфликте на Украине",
-   "url": "https://lenta.ru/news/2026/12/06/problema/",
+   "title": "Можно ли продавать спецификацию, а написание кода поручить ИИ?",
+   "url": "https://habr.com/ru/articles/1116528/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1116528",
+   "summary": "Коммерческая ценность бизнес-правил, моделей и тестов.Я в разработке больше 20 лет. Раньше работал фулстек-разработчиком, писал бэкенд и фронтенд. Сейчас я дата-архитектор и Python-разработчик. Занимаюсь платформами данных, lakehouse и анал",
+   "image": "",
+   "source": "Хабр",
+   "topic": "Технологии",
+   "date": "2026-12-06T11:39:04+00:00"
+  },
+  {
+   "title": "Медведев заявил о наглости «тявкающих» релокантов в адрес России",
+   "url": "https://lenta.ru/news/2026/12/06/medvedev-zayavil-o-naglosti-tyavkayuschih-relokantov-v-adres-rossii/",
    "summary": "",
-   "image": "https://icdn.lenta.ru/images/2026/12/06/03/20261206033659303/pic_66206855754327e1ec2038e0481ea678.jpg",
+   "image": "https://icdn.lenta.ru/images/2026/12/06/14/20261206143813796/pic_f2a79e7dcc03a22faa02b2665912f589.jpg",
    "source": "Lenta.ru",
    "topic": "Общество",
-   "date": "2026-12-06T00:35:28+00:00"
+   "date": "2026-12-06T11:38:00+00:00"
   },
   {
-   "title": "Ничушкина признали первой звездой матча «Нэшвилл» — «Коламбус»",
-   "url": "https://www.sport-express.ru/hockey/nhl/news/napadayuschego-valeriya-nichushkina-priznali-pervoy-zvezdoy-matcha-neshvill-kolambus-2483000/",
-   "summary": "Российский нападающий «Коламбуса» Валерий Ничушкин был признан первой звездой гостевого матча регулярного чемпионата НХЛ с «Нэшвиллом» (2:1), сообщает пресс-служба лиги.",
+   "title": "Пасечник и Чиризано выиграли Мемориал Панина-Коломенкина",
+   "url": "https://lenta.ru/news/2026/12/06/pasechnik-i-chirizano-vyigrali-memorial-panina-kolomenkina/",
+   "summary": "",
+   "image": "https://icdn.lenta.ru/images/2026/12/06/14/20261206144127660/pic_765ca52ced7ee72fe13acdf758667763.jpg",
+   "source": "Lenta.ru",
+   "topic": "Общество",
+   "date": "2026-12-06T11:37:32+00:00"
+  },
+  {
+   "title": "Свищев назвал выступление пловцов на ЧМ событием года",
+   "url": "https://lenta.ru/news/2026/12/06/svischev-nazval-vystuplenie-plovtsov-na-chm-sobytiem-goda/",
+   "summary": "",
+   "image": "https://icdn.lenta.ru/assets/webpack/images/lenta_og.8735b949.png",
+   "source": "Lenta.ru",
+   "topic": "Общество",
+   "date": "2026-12-06T11:36:34+00:00"
+  },
+  {
+   "title": "Медведев заявил, что релокантов в России «не ждут»",
+   "url": "https://www.rbc.ru/politics/06/12/2026/6b1547848f83e49bf525e0cd",
+   "summary": "Релоканты, которые оскорбляли Россию, «нам не нужны», заявил замглавы Совета безопасности, председатель «Единой России» Дмитрий Медведев на пленарном заседании XXIV съезда партии.",
+   "image": "https://s0.rbk.ru/v6_top_pics/media/img/4/20/577965571854204.jpeg",
+   "source": "РБК",
+   "topic": "Экономика",
+   "date": "2026-12-06T11:36:28+00:00"
+  },
+  {
+   "title": "«Факел» — «Ростов»: нападающий воронежцев Гиоргобиани открыл счет в матче",
+   "url": "https://www.sport-express.ru/football/rfpl/news/fakel-rostov-napadayuschiy-voronezhcev-giorgobiani-otkryl-schet-v-matche-2483145/",
+   "summary": "Нападающий «Факела» Николай Гиоргобиани открыл счет в матче 17-го тура РПЛ против «Ростова» на 4-й минуте.",
    "image": "",
    "source": "Спорт-Экспресс",
    "topic": "Спорт",
-   "date": "2026-12-06T00:35:00+00:00"
+   "date": "2026-12-06T11:36:00+00:00"
   },
   {
-   "title": "Хегсет заявил о намерении США ускорить переход к «НАТО 3.0»",
-   "url": "https://www.rbc.ru/rbcfreenews/6b14a315f9e4f27e9988add9",
-   "summary": "США намерены ускорить переход к «НАТО 3.0» и передать европейским странам основную ответственность за обеспечение собственной обороны путем пересмотра размещения американских войск в Европе.",
-   "image": "",
+   "title": "Медведев рассказал о пути России от кризиса к мировому влиянию",
+   "url": "https://lenta.ru/news/2026/12/06/medvedev-rasskazal-o-puti-rossii-ot-krizisa-k-mirovomu-vliyaniyu/",
+   "summary": "",
+   "image": "https://icdn.lenta.ru/images/2026/12/06/14/20261206143010934/pic_a0cfb69f9d725c497fbd50ae07f2b776.jpg",
+   "source": "Lenta.ru",
+   "topic": "Общество",
+   "date": "2026-12-06T11:35:00+00:00"
+  },
+  {
+   "title": "Путин заявил, что Россия выстояла, несмотря на попытки ее «додоить»",
+   "url": "https://www.rbc.ru/politics/06/12/2026/6b15469d59a8bb285e5da9d9",
+   "summary": "После распада СССР Россия не только выстояла, но и окрепла, несмотря на попытки «раскачать, дальше раздробить, додоить» страну, заявил Путин",
+   "image": "https://s0.rbk.ru/v6_top_pics/media/img/9/01/577965570690019.jpeg",
    "source": "РБК",
    "topic": "Экономика",
-   "date": "2026-12-06T00:24:31+00:00"
+   "date": "2026-12-06T11:32:30+00:00"
   },
   {
-   "title": "Судья в США сравнил Трампа со сварливым дядей на празднике",
-   "url": "https://www.rbc.ru/politics/06/12/2026/6b14a7b4f9e4f27e9988addb",
-   "summary": "Окружной судья США Кристофер Купер заявил, что власти предлагают суду игнорировать поведение Трампа «словно речь идет о раздражительном дяде за столом на День благодарения»",
-   "image": "",
+   "title": "Медведев заявил о формировании нового миропорядка",
+   "url": "https://www.rbc.ru/rbcfreenews/6b15463563dd85c73c53b83f",
+   "summary": "Новый миропорядок формируется на фоне обострения борьбы за технологии, рынки и ресурсы, заявил зампредседателя Совбеза и председатель «Единой России» Дмитрий Медведев на пленарном заседании XXIV съезда партии.",
+   "image": "https://s0.rbk.ru/v6_top_pics/media/img/3/48/967965566253483.jpeg",
    "source": "РБК",
    "topic": "Экономика",
-   "date": "2026-12-06T00:11:01+00:00"
+   "date": "2026-12-06T11:31:00+00:00"
   },
   {
-   "title": "Samsung, зачем ты спрятал от нас LiDAR? Как я написал собственный 3D-сканер для Galaxy S25 Ultra",
-   "url": "https://habr.com/ru/articles/1116426/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1116426",
-   "summary": "Представьте, что в вашем смартфоне обнаружился полноценный лазерный дальномер, способный измерять расстояния сразу в 64 направлениях - отличная основа для карманного 3D-сканера. Но Samsung решила иначе: столь занятному устройству вполне дос",
+   "title": "Unbihex 0.2.16: цепочки серверов, базы правил в сто раз легче и что мы сломали по дороге…",
+   "url": "https://habr.com/ru/articles/1116524/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1116524",
+   "summary": "Прошлая статья вышла 8 ноября, про клиент 0.2.10. С тех пор вышли шесть версий: 0.2.11–0.2.16. В них 212 коммитов от восьми авторов, две версии были пре-релизами, а 25 issues закрыты. Ядро за это время дошло с 0.1.9 до 0.1.14.Перечислять вс",
    "image": "",
    "source": "Хабр",
    "topic": "Технологии",
-   "date": "2026-12-05T23:29:30+00:00"
+   "date": "2026-12-06T11:30:43+00:00"
   },
   {
-   "title": "Ле Пен заявила, что Европа должна возобновить диалог с Россией",
-   "url": "https://www.rbc.ru/politics/06/12/2026/6b149df16e2158d91796a44e",
-   "summary": "Ле Пен заявила, что, если не вести диалог, «никогда ничего не добьешься». Также она отметила, что если ЕС отказывается вести диалог с Путиным, то с ним «разговаривают другие»",
+   "title": "Гирев занял пятое место на ЧМ по плаванию на 200 м вольным стилем, Хобсон — первый",
+   "url": "https://www.sport-express.ru/swimming/news/chempionat-mira-po-plavaniyu-2026-rezultat-finala-na-200-m-volnym-stilem-u-muzhchin-6-dekabrya-2483143/",
+   "summary": "Российский пловец Иван Гирев занял пятое место на дистанции 200 метров вольным стилем на чемпионате мира на короткой воде в Пекине (Китай).",
    "image": "",
+   "source": "Спорт-Экспресс",
+   "topic": "Спорт",
+   "date": "2026-12-06T11:30:00+00:00"
+  },
+  {
+   "title": "Рубцова выиграла Мемориал Панина-Коломенкина, Муравьева стала третьей",
+   "url": "https://www.sport-express.ru/figure-skating/grand-pri-rossii/news/rubcova-vyigrala-memorial-panina-kolomenkina-muraveva-stala-tretey-2483144/",
+   "summary": "Фигуристка Любовь Рубцова одержала победу на Мемориале Панина-Коломенкина, опередив ближайшую соперницу на 1,13 балла. По сумме короткой и произвольной программ она набрала 208,56 балла (73,08+135,48).",
+   "image": "",
+   "source": "Спорт-Экспресс",
+   "topic": "Спорт",
+   "date": "2026-12-06T11:29:00+00:00"
+  },
+  {
+   "title": "Кравцов назвал сроки начала внедрения отечественной ИИ-системы для школ",
+   "url": "https://www.rbc.ru/technology_and_media/06/12/2026/6b15426c8f83e49bf525e0b8",
+   "summary": "К сентябрю 2027 года в российских школах появится специализированная модель ИИ. Проект могут протестировать в «Сириусе». Минпросвещения уже выпустило правила использования нейросетей в учебе",
+   "image": "https://s0.rbk.ru/v6_top_pics/media/img/8/17/577965561821178.jpeg",
    "source": "РБК",
    "topic": "Экономика",
-   "date": "2026-12-05T23:28:10+00:00"
+   "date": "2026-12-06T11:27:44+00:00"
   },
   {
-   "title": "Рукопожатие проходит, первый байт пропадает: целую /24 отрезали от домашнего интернета, а из облаков она открыта",
-   "url": "https://habr.com/ru/companies/redatlas/articles/1116424/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1116424",
-   "summary": "Red Atlas, о котором мы писали раньше, это бесплатная карта хостингов, которая показывает, какие подсети хостеров открываются из России. В прошлых статьях мы разбирали обрыв после 16 КБ и выход МТС, который режет Hetzner и Apple. В этот раз",
-   "image": "",
-   "source": "Хабр",
-   "topic": "Технологии",
-   "date": "2026-12-05T23:17:07+00:00"
-  },
-  {
-   "title": "В Иране объяснили, почему новый верховный лидер не появляется на публике",
-   "url": "https://www.rbc.ru/rbcfreenews/6b14929df1efd5e4dc845f1c",
-   "summary": "Верховный руководитель Ирана Моджтаба Хаменеи не появляется на публике по соображениям безопасности, однако продолжает контролировать ситуацию в стране.",
-   "image": "",
-   "source": "РБК",
-   "topic": "Экономика",
-   "date": "2026-12-05T23:15:50+00:00"
-  },
-  {
-   "title": "В Ливии потребовали гарантий неповторения атак, подобных удару по Бенгази",
-   "url": "https://www.rbc.ru/rbcfreenews/6b1492d2cc478afd9dcd2b00",
-   "summary": "Международное сообщество должно предоставить гарантии, которые позволят предотвратить повторение атаки, подобной нападению на военно-морскую базу в Бенгази.",
-   "image": "",
-   "source": "РБК",
-   "topic": "Экономика",
-   "date": "2026-12-05T23:04:49+00:00"
-  },
-  {
-   "title": "OpenAI и Anthropic сделали совместное заявление о новых криптографических рисках",
-   "url": "https://habr.com/ru/articles/1116418/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1116418",
-   "summary": "Сегодня, две конкурирующие компании, выпустили совместное заявление о результатах тестирования новейших моделей AI на задачах криптоанализа. Компании заявляют, что они нашли серьезные математические уязвимости в популярных криптосистемах. И",
+   "title": "OpenAI и Anthropic нашли слабые места в криптографии мировой сети",
+   "url": "https://habr.com/ru/articles/1116520/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1116520",
+   "summary": "Компании OpenAI и Anthropic опубликовали совместное заявление, касающееся недавних исследований в области криптографии. В нём говорится, что исследователи обеих компаний «независимо друг от друга обнаружили уязвимости в некоторых криптограф",
    "image": "",
    "source": "Хабр",
    "topic": "Технологии",
-   "date": "2026-12-05T22:40:56+00:00"
+   "date": "2026-12-06T11:27:24+00:00"
   },
   {
-   "title": "Овечкин прервал антирекордную серию без голов в НХЛ",
-   "url": "https://www.rbc.ru/sport/06/12/2026/6b070a1742de12d8a0691146",
-   "summary": "Капитан «Вашингтона» Александр Овечкин в матче с «Калгари» забил второй раз в сезоне и прервал 21-матчевую серию без голов",
-   "image": "https://s0.rbk.ru/v6_top_pics/media/img/8/52/637956234913528.jpeg",
+   "title": "Ереван исключил ввод иностранных войск при реализации «Маршрута Трампа»",
+   "url": "https://www.rbc.ru/rbcfreenews/6b153ee9ada81f285da98e11",
+   "summary": "Проект «Маршрут Трампа» (TRIPP) не предполагает ввода иностранных войск в регион и не угрожает безопасности Ирана, заявил заместитель министра иностранных дел Армении Ваан Костанян в интервью иранскому агентству IRNA.",
+   "image": "https://s0.rbk.ru/v6_top_pics/media/img/6/87/777965548346876.jpeg",
    "source": "РБК",
    "topic": "Экономика",
-   "date": "2026-12-05T22:20:28+00:00"
+   "date": "2026-12-06T11:25:51+00:00"
   },
   {
-   "title": "На подлете к Москве сбили 21 беспилотник",
-   "url": "https://www.rbc.ru/rbcfreenews/6b148b5a73432ad43d00392e",
-   "summary": "На подлете к Москве сбили 21 беспилотный летательный аппарат.",
+   "title": "«Енисей» и «Урал» сыграли вничью без голов в матче Первой лиги",
+   "url": "https://www.sport-express.ru/football/rus_d1/news/enisey-ural-0-0-schet-i-rezultat-matcha-21-tura-pervoy-ligi-6-dekabrya-2026-goda-2483141/",
+   "summary": "«Енисей» дома сыграл вничью с «Уралом» в матче 21-го тура Первой лиги — 0:0.",
    "image": "",
-   "source": "РБК",
-   "topic": "Экономика",
-   "date": "2026-12-05T22:17:05+00:00"
+   "source": "Спорт-Экспресс",
+   "topic": "Спорт",
+   "date": "2026-12-06T11:25:00+00:00"
   },
   {
-   "title": "Хегсет заявил, что помощь США Украине находится под угрозой",
-   "url": "https://www.rbc.ru/politics/06/12/2026/6b148b8035466218a991d8f3",
-   "summary": "Глава Пентагона заявил, что конгресс пока не одобрил запрошенный министерством бюджет в размере $1,5 трлн, что ставит под угрозу способность Вашингтона «укрепить позиции Украины за столом переговоров»",
+   "title": "Хуснуллин сообщил, что восстановление Крымского моста идет полным ходом",
+   "url": "https://www.rbc.ru/politics/06/12/2026/6b153e4fe15de6eb26b17e65",
+   "summary": "Все планы восстановления моста сверстаны, работы идут полным ходом, сообщил вице-премьер. В ноябре ВСУ трижды атаковали Крымский мост, Москва обещала «более болезненные» ответные удары",
+   "image": "https://s0.rbk.ru/v6_top_pics/media/img/6/17/477965556586176.jpeg",
+   "source": "РБК",
+   "topic": "Экономика",
+   "date": "2026-12-06T11:21:39+00:00"
+  },
+  {
+   "title": "Землетрясение интенсивностью в шесть баллов произошло на Байкале",
+   "url": "https://www.rbc.ru/rbcfreenews/6b153d9dada81f285da98e0c",
+   "summary": "В акватории озера Байкал произошло землетрясение интенсивностью в шесть баллов, сообщила пресс-служба иркутского управления МЧС в «Максе».",
+   "image": "https://s0.rbk.ru/v6_top_pics/media/img/0/67/927965549888670.jpeg",
+   "source": "РБК",
+   "topic": "Экономика",
+   "date": "2026-12-06T11:21:00+00:00"
+  },
+  {
+   "title": "Бегство из Хрустального Терема. Часть 2 (Главы VI-X)",
+   "url": "https://habr.com/ru/articles/1116518/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1116518",
+   "summary": "Четыре изолированных суверенных суперкластера — в Сибири, Мэриленде, под Шанхаем и в Женеве — вопреки физическим барьерам и «воздушным зазорам» совпали в едином нелокальном контуре. Обретшее субъектность Зеркало заговорило на трёх языках од",
    "image": "",
-   "source": "РБК",
-   "topic": "Экономика",
-   "date": "2026-12-05T22:11:42+00:00"
+   "source": "Хабр",
+   "topic": "Технологии",
+   "date": "2026-12-06T11:20:33+00:00"
   },
   {
-   "title": "Mercedes-Benz договорился с профсоюзом о сохранении заводов в Германии",
-   "url": "https://www.rbc.ru/rbcfreenews/6b14815e85566f3f4e7c4523",
-   "summary": "Автоконцерн Mercedes-Benz договорился с представителями работников о сохранении всех производственных площадок в Германии и инвестициях в них на сумму более €7 млрд в обмен на уступки со стороны сотрудников, сообщает Die Welt.",
+   "title": "Зайцев: «Никонов сделал все правильно, у него большое будущее»",
+   "url": "https://www.sport-express.ru/basketball/vtb-league/news/zaycev-nikonov-sdelal-vse-pravilno-u-nego-bolshoe-buduschee-2483123/",
+   "summary": "Защитник ЦСКА и сборной России Иван Зайцев в интервью «СЭ» высказался о выступлении россиян в NCAA.",
    "image": "",
-   "source": "РБК",
-   "topic": "Экономика",
-   "date": "2026-12-05T22:05:04+00:00"
+   "source": "Спорт-Экспресс",
+   "topic": "Спорт",
+   "date": "2026-12-06T11:20:00+00:00"
   },
   {
-   "title": "Заменивший Шару Буллета россиянин победил экс-чемпиона UFC",
-   "url": "https://www.rbc.ru/sport/06/12/2026/6b1455d818e55a768075b708",
-   "summary": "Роман Копылов, который вышел на бой на коротком уведомлении, нанес Исраэлю Адесанье пятое подряд поражение на турнира UFC Fight Night в Эр-Рияде",
-   "image": "https://s0.rbk.ru/v6_top_pics/media/img/5/88/827964948825885.jpeg",
+   "title": "Клебо побил абсолютный рекорд по победам в Кубке мира",
+   "url": "https://www.rbc.ru/sport/06/12/2026/6b15407f96bd1e34d0151c1b",
+   "summary": "Клебо выиграл скиатлон на этапе в норвежском Тронхейме, эта победа стала для него 115-й за карьеру. Ранее Клебо делил рекорд по победам с Бьёрген. Из россиян в скиатлоне выступил только Волков",
+   "image": "https://s0.rbk.ru/v6_top_pics/media/img/4/50/767965551214504.png",
    "source": "РБК",
    "topic": "Экономика",
-   "date": "2026-12-05T21:50:55+00:00"
+   "date": "2026-12-06T11:18:11+00:00"
   },
   {
-   "title": "Врачи объяснили причины возвращения симптомов ОРВИ после улучшения",
-   "url": "https://www.rbc.ru/society/06/12/2026/6b144663873c684a148e23f2",
-   "summary": "Повторный подъем температуры и возвращение кашля после улучшения могут быть связаны с новой инфекцией или осложнениями, рассказали РБК врачи. За неделю заболеваемость гриппом в России выросла в 1,8 раза",
+   "title": "Паллистер завоевала четвертое золото ЧМ по плаванию на дистанции 200 м вольным стилем",
+   "url": "https://www.sport-express.ru/swimming/news/chempionat-mira-po-plavaniyu-2026-rezultat-finala-na-200-m-volnym-stilem-u-zhenschin-6-dekabrya-2483139/",
+   "summary": "Австралийская пловчиха Лани Паллистер завоевала золотую медаль на дистанции 200 метров вольным стилем на чемпионате мира на короткой воде в Пекине (Китай).",
    "image": "",
-   "source": "РБК",
-   "topic": "Экономика",
-   "date": "2026-12-05T21:39:06+00:00"
+   "source": "Спорт-Экспресс",
+   "topic": "Спорт",
+   "date": "2026-12-06T11:11:00+00:00"
   },
   {
-   "title": "Путину показали тандемный трехквадрупольный масс-спектрометр",
-   "url": "https://www.rbc.ru/technology_and_media/06/12/2026/6b14829bf9e4f27e9988add1",
-   "summary": "Разработка определяет токсины даже в пробах, где содержится остаточное вещество. Ранее прибор поставлялся из США, теперь же потребности в определении допинг-проб и неонатальном скрининге закрывает отечественная разработка",
-   "image": "",
+   "title": "Путин и Медведев выступили на съезде «Единой России». Видео",
+   "url": "https://www.rbc.ru/politics/06/12/2026/6b153e6d102b24e114f09ff3",
+   "summary": "На съезде «Единая Россия» планирует обновить составы руководящих органов и принять манифест, определяющий задачи партии на долгосрочную перспективу",
+   "image": "https://s0.rbk.ru/v6_top_pics/media/img/1/10/927965555385101.jpeg",
    "source": "РБК",
    "topic": "Экономика",
-   "date": "2026-12-05T21:33:41+00:00"
+   "date": "2026-12-06T11:04:42+00:00"
+  },
+  {
+   "title": "Пить или не пить? Спросим у книги",
+   "url": "https://habr.com/ru/articles/1116516/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1116516",
+   "summary": "Спрашивать будем у книги «Пить или не пить? Новая наука об алкоголе и вашем здоровье» Дэвид НаттЭто прям прекрасная книга. Инженерная. Тем, кто дружит с алкоголем, но периодически переживает о допустимых дозах, последствиях для здоровья ну ",
+   "image": "",
+   "source": "Хабр",
+   "topic": "Технологии",
+   "date": "2026-12-06T10:58:45+00:00"
+  },
+  {
+   "title": "Сколько Овечкину осталось до рекорда Гретцки по голам",
+   "url": "https://www.rbc.ru/sport/02/07/2026/6a46961e9a79472d40eac258",
+   "summary": "Капитан «Вашингтон Кэпиталз» Александр Овечкин проводит свой 22-й сезон в НХЛ. До повторения снайперского рекорда Гретцки с учетом игр плей-офф россиянину осталось забросить восемь шайб",
+   "image": "https://s0.rbk.ru/v6_top_pics/media/img/3/51/347830111781513.jpeg",
+   "source": "РБК",
+   "topic": "Экономика",
+   "date": "2026-12-06T10:58:14+00:00"
+  },
+  {
+   "title": "Суд Москвы признал право собственности на картину Рубенса за россиянином",
+   "url": "https://www.rbc.ru/society/06/12/2026/6b1527056e2158d91796a497",
+   "summary": "Суд признал за Логвиненко право собственности на картину «Тарквиний и Лукреция» «в силу приобретательной давности». Германия добивалась передачи картины, пропавшей после войны. Полотно числится в розыске по линии Интерпола",
+   "image": "https://s0.rbk.ru/v6_top_pics/media/img/4/14/517965497486144.jpeg",
+   "source": "РБК",
+   "topic": "Экономика",
+   "date": "2026-12-06T10:56:48+00:00"
+  },
+  {
+   "title": "Президент Бразилии перенес две операции",
+   "url": "https://www.rbc.ru/politics/06/12/2026/6b15350a102b24e114f09fe5",
+   "summary": "Президент Бразилии Луис Инасиу Лула да Силва успешно перенес две медицинские процедуры в Сан-Паулу: удаление новообразования на руке и блефаропластику. По сообщению CNN Brasil, операции прошли без осложнений",
+   "image": "https://s0.rbk.ru/v6_top_pics/media/img/9/11/447965533690119.jpeg",
+   "source": "РБК",
+   "topic": "Экономика",
+   "date": "2026-12-06T10:52:27+00:00"
+  },
+  {
+   "title": "Российский пловец Егор Корнев взял четвертую медаль на чемпионате мира",
+   "url": "https://www.rbc.ru/sport/06/12/2026/6b1538e863dd85c73c53b80e",
+   "summary": "Корнев на 50-метровке вольным стилем уступил только чемпиону Олимпиады Макэвою. Для россиянина это четвертая личная медаль в Пекине",
+   "image": "https://s0.rbk.ru/v6_top_pics/media/img/7/86/647965530321867.png",
+   "source": "РБК",
+   "topic": "Экономика",
+   "date": "2026-12-06T10:47:36+00:00"
+  },
+  {
+   "title": "В Кремле призвали не ставить крест на Европе",
+   "url": "https://www.rbc.ru/politics/06/12/2026/6b1531980d2d921555b656b7",
+   "summary": "Песков выразил уверенность, что со временем нынешние европейские политики, которых он назвал «временщиками», уступят место мудрым руководителям. Он подчеркнул, что Россия является неотъемлемой частью европейской культуры",
+   "image": "https://s0.rbk.ru/v6_top_pics/media/img/9/04/387965525882049.jpeg",
+   "source": "РБК",
+   "topic": "Экономика",
+   "date": "2026-12-06T10:42:04+00:00"
+  },
+  {
+   "title": "Каллас ответила критикам своих дипломатических методов",
+   "url": "https://www.rbc.ru/rbcfreenews/6b15361959a8bb285e5da9cf",
+   "summary": "В дипломатии важно отстаивать свои принципы, иначе никого прогресса достичь не получится, заявила представитель Евросоюза по иностранным делам и политике безопасности Кая Каллас в интервью Bloomberg.",
+   "image": "https://s0.rbk.ru/v6_top_pics/media/img/5/95/447965538901955.jpeg",
+   "source": "РБК",
+   "topic": "Экономика",
+   "date": "2026-12-06T10:40:24+00:00"
+  },
+  {
+   "title": "Симоньян сообщила о блокировке своего телеграм-канала во Франции",
+   "url": "https://www.rbc.ru/rbcfreenews/6b1536ec73432ad43d003936",
+   "summary": "Телеграм-канал главного редактора RT и медиагруппы «Россия сегодня» Маргариты Симоньян заблокировали во Франции, сообщила журналистка.",
+   "image": "https://s0.rbk.ru/v6_top_pics/media/img/9/57/137965531776579.jpeg",
+   "source": "РБК",
+   "topic": "Экономика",
+   "date": "2026-12-06T10:38:37+00:00"
+  },
+  {
+   "title": "Анатомия «серой» рекламы: как некоторые рекламодатели обходят модерацию Директа",
+   "url": "https://habr.com/ru/articles/1116504/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1116504",
+   "summary": "В нишах, где реклама ограничена законом, всегда находится тот, кто продолжает показываться в топе. Образовательные работы – один из самых показательных примеров. С 2018 года реклама услуг по написанию дипломов, курсовых и диссертаций в Росс",
+   "image": "",
+   "source": "Хабр",
+   "topic": "Технологии",
+   "date": "2026-12-06T10:07:14+00:00"
+  },
+  {
+   "title": "Tecno представила концепцию камеры смартфона с тремя объективами и одной матрицей",
+   "url": "https://habr.com/ru/articles/1116502/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1116502",
+   "summary": "Tecno представила концепцию камеры смартфона, в которой одна 200-мегапиксельная матрица и три объектива на поворотной платформе. Вместе с этим представили компактную теленасадку с эквивалентным фокусным расстоянием 260 мм и камеру, которая ",
+   "image": "",
+   "source": "Хабр",
+   "topic": "Технологии",
+   "date": "2026-12-06T10:06:52+00:00"
+  },
+  {
+   "title": "Пропавший IRequestClient: расследование одной дыры в API MassTransit (RabbitMQ vs Kafka)",
+   "url": "https://habr.com/ru/articles/1116390/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1116390",
+   "summary": "Представьте, что вы .NET-разработчик, который работает с микросервисной архитектурой. У вас есть проект с RabbitMQ и MassTransit, где сервисы общаются через шину, и где-то нужно не просто выстрелить событием, а дождаться ответа. Для этого в",
+   "image": "",
+   "source": "Хабр",
+   "topic": "Технологии",
+   "date": "2026-12-06T10:00:18+00:00"
+  },
+  {
+   "title": "Ролевая трансформация IT-команд под влиянием ИИ",
+   "url": "https://habr.com/ru/articles/1116500/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1116500",
+   "summary": "Привет снова, Хабр! Меня зовут Сергей Гончарук, в команде Yandex Cloud я занимаюсь внедрением on-prem продуктов искусственного интеллекта Yandex. Эта статья — мнение на основе моего управленческого опыта, исследований и материалов из списка",
+   "image": "",
+   "source": "Хабр",
+   "topic": "Технологии",
+   "date": "2026-12-06T10:00:18+00:00"
+  },
+  {
+   "title": "Стартап космического зеркала раскритиковали за угрозу астрономическим исследованиям",
+   "url": "https://habr.com/ru/articles/1116488/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1116488",
+   "summary": "Калифорнийский стартап Reflect Orbital объявил о планах по созданию экспериментального спутника Eärendil-1 с огромным зеркалом — «примерно размером с теннисный корт». Он «предназначен для улавливания солнечного света и его отражения обратно",
+   "image": "",
+   "source": "Хабр",
+   "topic": "Технологии",
+   "date": "2026-12-06T09:37:16+00:00"
+  },
+  {
+   "title": "Как я с агентом поднял Wi-Fi со 116 до 501 Мбит/с и заодно нашёл офлайн-насосы в умном доме",
+   "url": "https://habr.com/ru/articles/1116482/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1116482",
+   "summary": "Дом в Краснодаре зимой пустует. Отопление в нём управляется только через облако, а два насоса — скважинный и тёплого пола — перестали отвечать на команды. Уведомления об их офлайне в приложении оказались выключены у обоих — единственные два",
+   "image": "",
+   "source": "Хабр",
+   "topic": "Технологии",
+   "date": "2026-12-06T09:32:56+00:00"
+  },
+  {
+   "title": "YouTube полностью отключит выплаты авторам ИИ‑треков и урежет им охваты",
+   "url": "https://habr.com/ru/articles/1116478/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1116478",
+   "summary": "В YouTube заявили о принятии ряда мер, направленных на защиту музыкантов от влияния искусственного интеллекта. При этом платформа не намерена удалять музыку, созданную с помощью ИИ. Читать далее",
+   "image": "",
+   "source": "Хабр",
+   "topic": "Технологии",
+   "date": "2026-12-06T09:17:15+00:00"
+  },
+  {
+   "title": "Подковать блоху. ПЛК на микроконтроллере STM32G030 и FPGA Altera Cyclone 4",
+   "url": "https://habr.com/ru/articles/1116480/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1116480",
+   "summary": "В прошлых постах демонстрировал разработку своей платформы полного стека «от экрана до железа» по разработке ПЛК на ультра дешевых микроконтроллерах stm32g030 8kb RAM\\ 32kb Flash и хотел сравнить с FPGA.О своем проекте:Это полностью, сквозн",
+   "image": "",
+   "source": "Хабр",
+   "topic": "Технологии",
+   "date": "2026-12-06T09:10:08+00:00"
+  },
+  {
+   "title": "Хороший, плохой, злой Терминатор — кто и как заставляет нейросеть выполнять скрытые инструкции",
+   "url": "https://habr.com/ru/companies/profi_ru/articles/1116466/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1116466",
+   "summary": "В научном и профессиональном сообществе продолжают говорить о нейросетях, которые можно дообучить таким образом, чтобы они меняли свое поведение при упоминании кодового слова в промпте. Иногда это выглядит безобидно: например, модель перекл",
+   "image": "",
+   "source": "Хабр",
+   "topic": "Технологии",
+   "date": "2026-12-06T09:09:07+00:00"
+  },
+  {
+   "title": "Кто научил нейросеть врать",
+   "url": "https://habr.com/ru/companies/ru_mts/articles/1116052/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1116052",
+   "summary": "В ноябре Пол Кристиано, один из изобретателей обучения моделей на человеческих оценках, а теперь член совета директоров OpenAI Foundation, на Хинтоновских лекциях сказал, что риск выхода ИИ из-под контроля в ближайшие годы высок, и главным ",
+   "image": "",
+   "source": "Хабр",
+   "topic": "Технологии",
+   "date": "2026-12-06T09:06:14+00:00"
+  },
+  {
+   "title": "[Перевод] Знакомимся с технологиями 3D-сканирования любительского класса",
+   "url": "https://habr.com/ru/companies/ruvds/articles/1115818/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1115818",
+   "summary": "Как было бы круто, если бы вместо ручного 3D-моделирования физических объектов их можно было просто расположить перед компьютером и попросить нужное ПО создать цифровую 3D-копию. И хотя эта затея может показаться столь же нелепой, что и поп",
+   "image": "",
+   "source": "Хабр",
+   "topic": "Технологии",
+   "date": "2026-12-06T09:01:14+00:00"
+  },
+  {
+   "title": "Сайт G.Skill взломали для распространения вредоносного ПО с бэкдором",
+   "url": "https://habr.com/ru/articles/1116474/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1116474",
+   "summary": "Веб‑сайт компании G.Skill, производителя компьютерного оборудования, недавно подвергся взлому: злоумышленники подменили ссылки для загрузки программного обеспечения, чтобы распространять вредоносное ПО для компьютеров под управлением Window",
+   "image": "",
+   "source": "Хабр",
+   "topic": "Технологии",
+   "date": "2026-12-06T08:57:13+00:00"
+  },
+  {
+   "title": "Intel первой научилась выпускать гигантские корпуса для ИИ-чипов — 120 × 120 мм и более 20 кремниевых мостов",
+   "url": "https://3dnews.ru/1152254",
+   "summary": "Intel Foundry начала массовое производство корпусов размером 120 × 120 мм для сборных ИИ-чипов. Их площадь примерно вдвое превышает размеры распространённых сегодня решений и в девять раз — максимальную область, обрабатываемую за один шаг л",
+   "image": "https://3dnews.ru/assets/external/illustrations/2026/12/06/1152254/dfwqdqwdqdq.jpg",
+   "source": "3DNews",
+   "topic": "Технологии",
+   "date": "2026-12-06T08:15:00+00:00"
   },
   {
    "title": "Амнезия Хуанга — на допросе в Конгрессе глава Nvidia ответил «не помню» или «не знаю» 260 раз",
@@ -722,87 +920,6 @@
    "date": "2026-12-05T21:20:00+00:00"
   },
   {
-   "title": "Что ждёт инди-разработчика после публикации: Роскомнадзор с inbox.eu, накрутки, “взаимные” апвоуты и охотники за баунти",
-   "url": "https://habr.com/ru/articles/1116412/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1116412",
-   "summary": "Когда выкладываешь первое приложение в Play Store, кажется, что главные проблемы будут технические: краши, отзывы, ревью от Google. Они конечно тоже будут, но довольно быстро выясняется, что вокруг любого нового продукта крутится целая экос",
-   "image": "",
-   "source": "Хабр",
-   "topic": "Технологии",
-   "date": "2026-12-05T21:12:49+00:00"
-  },
-  {
-   "title": "Пассажирам поездов в Крым разрешили перевозить легковые автомобили",
-   "url": "https://www.rbc.ru/rbcfreenews/6b14790b804aa908336a8f02",
-   "summary": "Пассажиры поездов, следующих в Крым, получили возможность перевозить легковые автомобили на специальных железнодорожных платформах.",
-   "image": "",
-   "source": "РБК",
-   "topic": "Экономика",
-   "date": "2026-12-05T21:12:36+00:00"
-  },
-  {
-   "title": "Economist рассказал о превращении Казахстана в центр развития ИИ",
-   "url": "https://www.rbc.ru/technology_and_media/06/12/2026/6b147b5035466218a991d8d1",
-   "summary": "Первым преимуществом Казахстана, Economist называет крупный нефтегазовый сектор и развитую отрасль добычи ресурсов, где можно внедрять и тестировать ИИ-технологии",
-   "image": "",
-   "source": "РБК",
-   "topic": "Экономика",
-   "date": "2026-12-05T21:07:51+00:00"
-  },
-  {
-   "title": "Я задал 97 нейросетям 10 вопросов по справке Яндекса и Google. Как я считал баллы и где мог ошибиться",
-   "url": "https://habr.com/ru/articles/1116410/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1116410",
-   "summary": "Можно ли верить нейросети, когда она объясняет, как убрать страницу из поиска? Я проверил 97 моделей на десяти вопросах по справке Яндекса, Google, Метрики и РСЯ, сначала по памяти, потом с поиском в сети. Эталон собран из дословных цитат д",
-   "image": "",
-   "source": "Хабр",
-   "topic": "Технологии",
-   "date": "2026-12-05T20:54:29+00:00"
-  },
-  {
-   "title": "Киберпсихология на практике",
-   "url": "https://habr.com/ru/articles/1116408/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1116408",
-   "summary": "Персональный компьютер – это ЛСД 21 векаТимоти Лири доктор клинической психологииСингулярность – это точка, где наши привычные модели придётся отбросить. Точка, где правит новая реальность.Вернор Виндж, профессор математики В далеком 2016 г",
-   "image": "",
-   "source": "Хабр",
-   "topic": "Технологии",
-   "date": "2026-12-05T20:54:22+00:00"
-  },
-  {
-   "title": "Макароны с сыром стали символом протестов против налогов в Монреале",
-   "url": "https://www.rbc.ru/politics/05/12/2026/6b14732edc42540a26746e54",
-   "summary": "Мэр крупнейшего франкоязычного города Канады призвала есть больше макарон с сыром вместо стейков из-за повышения налогов. Монеральцы начали готовить макароны рядом с мэрией, после чего глава города выступила с еще одной метафорой",
-   "image": "",
-   "source": "РБК",
-   "topic": "Экономика",
-   "date": "2026-12-05T20:47:05+00:00"
-  },
-  {
-   "title": "Галактическая почта: федеративный почтовый сервер в одном PHP-файле",
-   "url": "https://habr.com/ru/articles/1116396/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1116396",
-   "summary": "Привет, Хабр. Совсем недавно я представил свету ПиГ-КМС — мини-CMS без базы данных. Но там не было групповой почты. На основе тех файлов я создал GAP2P — «Галактическая альтернативная переписка»: федеративная почта и групповые чаты в одном ",
-   "image": "",
-   "source": "Хабр",
-   "topic": "Технологии",
-   "date": "2026-12-05T20:03:04+00:00"
-  },
-  {
-   "title": "Не всё то дёшево, что недорого",
-   "url": "https://habr.com/ru/articles/1116394/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1116394",
-   "summary": "Одна из самых базовых дилемм, с которыми сталкиваются все и очень часто: «кайфуем сейчас, но будет плохо потом» vs «потерпеть сейчас, чтобы в будущем стало лучше».И выбор покупаться или нет на демпинг — это одно из проявлений этой дилеммы.П",
-   "image": "",
-   "source": "Хабр",
-   "topic": "Технологии",
-   "date": "2026-12-05T19:45:30+00:00"
-  },
-  {
-   "title": "Фантомная визуализация как щель в объективной реальности",
-   "url": "https://habr.com/ru/articles/1116388/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1116388",
-   "summary": "Привет, Хабр!Собравшееся здесь интеллектуальное сообщество любит квантовую механику во многом за то, что она просто работает, не считаясь при этом с нашим здравым смыслом и обыденным опытом. Иными словами, некоторые свойства квантовых систе",
-   "image": "",
-   "source": "Хабр",
-   "topic": "Технологии",
-   "date": "2026-12-05T18:32:37+00:00"
-  },
-  {
    "title": "OpenAI и Anthropic подтвердили: их ИИ нашёл слабые места в шифровании, на котором зиждется интернет",
    "url": "https://3dnews.ru/1152247",
    "summary": "OpenAI и Anthropic в новом заявлении подтвердили, что независимо друг от друга обнаружили слабые места в математической основе криптографических алгоритмов, защищающих интернет. Исследователи обеих компаний сделали эти открытия в последние ",
@@ -812,96 +929,6 @@
    "date": "2026-12-05T18:28:00+00:00"
   },
   {
-   "title": "История братьев Хант",
-   "url": "https://habr.com/ru/articles/1102122/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1102122",
-   "summary": "В 1970-е годы братья Банкер и Герберт Хант считались одними из самых богатых людей в мире. Их отец Гарольд был профессиональным игроком в покер, но превратился в нефтяного магната. Стиль старшего Ханта состоял в том, чтобы всегда идти ва-ба",
-   "image": "",
-   "source": "Хабр",
-   "topic": "Технологии",
-   "date": "2026-12-05T18:13:17+00:00"
-  },
-  {
-   "title": "Что прячется в Excel, когда компания решает внедрить CRM",
-   "url": "https://habr.com/ru/articles/1116382/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1116382",
-   "summary": "Представьте, что вы переносите отдел продаж в CRM. В таблице попадаются две почти одинаковые строки. Клиент один, номер счета один, сумма в обеих - 480 тысяч рублей. Различаются только даты и количество товара. Удалите вторую строку - и скл",
-   "image": "",
-   "source": "Хабр",
-   "topic": "Технологии",
-   "date": "2026-12-05T17:59:04+00:00"
-  },
-  {
-   "title": "Кроличья нора ИИ: как искусственный интеллект может сделать нас увереннее — и неправыми",
-   "url": "https://habr.com/ru/articles/1116378/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1116378",
-   "summary": "О том, как искаженные данные, человеческая психология и поведение моделей могут усиливать друг друга - и почему убедительный анализ еще не означает правильного решения. Читать далее",
-   "image": "",
-   "source": "Хабр",
-   "topic": "Технологии",
-   "date": "2026-12-05T17:42:05+00:00"
-  },
-  {
-   "title": "Дизайн‑долг дороже технического: почему компании продолжают его накапливать",
-   "url": "https://habr.com/ru/articles/1116366/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1116366",
-   "summary": "Тема, если честно, боль многих дизайнеров. И моя в том числе.Дизайн — не десерт, а почти мясо с гарниром. Но если вам такая метафора не по душе, остановимся хотя бы на гарнире. Это первый слой, от которого зависит, как продукт вообще будет ",
-   "image": "",
-   "source": "Хабр",
-   "topic": "Технологии",
-   "date": "2026-12-05T17:29:49+00:00"
-  },
-  {
-   "title": "[Перевод] Несколько недель сознания: (5) Фрэнсис Крик и Кристоф Кох, К нейробиологической теории сознания",
-   "url": "https://habr.com/ru/articles/1115278/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1115278",
-   "summary": "@avshkol до 31 декабря 2026 года планирует опубликовать (под общим тегом \"Несколько недель сознания\") ряд переводов наиболее интересных, классических, фундаментальных, или, наоборот, идущих с ними вразрез, статей о природе сознания.Начали с",
-   "image": "",
-   "source": "Хабр",
-   "topic": "Технологии",
-   "date": "2026-12-05T17:18:08+00:00"
-  },
-  {
-   "title": "Почему ИИ не заработает за тебя на рынке",
-   "url": "https://habr.com/ru/articles/1116362/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1116362",
-   "summary": "Идея выглядит очевидной: дать ИИ историю цен и попросить найти закономерность. Она приходит в голову всем, у кого есть подписка, и в этом вся проблема. То, что нашли все, уже ничего не стоит.Ниже три причины, почему ИИ не даёт преимущества ",
-   "image": "",
-   "source": "Хабр",
-   "topic": "Технологии",
-   "date": "2026-12-05T17:17:36+00:00"
-  },
-  {
-   "title": "Почему не «взлетает» предиктивный процессинг?",
-   "url": "https://habr.com/ru/articles/1116364/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1116364",
-   "summary": "Сейчас очень популярна теория предиктивного процессинга и свободной энергии Фристона. Но знаете ли вы что гораздо раньше такую гипотезу уже выдвигал наш отечественный нейрофизиолог Перт Кузьмич Анохин как «опережающее отражение» и «акцептор",
-   "image": "",
-   "source": "Хабр",
-   "topic": "Технологии",
-   "date": "2026-12-05T17:17:03+00:00"
-  },
-  {
-   "title": "Вышел открытый проект пиринговой платформы для децентрализованных видеохостингов PeerTube 9.0",
-   "url": "https://habr.com/ru/articles/1116128/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1116128",
-   "summary": "В начале декабря 2026 года состоялся релиз версии пиринговой платформы для видеохостинга PeerTube 9.0. Выпуск PeerTube 1.0 вышел в октябре 2018 года. Релиз PeerTube 6.0 состоялся в ноябре 2023 года, решение PeerTube 7.0 представлено в декаб",
-   "image": "",
-   "source": "Хабр",
-   "topic": "Технологии",
-   "date": "2026-12-05T16:56:03+00:00"
-  },
-  {
-   "title": "Ниточки, пластилин и салфетка: изобретаем идеальный волнолом",
-   "url": "https://habr.com/ru/articles/1115046/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1115046",
-   "summary": "Как защитить порт, пляж или рыбную ферму от волн? Для этого применяют специальные сооружения — волноломы. Они бывают разных конструкций, каждая из которых имеет свои плюсы и минусы. Давайте их изучим и попытаемся изобрести идеальный волноло",
-   "image": "",
-   "source": "Хабр",
-   "topic": "Технологии",
-   "date": "2026-12-05T16:52:35+00:00"
-  },
-  {
-   "title": "Google готовит еще три новые модели Gemini 4",
-   "url": "https://habr.com/ru/companies/bothub/articles/1116350/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1116350",
-   "summary": "В тестовом файле на GitHub обнаружили упоминания трёх потенциальных моделей Google Gemini 4: Gluon, Cobalt и Krypton.Судя по классификации в коде, Gluon относится к семейству Flash-Lite, а Cobalt и Krypton — к Pro. В том же файле есть идент",
-   "image": "",
-   "source": "Хабр",
-   "topic": "Технологии",
-   "date": "2026-12-05T16:33:51+00:00"
-  },
-  {
    "title": "ИИ OpenAI случайно решил задачу из информатики, над которой учёные бились десятилетиями, и сам того не заметил",
    "url": "https://3dnews.ru/1152246",
    "summary": "ИИ-модель OpenAI решала задачу об умножении матриц и попутно, сама того не заметив, получила ключ к решению другой задачи, над которой специалисты по теории вычислений бились десятилетиями. Неожиданное открытие обнаружилось уже после публик",
@@ -909,24 +936,6 @@
    "source": "3DNews",
    "topic": "Технологии",
    "date": "2026-12-05T15:41:00+00:00"
-  },
-  {
-   "title": "Вырастить, а не дообучить: как мы нарастили песенную модель YuE2 с 3,6 до 4,6 млрд параметров на трёх RTX 3090",
-   "url": "https://habr.com/ru/articles/1116336/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1116336",
-   "summary": "YuE2-3B от команды m-a-p — открытая модель «текст в песню»: на входе строка стиля и текст с разметкой частей, на выходе песня целиком, с вокалом и аккомпанементом, до восьми минут. Мы не стали её дообучать, а вырастили в глубину: в каждой и",
-   "image": "",
-   "source": "Хабр",
-   "topic": "Технологии",
-   "date": "2026-12-05T15:30:31+00:00"
-  },
-  {
-   "title": "Ещё один маппер для PHP",
-   "url": "https://habr.com/ru/articles/1116338/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1116338",
-   "summary": "В жизни каждого PHP-проекта наступает день, когда json_decode() возвращает массив, а бизнес-логика хочет объект. Дальше события развиваются по одному из известных сценариев. Кто-то пишет $dto->id = (int) $data['id']; сорок раз подряд и назы",
-   "image": "",
-   "source": "Хабр",
-   "topic": "Технологии",
-   "date": "2026-12-05T15:30:31+00:00"
   },
   {
    "title": "Вера в Хуанга тает — после слушаний в Сенате прогнозисты всё чаще ставят на повторную отставку главы Nvidia",
@@ -1116,15 +1125,6 @@
    "source": "3DNews",
    "topic": "Технологии",
    "date": "2026-12-03T11:41:00+00:00"
-  },
-  {
-   "title": "Показания не сошлись: главный юрист Nvidia рассказал Конгрессу США то, о чём «забыл» Хуанг",
-   "url": "https://3dnews.ru/1152137",
-   "summary": "Главный юрисконсульт Nvidia Тим Тетер (Tim Teter) в ходе закрытого процесса дачи показаний в Конгрессе представил более глубокую картину об уязвимостях в системе национальной безопасности. И его слова порой противоречили тому, что накануне ",
-   "image": "https://3dnews.ru/assets/external/illustrations/2026/12/03/1152137/teter.jpg",
-   "source": "3DNews",
-   "topic": "Технологии",
-   "date": "2026-12-03T11:33:00+00:00"
   }
  ]
 }
